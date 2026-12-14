@@ -23,7 +23,8 @@
     {#if kind === 'ios-other'}<p class="warn">{t('install.iosOther')}</p>{/if}
     <ol>
       <li>{t('install.open')} <b>Safari</b>.</li>
-      <li>{t('install.ios2a')} <b>{t('install.ios2b')}</b> <span class="key">⎋↑</span> {t('install.ios2c')}</li>
+      <li>{t('install.ios2a')} <b>{t('install.ios2b')}</b> <!-- значок «Поділитися» з iOS: квадрат, відкритий згори, зі стрілкою вгору (символи «⎋↑» на нього не схожі) -->
+        <span class="key share" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2" /></svg></span> {t('install.ios2c')}</li>
       <li>{t('install.ios3a')} <b>{t('install.ios3b')}</b>.</li>
       <li>{t('install.ios4a')} <b>{t('install.ios4b')}</b>.</li>
     </ol>
@@ -59,6 +60,7 @@
   h2 { font-size: 19px; margin: 0 0 6px; font-weight: 900; }
   ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-weight: 700; }
   .key { display: inline-block; min-width: 26px; padding: 0 6px; border-radius: 8px; background: var(--soft); font-weight: 900; text-align: center; }
+  .share svg { width: 18px; height: 18px; vertical-align: -3px; fill: none; stroke: #0A84FF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .warn { margin: 0 0 8px; font-weight: 800; color: #b7791f; }
   .done, .note { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 14px; font-weight: 800; }
 </style>

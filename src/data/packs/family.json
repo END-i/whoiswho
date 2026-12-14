@@ -20,13 +20,13 @@
     "scoringCategories": ["guess", "aboutme", "who", "remember", "kind", "open", "ifwhat", "show", "facts"]
   },
   "categories": [
-    { "id": "guess", "emoji": "🔮", "title": "Вгадай", "description": "Ти вгадуєш про іншого, а він каже, чи влучив" },
-    { "id": "aboutme", "emoji": "🔄", "title": "Що про тебе знають", "description": "Сусід відповідає замість тебе, а ти кажеш, чи влучно" },
+    { "id": "guess", "emoji": "🔮", "title": "Вгадай", "description": "Вгадуєш щось про іншу людину — і дізнаєшся, чи влучно" },
+    { "id": "aboutme", "emoji": "🔄", "title": "Що про тебе знають", "description": "Хтось інший відповідає замість тебе, а ти кажеш, чи влучно" },
     { "id": "who", "emoji": "👆", "title": "Хто з нас?", "description": "На рахунок «три» всі показують пальцем" },
     { "id": "remember", "emoji": "🧠", "title": "Згадай", "description": "Спільні історії, які варто розповісти" },
     { "id": "kind", "emoji": "💛", "title": "Скажи приємне", "description": "Те, що думаємо, але рідко кажемо вголос" },
     { "id": "open", "emoji": "💬", "title": "Відкрийся", "description": "Про себе, трохи глибше, ніж зазвичай", "brave": true },
-    { "id": "ifwhat", "emoji": "🌈", "title": "Якби…", "description": "Уявні ситуації, у яких видно справжнього тебе" },
+    { "id": "ifwhat", "emoji": "🌈", "title": "Якби…", "description": "Уявні ситуації, які багато про тебе розкажуть" },
     { "id": "show", "emoji": "🎭", "title": "Покажи!", "description": "Без слів, звуками або рухами", "brave": true },
     { "id": "facts", "emoji": "🧐", "title": "Цікаві факти", "description": "Правда чи міф? Відповідай, а потім перевір" }
   ],

@@ -121,7 +121,18 @@
       </button>
     {/each}
   </div>
-  {#if inGame}<p class="note">{t('setup.packLocked')}</p>{/if}
+  {#if pack.kids}
+  <!-- без підпису «Хто грає»: кнопки «Уся родина / Лише діти» кажуть самі за себе (відгук 18.11);
+       одразу під наборами — це вибір усередині сімейного набору, а не загальне налаштування -->
+  <div class="opt choice aud">
+    <div class="seg" role="radiogroup" aria-label={t('setup.audience')}>
+      <button role="radio" aria-checked={settings.audience === 'family'} class:on={settings.audience === 'family'} disabled={inGame} onclick={() => (settings.audience = 'family')}>{t('setup.audFamily')}</button>
+      <button role="radio" aria-checked={settings.audience === 'kids'} class:on={settings.audience === 'kids'} disabled={inGame} onclick={() => (settings.audience = 'kids')}>{t('setup.audKids')}</button>
+    </div>
+  </div>
+  {/if}
+  <!-- одна примітка на панель: у сімейному наборі — про набір і аудиторію разом -->
+  {#if inGame}<p class="note">{t(pack.kids ? 'setup.audLocked' : 'setup.packLocked')}</p>{/if}
 </section>
 
 <section class="panel opts">
@@ -139,16 +150,6 @@
     <Info id="{uid}-auto-tip" text={t('cats.autoHint')} what={t('setup.autoLabel')} />
     <input id="{uid}-auto" type="checkbox" role="switch" checked={settings.mode === 'wheel'} onchange={(e) => (settings.mode = e.currentTarget.checked ? 'wheel' : 'tiles')} aria-label={t('setup.autoLabel')} aria-describedby="{uid}-auto-tip" />
   </div>
-  {#if pack.kids}
-  <!-- без підпису «Хто грає»: кнопки «Уся родина / Лише діти» кажуть самі за себе (відгук 18.11) -->
-  <div class="opt choice aud">
-    <div class="seg" role="radiogroup" aria-label={t('setup.audience')}>
-      <button role="radio" aria-checked={settings.audience === 'family'} class:on={settings.audience === 'family'} disabled={inGame} onclick={() => (settings.audience = 'family')}>{t('setup.audFamily')}</button>
-      <button role="radio" aria-checked={settings.audience === 'kids'} class:on={settings.audience === 'kids'} disabled={inGame} onclick={() => (settings.audience = 'kids')}>{t('setup.audKids')}</button>
-    </div>
-  </div>
-  {#if inGame}<p class="note">{t('setup.audLocked')}</p>{/if}
-  {/if}
   <!-- бали — завжди, перемикача немає (власник 23.11) -->
   <div class="opt choice stack">
     <span class="lbl" id="{uid}-design">{t('setup.design')}</span>
@@ -286,6 +287,8 @@
   .hist { width: 100%; min-height: 52px; margin-top: 12px; border-radius: 18px; border: 2px solid var(--line); background: var(--card); font-weight: 900; box-shadow: 0 3px 0 var(--line); }
   .start { width: 100%; font-size: 21px; min-height: 64px; }
   @media (max-width: 380px) { .opt.choice { flex-direction: column; align-items: stretch; } .seg button { flex: 1; } }
+  .aud { margin-top: 10px; }
+  .packs .note { margin-top: 8px; }
   .aud .seg { flex: 1; }
   .aud .seg button { flex: 1; }
 </style>

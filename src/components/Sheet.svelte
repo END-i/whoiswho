@@ -1,13 +1,22 @@
 <script>
   import { t } from '../lib/lang.svelte.js';
   let { title, onclose, children } = $props();
+  let closeBtn;
+  // фокус — у шторку, після закриття — назад на кнопку, що її відкрила (якщо вона ще на екрані); Esc закриває
+  $effect(() => {
+    const opener = document.activeElement;
+    closeBtn.focus({ preventScroll: true });
+    return () => { if (opener?.isConnected && opener !== document.body) opener.focus({ preventScroll: true }); };
+  });
+  const key = (e) => { if (e.key === 'Escape') onclose(); };
 </script>
 
+<svelte:document onkeydown={key} />
 <div class="bg" onclick={onclose} role="presentation"></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-label={title}>
   <header>
     <h2>{title}</h2>
-    <button class="x" onclick={onclose} aria-label={t('common.close')}>✕</button>
+    <button class="x" bind:this={closeBtn} onclick={onclose} aria-label={t('common.close')}>✕</button>
   </header>
   {@render children()}
 </div>

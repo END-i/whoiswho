@@ -245,6 +245,11 @@
     const num = randomNumber(game, id);
     if (num != null) { catId = id; pending = num; screen = 'grid'; }
   }
+  // Повідомлення з «Скасувати» — лише над категоріями й картами. Відкрилась картка, меню чи підсумок —
+  // воно зникає: інакше на 5 с закривало кнопки картки («Не вгадано»), меню («Нова гра») і висіло над підсумком
+  $effect(() => {
+    if (toast && (selected || sheet || !['categories', 'grid'].includes(screen))) { toast = null; clearTimeout(toastTimer); }
+  });
   /** «Скасувати»: остання картка знову закрита, бали й черга як були — і вона знову відкрита. */
   function undo() {
     const l = game?.last;

@@ -14,7 +14,7 @@
 
 <div class="head">
   <h1 class="lead">{mode === 'wheel' ? t('wheel.title') : t('cats.title')}</h1>
-  <!-- увімкнено — категорію й карту вибирає гра (колесо), вимкнено — сам вибираєш плиткою -->
+  <!-- увімкнено — категорію й карту вибирає гра (колесо), вимкнено — категорію вибираєш ти, плиткою -->
   <label class="auto">
     <span>{t('cats.auto')}</span>
     <input type="checkbox" role="switch" checked={mode === 'wheel'} onchange={(e) => onmode(e.currentTarget.checked ? 'wheel' : 'tiles')} aria-label={t('cats.autoLabel')} />
@@ -61,6 +61,8 @@
   }
   .cat:active:not(:disabled) { transform: translateY(4px) scale(.97); }
   @keyframes rise { from { transform: translateY(16px) scale(.94); opacity: 0; } }
+  /* без анімації — і без затримки: інакше плитки з'являлись по одній протягом 0,3 с (затримка — в inline-стилі) */
+  @media (prefers-reduced-motion: reduce) { .cat { animation-delay: 0s !important; } }
   .emoji {
     font-size: 20px; line-height: 1; width: 34px; height: 34px; display: grid; place-items: center;
     background: rgba(255, 255, 255, .95); border-radius: 12px; box-shadow: 0 3px 0 rgba(0, 0, 0, .12);

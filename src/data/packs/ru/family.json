@@ -20,13 +20,13 @@
     "scoringCategories": ["guess", "aboutme", "who", "remember", "kind", "open", "ifwhat", "show", "facts"]
   },
   "categories": [
-    { "id": "guess", "emoji": "🔮", "title": "Угадай", "description": "Ты угадываешь о другом, а он говорит, угадано ли" },
-    { "id": "aboutme", "emoji": "🔄", "title": "Что о тебе знают", "description": "Сосед отвечает вместо тебя, а ты говоришь, угадано ли" },
+    { "id": "guess", "emoji": "🔮", "title": "Угадай", "description": "Угадываешь что-то о другом человеке — и узнаёшь, угадано ли" },
+    { "id": "aboutme", "emoji": "🔄", "title": "Что о тебе знают", "description": "Кто-то другой отвечает вместо тебя, а ты говоришь, угадано ли" },
     { "id": "who", "emoji": "👆", "title": "Кто из нас?", "description": "На счёт «три» все показывают пальцем" },
     { "id": "remember", "emoji": "🧠", "title": "Вспомни", "description": "Общие истории, которые стоит рассказать" },
     { "id": "kind", "emoji": "💛", "title": "Скажи приятное", "description": "То, что думаем, но редко говорим вслух" },
     { "id": "open", "emoji": "💬", "title": "Откройся", "description": "О себе, чуть глубже, чем обычно", "brave": true },
-    { "id": "ifwhat", "emoji": "🌈", "title": "Если бы…", "description": "Воображаемые ситуации, в которых виден настоящий ты" },
+    { "id": "ifwhat", "emoji": "🌈", "title": "Если бы…", "description": "Воображаемые ситуации, которые многое о тебе расскажут" },
     { "id": "show", "emoji": "🎭", "title": "Покажи!", "description": "Без слов, звуками или движениями", "brave": true },
     { "id": "facts", "emoji": "🧐", "title": "Интересные факты", "description": "Правда или миф? Отвечай, а потом проверь" }
   ],

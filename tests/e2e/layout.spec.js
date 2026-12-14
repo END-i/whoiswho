@@ -59,6 +59,11 @@ for (const design of DESIGNS) for (const width of sizes(design)) {
     // картка з'являється з анімацією (зменшена й повернута) — міряємо, коли вона вже на місці
     await page.locator('[role=dialog] .card').evaluate((el) => Promise.all(el.getAnimations({ subtree: true }).filter((a) => a.effect?.getTiming().iterations !== Infinity).map((a) => a.finished)));
     expect(await noHorizontalScroll(page)).toBe(true);
+    // бали й «Слухати» переносяться разом: значок не лишається сам у другому рядку (у «Телешоу» бали — окремим великим рядком)
+    if (design !== 'h') {
+      const [sc, li] = [await page.locator('[role=dialog] .score').boundingBox(), await page.locator('[role=dialog] .listen').boundingBox()];
+      expect(Math.abs(sc.y + sc.height / 2 - (li.y + li.height / 2)), 'бали й «Слухати» — в одному рядку').toBeLessThan(6);
+    }
     for (const name of ['Вгадано', 'Не вгадано']) {
       const b = page.getByRole('button', { name, exact: true });
       const lines = await b.locator('.lb').evaluate((el) => {

@@ -63,6 +63,34 @@ test('словники й правила наборів: без роду й ві
       assert.doesNotMatch(v, RULES[lang].prep, `${lang} ${k}: ім'я після прийменника треба відмінювати`);
       assert.doesNotMatch(v, RULES[lang].past, `${lang} ${k}: дієслово в минулому часі має рід`);
       if (/\{(name|who)\}/.test(v)) assert.doesNotMatch(v, RULES[lang].pron, `${lang} ${k}: займенник має рід`);
+      assert.doesNotMatch(v, GENDERED[lang], `${lang} ${k}: слово має рід гравця`);
+    }
+  }
+});
+
+// «сам вибираєш», «вийшов з гри», «чи влучив», «справжнього тебе» — гравець може бути ким завгодно
+const GENDERED = {
+  uk: /(^|[^а-яіїєґ'ʼ])(сам|вийшов з|вийшла з|влучив|влучила|справжнього|справжню|сусід|сусідка)([^а-яіїєґ'ʼ]|$)/i,
+  ru: /(^|[^а-яё])(сам|вышел из|вышла из|настоящий|настоящая|сосед|соседка)([^а-яё]|$)/i,
+};
+// в описах наборів і категорій про інших гравців — «інша людина», «хтось інший», а не «він», «інший гравець», «друг»
+// (у словнику «він» буває про речі: «шаблон … і він зникне», тому тут, а не в GENDERED)
+const PLAYER = {
+  uk: /(^|[^а-яіїєґ'ʼ])(він|іншого|гравець|гравця|друга|другу)([^а-яіїєґ'ʼ]|$)/i,
+  ru: /(^|[^а-яё])(он|игрок|игрока|о друге|о другом,)([^а-яё]|$)/i,
+};
+
+test('описи наборів і категорій: без роду гравця', async () => {
+  const { readFileSync } = await import('node:fs');
+  for (const lang of ['uk', 'ru']) {
+    for (const p of ['family', 'friends', 'couples', 'adults']) {
+      const d = JSON.parse(readFileSync(new URL(`../src/data/packs/${lang === 'ru' ? 'ru/' : ''}${p}.json`, import.meta.url)));
+      const texts = [['pack', d.meta.pack.description], ...d.meta.rules.map((r) => ['rules', r]), ...d.categories.map((c) => [c.id, c.description])];
+      assert.ok(texts.length > 2 && texts.every(([, v]) => typeof v === 'string' && v), `${lang} ${p}: є тексти`);
+      for (const [k, v] of texts) {
+        assert.doesNotMatch(v, GENDERED[lang], `${lang} ${p} ${k}: «${v}» — рід гравця`);
+        assert.doesNotMatch(v, PLAYER[lang], `${lang} ${p} ${k}: «${v}» — «інша людина» замість «гравця»`);
+      }
     }
   }
 });

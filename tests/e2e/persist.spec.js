@@ -54,7 +54,7 @@ test('гравця прибрали посеред гри: хід переход
   await page.getByRole('button', { name: /Завершити гру/ }).click();
   const table = page.locator('.table');
   await expect(table).toContainText('Оля');
-  await expect(table).toContainText('вийшов з гри');
+  await expect(table).toContainText('уже не в грі');
   await expect(table.locator('li').first()).toContainText('1');
 });
 
@@ -63,5 +63,5 @@ test('аудиторію під час гри змінити не можна', a
   await page.getByRole('button', { name: 'Меню' }).click();
   await page.getByRole('button', { name: /Гравці й налаштування/ }).click();
   await expect(page.getByRole('radio', { name: /Лише діти/ })).toBeDisabled();
-  await expect(page.getByText('Аудиторію можна змінити лише в новій грі')).toBeVisible();
+  await expect(page.getByText('Набір і аудиторію можна змінити лише в новій грі')).toBeVisible();
 });

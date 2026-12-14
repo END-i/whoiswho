@@ -70,7 +70,7 @@ test('«Вгадай»: про кого — будь-хто з інших, ви�
   await expect(page.getByRole('dialog').locator('.who').nth(1).locator('b')).toHaveText(name);
 });
 
-test('«Що про тебе знають»: питання про «цю людину» — того, чия черга; відповідає сусід, а та людина каже, чи влучно', async ({ page }) => {
+test('«Що про тебе знають»: питання про «цю людину» — того, чия черга; відповідає хтось інший, а та людина каже, чи влучно', async ({ page }) => {
   await startGame(page);
   await openQuestion(page, 'Що про тебе знають', 'aboutme', 'am-17'); // answerer: any
   const card = page.getByRole('dialog');
@@ -266,6 +266,29 @@ test('«↩ Скасувати»: натиснули не ту кнопку — 
   expect(s.game.used.guess).toEqual([n]);
   // скасувати можна лише кілька секунд
   await expect(page.getByRole('button', { name: '↩ Скасувати' })).toHaveCount(0, { timeout: 7000 });
+});
+
+// повідомлення з «Скасувати» — лише над категоріями: над карткою воно закривало «Не вгадано», над меню — «Нова гра», над підсумком просто висіло
+test('«↩ Скасувати» зникає, щойно відкрили наступну картку чи меню, і не висить над підсумком', async ({ page }) => {
+  await startGame(page);
+  const undo = page.getByRole('button', { name: '↩ Скасувати' });
+  await category(page, 'Вгадай').click(); await openCard(page, 1);
+  await page.getByRole('button', { name: 'Пропустити — без відповіді' }).click();
+  await expect(undo).toBeVisible();
+  await category(page, 'Вгадай').click(); await openCard(page, 2);
+  await expect(undo).toHaveCount(0);
+  await page.getByRole('button', { name: 'Пропустити — без відповіді' }).click();
+  await expect(undo).toBeVisible();
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await expect(undo).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('status')).toHaveCount(0); // закрили меню — повідомлення не повертається
+  await category(page, 'Вгадай').click(); await openCard(page, 3);
+  await page.getByRole('button', { name: 'Пропустити — без відповіді' }).click();
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await page.getByRole('button', { name: /Завершити гру/ }).click();
+  await expect(page.getByRole('heading', { name: 'Гра завершена!' })).toBeVisible();
+  await expect(page.getByRole('status')).toHaveCount(0);
 });
 
 test('«↩ Скасувати» після пропуску теж є; після зміни гравців — зникає', async ({ page }) => {

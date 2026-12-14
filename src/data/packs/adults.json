@@ -24,7 +24,7 @@
     { "id": "adate", "emoji": "🍷", "title": "Побачення", "description": "Перші зустрічі, ідеальні й провальні" },
     { "id": "aflirt", "emoji": "😉", "title": "Флірт", "description": "Компліменти, погляди й трохи гри", "brave": true },
     { "id": "awho", "emoji": "👆", "title": "Хто з нас?", "description": "На рахунок «три» всі показують пальцем" },
-    { "id": "aguess", "emoji": "🔮", "title": "Вгадай", "description": "Що про кохання думає інший гравець" },
+    { "id": "aguess", "emoji": "🔮", "title": "Вгадай", "description": "Що про кохання думає інша людина" },
     { "id": "adesire", "emoji": "🔥", "title": "Бажання", "description": "Мрії, романтика й близькість", "brave": true },
     { "id": "abold", "emoji": "🎲", "title": "Сміливо", "description": "Для найсміливіших у компанії", "brave": true }
   ],

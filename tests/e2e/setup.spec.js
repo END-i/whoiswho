@@ -276,6 +276,10 @@ test('«Уся родина / Лише діти» — без зайвого пі
   expect(seg.width).toBeGreaterThan(row.width * 0.85);
   await expect(page.getByRole('radio', { name: /Уся родина/ })).toBeVisible();
   await expect(page.getByRole('radio', { name: /Лише діти/ })).toBeVisible();
+  // одразу під наборами, у тій самій панелі: це вибір сімейного набору, а не загальне налаштування
+  await expect(page.locator('.panel.packs').getByRole('radiogroup', { name: 'Аудиторія' })).toBeVisible();
+  await page.getByRole('radio', { name: /Для пар/ }).click();
+  await expect(page.getByRole('radiogroup', { name: 'Аудиторія' })).toHaveCount(0);
 });
 
 test('вигляд картки: шість дизайнів, за замовчуванням «Блокнот»; вибір памʼятається й змінює картку', async ({ page }) => {

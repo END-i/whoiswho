@@ -93,6 +93,8 @@
     <header class="top">
       <span class="cat"><span class="emoji" aria-hidden="true">{category.emoji}</span><span class="ctitle">{category.title}</span></span>
       <span class="num">№ {number}</span>
+      <!-- бали й «Слухати» — разом: на вузькому екрані переносяться в другий рядок удвох, а не значок сам -->
+      <span class="tools">
       <span class="score"><span class="pts">{t('card.points', { n: pts })}</span><Info id="{uid}-pts" text={t('card.pointsHint')} what={t('card.pointsLabel')} /></span>
       {#if mode}
         <button class="listen" class:playing onclick={toggle} aria-label={playing ? t('card.stop') : t('card.listen')}>
@@ -103,6 +105,7 @@
           <span>{playing ? t('card.stopShort') : t('card.listenShort')}</span>
         </button>
       {/if}
+      </span>
     </header>
 
     <div class="body">
@@ -209,7 +212,8 @@
   .cat { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-weight: 900; font-size: 15px;
     background: color-mix(in srgb, var(--c1) 18%, var(--card)); color: color-mix(in srgb, var(--c2) 55%, var(--ink)); }
   .num { font-weight: 800; font-size: 13px; color: var(--dim); }
-  .score { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; }
+  .tools { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
+  .score { display: inline-flex; align-items: center; gap: 6px; }
   .pts { white-space: nowrap; font-weight: 1000; font-size: 16px; }
   /* «Слухати» — круглий значок, щоб шапка вміщалась в один рядок; назву читає aria-label */
   .listen { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; flex: none;
@@ -305,6 +309,7 @@
   /* ---------- H — телешоу: темна сцена, прожектор, великий номінал ---------- */
   .d-h .card { --card: #221636; --ink: #FFFFFF; --dim: #CFC2FF; --line: #4A3A66; --soft: #2C1E45; background: #140C22; overflow: hidden; }
   .d-h .spot { position: absolute; left: 0; top: 0; width: 100%; height: 70%; pointer-events: none; }
+  .d-h .tools, .d-e .tools { display: contents; } /* у H і E бали й «Слухати» — окремі клітинки сітки шапки */
   .d-h .top { display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'cat listen' 'score score'; row-gap: 10px; }
   .d-h .cat { grid-area: cat; background: none; padding: 0; color: #CFC2FF; text-transform: uppercase; letter-spacing: .1em; font-size: 13px; }
   .d-h .num { display: none; }

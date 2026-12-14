@@ -24,7 +24,7 @@
     { "id": "adate", "emoji": "🍷", "title": "Свидания", "description": "Первые встречи, идеальные и провальные" },
     { "id": "aflirt", "emoji": "😉", "title": "Флирт", "description": "Комплименты, взгляды и немного игры", "brave": true },
     { "id": "awho", "emoji": "👆", "title": "Кто из нас?", "description": "На счёт «три» все показывают пальцем" },
-    { "id": "aguess", "emoji": "🔮", "title": "Угадай", "description": "Что о любви думает другой игрок" },
+    { "id": "aguess", "emoji": "🔮", "title": "Угадай", "description": "Что о любви думает другой человек" },
     { "id": "adesire", "emoji": "🔥", "title": "Желания", "description": "Мечты, романтика и близость", "brave": true },
     { "id": "abold", "emoji": "🎲", "title": "Смело", "description": "Для самых смелых в компании", "brave": true }
   ],

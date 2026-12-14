@@ -88,3 +88,19 @@ test('у всіх кнопок і полів є доступна назва', as
     expect(unnamed, screen).toEqual([]);
   }
 });
+
+// шторки (меню, бали, фото) — модальні діалоги: Esc закриває, фокус заходить усередину й вертається на кнопку
+test('шторки: фокус усередині, Esc закриває й повертає фокус на кнопку, що відкрила', async ({ page }) => {
+  await startGame(page);
+  for (const [button, title] of [['Меню', 'Меню'], ['Бали', 'Бали']]) {
+    const opener = page.getByRole('button', { name: button, exact: true });
+    // з клавіатури: Safari не фокусує кнопку від дотику, тож і повертати фокус тоді нікуди
+    await opener.focus(); await page.keyboard.press('Enter');
+    const sheet = page.getByRole('dialog', { name: title });
+    await expect(sheet).toBeVisible();
+    await expect(sheet.getByRole('button', { name: 'Закрити' })).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(sheet).toHaveCount(0);
+    await expect(opener).toBeFocused();
+  }
+});
