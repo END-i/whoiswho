@@ -40,6 +40,7 @@ export default {
   'setup.autoRead': '🗣 Читать вопросы вслух',
   'setup.autoReadHint': 'Карточка сама читает вопрос; «Слушать» — ещё раз, «Стоп» — остановить',
   'setup.autoReadLabel': 'Читать вопросы вслух',
+  'setup.settings': '⚙️ Настройки',
   'setup.design': '🎨 Вид карточки',
   'design.k': 'Блокнот',
   'design.g': 'Тихий',

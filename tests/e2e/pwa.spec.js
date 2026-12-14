@@ -1,6 +1,6 @@
 import { test, expect } from './fixtures.js';
 import { readFileSync } from 'node:fs';
-import { fresh, confirmAll, startGame, openQuestion, setPlayers } from './helpers.js';
+import { fresh, confirmAll, startGame, openQuestion, setPlayers, openSettings } from './helpers.js';
 
 // Запис трасування Playwright у WebKit ламає Cache Storage (put «вдається», але нічого не зберігається) —
 // це особливість інструмента, не гри: без трасування WebKit кешує нормально. Тому тут трасування вимкнене.
@@ -84,6 +84,7 @@ test('без затримки: файл питання просять уже п�
   let requestAt = null;
   // cg-01 («Для пар»): запис із незміненого тексту, тиша на початку відома (gs-01 переписано 19.11, запис видалено)
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('radiogroup', { name: 'Набір питань' }).getByRole('radio', { name: /Для пар/ }).click();
   await page.getByRole('button', { name: /Почати гру/ }).click();
@@ -110,10 +111,12 @@ test('озвучка для офлайну: лише за згодою («Зав
   // and WebKit on Linux keeps that entry broken (match() misses it). The context is clean anyway.
   confirmAll(page);
   await page.goto('/');
+  await openSettings(page);
   // без згоди нічого не качається: видно розмір і кнопку
   await expect(page.getByText(/Щоб озвучка працювала й без інтернету/)).toBeVisible();
   await page.waitForTimeout(300);
   expect(await page.evaluate(async () => !!(await (await caches.open('whoiswho-audio')).match('/audio/gs-01.mp3')))).toBe(false);
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText('Готово: 2 з 2')).toBeVisible();
   // згода запам'ятовується — далі нові записи докачуються самі
@@ -127,6 +130,7 @@ test('озвучка для офлайну: лише за згодою («Зав
   await page.getByRole('button', { name: 'Видалити', exact: true }).click();
   await expect(page.getByText(/Щоб озвучка працювала й без інтернету/)).toBeVisible();
   expect(await page.evaluate(() => caches.has('whoiswho-audio'))).toBe(false);
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText('Готово: 2 з 2')).toBeVisible();
 });
@@ -135,9 +139,12 @@ test('озвучка: обрив мережі — частина заванта�
   let fail = true;
   await page.route('**/audio/*.mp3', (r) => (fail && r.request().url().includes('gs-01') ? r.abort('internetdisconnected') : r.fulfill({ status: 200, contentType: 'audio/mpeg', body: MP3 })));
   await fresh(page);
+  await openSettings(page);
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText('Завантажено 1 з 2')).toBeVisible();
   fail = false;
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText('Готово: 2 з 2')).toBeVisible();
 });
@@ -146,6 +153,7 @@ test('озвучка для офлайну — лише вибраного на�
   const hits = await serveAudio(page);
   confirmAll(page);
   await page.goto('/');
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText('Готово: 2 з 2')).toBeVisible();
   hits.length = 0;
@@ -169,6 +177,7 @@ test('озвучка: змінив набір посеред завантаже�
   });
   confirmAll(page);
   await page.goto('/');
+  await openSettings(page);
   await page.getByRole('button', { name: 'Завантажити' }).click();
   await expect(page.getByText(/Завантажую… 0 з 2/)).toBeVisible();
   await page.getByRole('radiogroup', { name: 'Набір питань' }).getByRole('radio', { name: /Для пар/ }).click();

@@ -38,6 +38,7 @@ export default {
   'setup.autoRead': '🗣 Читати питання вголос',
   'setup.autoReadHint': 'Картка сама читає питання; «Слухати» — ще раз, «Стоп» — зупинити',
   'setup.autoReadLabel': 'Читати питання вголос',
+  'setup.settings': '⚙️ Налаштування',
   'setup.design': '🎨 Вигляд картки',
   'design.k': 'Блокнот',
   'design.g': 'Тихий',

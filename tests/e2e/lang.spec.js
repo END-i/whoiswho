@@ -1,10 +1,11 @@
 import { test, expect } from './fixtures.js';
-import { fresh, setPlayers, numberOf } from './helpers.js';
+import { fresh, setPlayers, numberOf, openSettings } from './helpers.js';
 
 const lang = (page, name) => page.getByRole('radio', { name });
 
 test('мова: за замовчуванням українська; «Русский» перекладає інтерфейс і зберігається після перезавантаження', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   await expect(lang(page, 'Українська')).toHaveAttribute('aria-checked', 'true');
   await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
   await lang(page, 'Русский').click();
@@ -13,6 +14,7 @@ test('мова: за замовчуванням українська; «Русс
   await expect(page.locator('html')).toHaveAttribute('lang', 'ru');
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Кто есть кто' })).toBeVisible();
+  await openSettings(page);
   await expect(lang(page, 'Русский')).toHaveAttribute('aria-checked', 'true');
   // назад
   await lang(page, 'Українська').click();
@@ -21,6 +23,7 @@ test('мова: за замовчуванням українська; «Русс
 
 test('мова змінюється й посеред гри: меню й підписи — російською', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('button', { name: /Почати гру/ }).click();
   await page.getByRole('button', { name: /Граємо!/ }).click();
@@ -37,6 +40,7 @@ test('гра російською: категорії й питання росі
   const MP3 = Buffer.from('ID3\u0003\u0000\u0000\u0000\u0000\u0000\u0000', 'binary');
   await page.route('**/audio/**/*.mp3', (r) => { hits.push(new URL(r.request().url()).pathname); r.fulfill({ status: 200, contentType: 'audio/mpeg', body: MP3 }); });
   await fresh(page);
+  await openSettings(page);
   await lang(page, 'Русский').click();
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('button', { name: /Начать игру/ }).click();
@@ -64,6 +68,7 @@ test('гра російською: категорії й питання росі
 
 test('історія російською: дата гри — російською, не українською', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   await lang(page, 'Русский').click();
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('button', { name: /Начать игру/ }).click();
@@ -83,6 +88,7 @@ test('російські питання — окремим файлом: укр�
   const js = [];
   page.on('request', (r) => { if (r.resourceType() === 'script') js.push(new URL(r.url()).pathname); });
   await fresh(page);
+  await openSettings(page);
   await expect(page.getByRole('radio', { name: /Сімейний/ })).toBeVisible();
   const ukOnly = js.length;
   await lang(page, 'Русский').click();

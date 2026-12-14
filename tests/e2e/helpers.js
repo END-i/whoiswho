@@ -91,3 +91,10 @@ export const look = (loc) => loc.evaluate((el) => {
   const cs = getComputedStyle(el);
   return { fg: hex(cs.color), bg: hex(b ? getComputedStyle(b).backgroundColor : '#ffffff'), size: parseFloat(cs.fontSize), weight: +cs.fontWeight };
 });
+
+/** Розгорнути «⚙️ Налаштування» на першому екрані (з 1.12.0 згорнуті; у грі — вже відкриті). */
+export async function openSettings(page) {
+  const b = page.getByRole('button', { name: /Налаштування|Настройки/ });
+  if ((await b.getAttribute('aria-expanded')) !== 'true') await b.click();
+  await expect(b).toHaveAttribute('aria-expanded', 'true');
+}

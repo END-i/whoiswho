@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures.js';
-import { fresh, setPlayers, openQuestion, startGame, saved } from './helpers.js';
+import { fresh, setPlayers, openQuestion, startGame, saved, openSettings } from './helpers.js';
 
 test.beforeEach(async ({ page }) => { await fresh(page); });
 
@@ -208,6 +208,7 @@ test('стрілка на схемі кола — на внутрішньому 
 
 test('налаштування: без заголовка «🔊 Звук» і без «посеред гри»; «Голос браузера» є лише там, де бракує записаної озвучки', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   await expect(page.getByRole('heading', { name: '🔊 Звук' })).toHaveCount(0);
   await expect(page.getByText(/посеред гри/)).toHaveCount(0);
   const sound = page.locator('section', { has: page.getByRole('switch', { name: 'Звуки' }) });
@@ -218,6 +219,7 @@ test('налаштування: без заголовка «🔊 Звук» і �
 
 test('налаштування: підписи перемикачів — у ⓘ (відкривається, закривається дотиком поза нею й Esc), екранний читач чує їх і так', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   const rows = [
     ['Автоматичний вибір питання', 'Категорію й карту вибирає гра — крутиш колесо.'],
     ['Звуки', 'Мелодія за бал'],
@@ -284,12 +286,14 @@ test('«Уся родина / Лише діти» — без зайвого пі
 
 test('вигляд картки: шість дизайнів, за замовчуванням «Блокнот»; вибір памʼятається й змінює картку', async ({ page }) => {
   await fresh(page);
+  await openSettings(page);
   const group = page.getByRole('radiogroup', { name: '🎨 Вигляд картки' });
   await expect(group.getByRole('radio')).toHaveText(['Блокнот', 'Тихий', 'Телешоу', 'Профіль', 'Ігрова карта', 'Розмова']);
   await expect(group.getByRole('radio', { name: 'Блокнот' })).toHaveAttribute('aria-checked', 'true');
   await group.getByRole('radio', { name: 'Телешоу' }).click();
   await expect(group.getByRole('radio', { name: 'Телешоу' })).toHaveAttribute('aria-checked', 'true');
   await page.reload();
+  await openSettings(page);
   await expect(page.getByRole('radio', { name: 'Телешоу' })).toHaveAttribute('aria-checked', 'true');
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('button', { name: /Почати гру/ }).click();
@@ -311,4 +315,34 @@ test('картка: ⓘ біля балів пояснює бали й проп�
   await expect(hint).toBeHidden();
   await expect(page.getByRole('dialog')).toBeVisible(); // Esc закриває лише підказку
   expect((await saved(page)).game.stats).toEqual({ answered: 0, skipped: 0 });
+});
+
+// простіший перший екран (беклог 18.11): гравці, набір і «Почати гру»; решта — у згорнутих «⚙️ Налаштування»
+test('перший екран: налаштування згорнуті, у заголовку видно вибране; у грі — одразу відкриті', async ({ page }) => {
+  const toggle = page.getByRole('button', { name: /Налаштування/ });
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await expect(toggle).toContainText('Українська · Блокнот');
+  for (const name of ['🌐 Мова', 'Звуки', 'Автоматичний вибір питання']) await expect(page.getByRole(name === '🌐 Мова' ? 'radiogroup' : 'switch', { name })).toBeHidden();
+  // гравці, набір, «Уся родина / Лише діти» й «Почати гру» — без розгортання
+  await expect(page.getByRole('radiogroup', { name: 'Набір питань' })).toBeVisible();
+  await expect(page.getByRole('radiogroup', { name: 'Аудиторія' })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Почати гру/ })).toBeVisible();
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.getByRole('radiogroup', { name: '🌐 Мова' })).toBeVisible();
+  // змінене видно й у згорнутому заголовку
+  await page.getByRole('switch', { name: 'Звуки' }).uncheck();
+  await page.getByRole('switch', { name: 'Автоматичний вибір питання' }).check();
+  await page.getByRole('radio', { name: 'Телешоу' }).click();
+  await toggle.click();
+  await expect(toggle).toContainText('Українська · Телешоу · 🎡 · 🔕');
+  await expect(page.getByRole('switch', { name: 'Звуки' })).toBeHidden();
+  // у грі «Гравці й налаштування» — щоб змінити налаштування, не треба нічого розгортати
+  await setPlayers(page, ['Оля', 'Тарас']);
+  await page.getByRole('button', { name: /Почати гру/ }).click();
+  await page.getByRole('button', { name: /Граємо!/ }).click();
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await page.getByRole('button', { name: /Гравці й налаштування/ }).click();
+  await expect(page.getByRole('button', { name: /Налаштування/ })).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.getByRole('switch', { name: 'Звуки' })).toBeVisible();
 });

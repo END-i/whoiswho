@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures.js';
-import { startGame, category, openCard, openQuestion, QUESTIONS, fresh, setDesign } from './helpers.js';
+import { startGame, category, openCard, openQuestion, QUESTIONS, fresh, setDesign, openSettings } from './helpers.js';
 import { DESIGNS } from '../../src/lib/designs.js';
 
 const noHorizontalScroll = (page) => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
@@ -106,6 +106,7 @@ for (const lang of ['Українська', 'Русский']) {
   test(`320 px, ${lang}: налаштування — перемикачі мови й «Уся родина / Лише діти» не вилазять за картку`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await fresh(page);
+    await openSettings(page);
     await page.getByRole('radio', { name: lang }).click();
     expect(await noHorizontalScroll(page)).toBe(true);
     const outside = await page.evaluate(() => [...document.querySelectorAll('section *')].filter((el) => {
@@ -135,6 +136,7 @@ for (const lang of ['Українська', 'Русский']) {
   test(`320 px, ${lang}: назви налаштувань з ⓘ вміщаються, емодзі — на одному рядку з назвою`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await fresh(page);
+    await openSettings(page);
     await page.getByRole('radio', { name: lang }).click();
     expect(await noHorizontalScroll(page)).toBe(true);
     for (const lbl of await page.locator('.tipped .lbl').all()) {

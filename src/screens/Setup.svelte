@@ -14,6 +14,10 @@
   let { players = $bindable(), settings = $bindable(), packs = [], gamePack = null, inGame, onstart, historyCount = 0, onhistory = () => {}, showInstall = false, oninstall = () => {}, onabout = () => {}, voiceAvailable = false, audioCount = 0, audioFull = false, wakeLock = true, audio = null } = $props();
   let photoFor = $state(null);
   const uid = $props.id(); // id для підписів і підказок ⓘ
+  // svelte-ignore state_referenced_locally — потрібне лише початкове значення: у грі блок налаштувань відкритий
+  let showOpts = $state(inGame);
+  // що зараз вибрано — видно й у згорнутому блоці
+  const optsSummary = $derived([LANG_NAMES[settings.lang], t(`design.${settings.design}`), settings.mode === 'wheel' && '🎡', !settings.sounds && '🔕'].filter(Boolean).join(' · '));
 
   const MIN = 2;
   const pack = $derived(packs.find((p) => p.id === (inGame ? gamePack : settings.pack)) ?? packs[0] ?? { minPlayers: 2, maxPlayers: 8 });
@@ -135,6 +139,13 @@
   {#if inGame}<p class="note">{t(pack.kids ? 'setup.audLocked' : 'setup.packLocked')}</p>{/if}
 </section>
 
+<!-- простіший перший екран (беклог 18.11): решта налаштувань — у згорнутому блоці з готовими значеннями;
+     у заголовку — коротко, що вибрано. Під час гри («Гравці й налаштування») блок одразу відкритий -->
+<button class="settings" aria-expanded={showOpts} aria-controls="{uid}-opts" onclick={() => (showOpts = !showOpts)}>
+  <span class="sum"><span class="lbl">{t('setup.settings')}</span><small>{optsSummary}</small></span>
+  <span class="chev" aria-hidden="true">▾</span>
+</button>
+<div id="{uid}-opts" class="optwrap" hidden={!showOpts}>
 <section class="panel opts">
   <div class="opt choice">
     <span class="lbl">{t('lang.label')}</span>
@@ -159,7 +170,6 @@
       {/each}
     </div>
   </div>
-  {#if !wakeLock}<p class="note">{t('setup.noWake')}</p>{/if}
 </section>
 
 <section class="panel opts">
@@ -195,6 +205,8 @@
     </div>
   {/if}
 </section>
+</div>
+{#if !wakeLock}<p class="note wake">{t('setup.noWake')}</p>{/if}
 
 {#if !fits}<p class="warn" role="status">{t('setup.limit', { pack: pack.title, limit })} {players.length > pack.maxPlayers ? t('setup.tooMany') : t('setup.tooFew')}</p>{/if}
 <button class="chunky start" disabled={!canStart} onclick={start}>{inGame ? t('setup.back') : t('setup.start')}</button>
@@ -226,6 +238,16 @@
   h1 { font-size: 34px; margin: 0; font-weight: 1000; letter-spacing: -.02em;
     background: linear-gradient(90deg, #FF7A1A, #E8467A 45%, #5B3DF0); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .hero p { margin: 4px 0 0; color: var(--dim); font-weight: 700; }
+  .settings {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px; margin-bottom: 14px; padding: 8px 16px; text-align: left;
+    background: var(--card); border: 2px solid var(--line); border-radius: 22px; box-shadow: 0 3px 0 var(--line);
+  }
+  /* вибране — другим рядком під назвою: справа в один рядок воно обрізалось уже на 390 px */
+  .settings .sum { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .settings small { color: var(--dim); font-size: 14px; font-weight: 700; }
+  .settings .chev { color: var(--dim); transition: transform .2s; }
+  .settings[aria-expanded='true'] .chev { transform: rotate(180deg); }
+  .note.wake { margin: 0 4px 14px; }
   .panel { background: var(--card); border: 2px solid var(--line); border-radius: 26px; padding: 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
   h2 { margin: 0 0 4px; font-size: 18px; font-weight: 900; }
   .circle { position: relative; width: min(100%, 300px); aspect-ratio: 1; margin: 0 auto; }

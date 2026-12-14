@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures.js';
-import { startGame, openQuestion, fresh, setPlayers } from './helpers.js';
+import { startGame, openQuestion, fresh, setPlayers, openSettings } from './helpers.js';
 
 // Підставний Wake Lock: записує запити й звільнення у window.__wl
 const fakeWakeLock = () => {
@@ -25,6 +25,7 @@ test('Wake Lock: екран тримається на екранах гри й �
 test('без Wake Lock — підказка вимкнути автоблокування', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: undefined }));
   await fresh(page);
+  await openSettings(page);
   await expect(page.getByText(/Вимкни автоблокування/)).toBeVisible();
 });
 
@@ -42,6 +43,7 @@ const fakeVoice = () => {
 test('голос браузера: картка сама читає питання українським голосом, «Слухати» — ще раз', async ({ page }) => {
   await page.addInitScript(fakeVoice);
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас']);
   const sw = page.getByRole('switch', { name: 'Голос браузера' });
   await expect(sw).toBeEnabled();
@@ -58,6 +60,7 @@ test('голос браузера: картка сама читає питанн
 test('автоозвучка: вимкнена в налаштуваннях — картка мовчить, доки не натиснуть «Слухати»', async ({ page }) => {
   await page.addInitScript(fakeVoice);
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('switch', { name: 'Голос браузера' }).check();
   const auto = page.getByRole('switch', { name: 'Читати питання вголос' });
@@ -75,6 +78,7 @@ test('автоозвучка: вимкнена в налаштуваннях —
 test('автоозвучка: картка з людиною, яку вибрала гра, — питання читається одразу й один раз (вибору гравця немає з 19.11)', async ({ page }) => {
   await page.addInitScript(fakeVoice);
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас', 'Мама']);
   await page.getByRole('switch', { name: 'Голос браузера' }).check();
   await page.getByRole('button', { name: /Почати гру/ }).click();
@@ -90,6 +94,7 @@ test('без українського голосу перемикач вимкн
   await page.addInitScript(() => Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
     getVoices: () => [{ lang: 'en-US' }], speak() {}, cancel() {}, addEventListener() {}, removeEventListener() {} } }));
   await fresh(page);
+  await openSettings(page);
   await expect(page.getByRole('switch', { name: 'Голос браузера' })).toBeDisabled();
   await expect(page.getByText('немає українського голосу')).toBeVisible();
   await setPlayers(page, ['Оля', 'Тарас']);
@@ -151,6 +156,7 @@ test('звук: «Вгадано» — мелодія, «Не вгадано» �
 test('«Цікаві факти»: після «Показати відповідь» відповідь звучить сама; «Слухати» — теж відповідь', async ({ page }) => {
   await page.addInitScript(fakeVoice);
   await fresh(page);
+  await openSettings(page);
   await setPlayers(page, ['Оля', 'Тарас']);
   await page.getByRole('switch', { name: 'Голос браузера' }).check();
   await page.getByRole('button', { name: /Почати гру/ }).click();
