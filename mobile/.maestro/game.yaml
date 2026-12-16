@@ -60,5 +60,8 @@ appId: com.endi.whoiswho
     element: ".*Поділитися.*"
     direction: DOWN
 - tapOn: ".*Поділитися.*"
-- waitForAnimationToEnd
+# саме меню телефона з нашою картинкою, а не підсумок під ним
+- extendedWaitUntil:
+    visible: ".*(Sharing|Share|whoiswho).*"
+    timeout: 30000
 - takeScreenshot: 07-share

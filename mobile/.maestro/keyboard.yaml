@@ -1,4 +1,4 @@
-# Те, чого браузер не перевірить: клавіатура не закриває поле внизу списку, а кнопка «Камера» відкриває камеру (Android).
+# Клавіатура не закриває поле внизу довгого списку гравців (у браузерних тестах клавіатури немає).
 appId: com.endi.whoiswho
 ---
 - launchApp:
@@ -6,7 +6,8 @@ appId: com.endi.whoiswho
 # не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
     visible: "Ім'я.*1"
-    timeout: 60000
+    timeout: 120000
+# нове поле одразу у фокусі, тож клавіатура відкрита весь час
 - repeat:
     times: 4
     commands:
@@ -15,20 +16,7 @@ appId: com.endi.whoiswho
           direction: DOWN
           timeout: 60000 # симулятор на GitHub буває дуже повільним
       - tapOn: ".*Додати гравця.*"
-      - pressKey: Enter
 - tapOn: "Ім'я.*6"
 - inputText: "Ira"
 - takeScreenshot: 11-keyboard
 - assertVisible: "Ira"
-- pressKey: Enter
-- runFlow:
-    when:
-      platform: Android
-    commands:
-      - tapOn: "Фото: Ira"
-      - assertVisible: ".*Камера.*"
-      - tapOn: ".*Камера.*"
-      - extendedWaitUntil:
-          notVisible: ".*Галерея.*"
-          timeout: 15000
-      - takeScreenshot: 12-camera

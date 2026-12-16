@@ -9,4 +9,8 @@ adb shell wm density 280
 adb shell settings put global hide_error_dialogs 1 # «Pixel Launcher isn't responding» закривало гру
 adb shell am wait-for-broadcast-idle > /dev/null || true
 adb install -r "$1"
-maestro test --test-output-dir maestro-out mobile/.maestro/game.yaml mobile/.maestro/setup.yaml
+failed=0
+for flow in camera game keyboard; do
+  maestro test --test-output-dir "maestro-out/$flow" "mobile/.maestro/$flow.yaml" || failed=1
+done
+exit $failed
