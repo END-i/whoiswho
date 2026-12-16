@@ -49,6 +49,13 @@
     players.push(assignColors([...players, { id: newId(), name: '', photo: null, template: null, tplPos: { x: 0, y: 0, s: 1 } }]).at(-1));
     requestAnimationFrame(() => document.querySelectorAll('.players input')[players.length - 1]?.focus());
   }
+  // «Далі» на клавіатурі: наступне ім'я, а після останнього — сховати клавіатуру (вона закривала «Почати гру»)
+  function nextName(e, i) {
+    if (e.key !== 'Enter' || e.isComposing) return;
+    e.preventDefault();
+    const next = e.currentTarget.closest('.players').querySelectorAll('input')[i + 1];
+    if (next) next.focus(); else e.currentTarget.blur();
+  }
   function remove(i) {
     if (players.length <= MIN) return;
     const who = players[i].name.trim() || t('setup.playerNom', { n: i + 1 });
@@ -82,7 +89,7 @@
         <button class="ph" onclick={() => (photoFor = i)} aria-label={t('setup.photoFor', { name: p.name || t('setup.playerNom', { n: i + 1 }) })}>
           <Avatar player={p} size={50} /><span class="cam" aria-hidden="true">📷</span>
         </button>
-        <input bind:value={p.name} placeholder={t('setup.namePh', { n: i + 1 })} maxlength="16" autocomplete="off" enterkeyhint="next" aria-label={t('setup.nameLabel', { n: i + 1 })} />
+        <input bind:value={p.name} placeholder={t('setup.namePh', { n: i + 1 })} maxlength="16" autocomplete="off" enterkeyhint={i < players.length - 1 ? 'next' : 'done'} onkeydown={(e) => nextName(e, i)} aria-label={t('setup.nameLabel', { n: i + 1 })} />
         <div class="ord">
           <button onclick={() => move(i, -1)} disabled={i === 0} aria-label={t('setup.up')}>▲</button>
           <button onclick={() => move(i, 1)} disabled={i === players.length - 1} aria-label={t('setup.down')}>▼</button>

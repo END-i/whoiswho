@@ -35,6 +35,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,woff2,png,svg,txt}'],
         globIgnores: ['audio/**'],
         navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/privacy/], // сторінка приватності — сама по собі, а не гра
         cleanupOutdatedCaches: true,
         runtimeCaching: [{
           urlPattern: ({ url }) => url.pathname.startsWith('/audio/') && url.pathname.endsWith('.mp3'),

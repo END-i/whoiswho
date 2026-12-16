@@ -338,3 +338,16 @@ test('320 px: звичайне ім\'я вміщається в поле, а н�
     expect(w.text, JSON.stringify(w)).toBeLessThanOrEqual(w.room);
   }
 });
+
+test('«Далі» на клавіатурі веде до наступного імені, а після останнього ховає клавіатуру', async ({ page }) => {
+  const inputs = page.locator('.players input');
+  await expect(inputs.nth(0)).toHaveAttribute('enterkeyhint', 'next');
+  await expect(inputs.nth(1)).toHaveAttribute('enterkeyhint', 'done');
+  await inputs.nth(0).fill('Оля');
+  await inputs.nth(0).press('Enter');
+  await expect(inputs.nth(1)).toBeFocused();
+  await page.keyboard.type('Тарас');
+  await page.keyboard.press('Enter');
+  await expect(inputs.nth(1)).not.toBeFocused();
+  await expect(inputs.nth(1)).toHaveValue('Тарас');
+});

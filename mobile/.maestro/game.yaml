@@ -9,9 +9,10 @@ appId: com.endi.whoiswho
 - takeScreenshot: 01-start
 - tapOn: "Ім'я.*1"
 - inputText: "Olya"
-- tapOn: "Ім'я.*2"
+# «Далі» на клавіатурі веде до другого імені, а потім ховає клавіатуру
+- pressKey: Enter
 - inputText: "Taras"
-- tapOn: "Хто є хто"
+- pressKey: Enter
 - scrollUntilVisible:
     element: ".*Почати гру.*"
     direction: DOWN

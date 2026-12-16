@@ -165,6 +165,21 @@ npm run audio -- --engine gemini --stressed
 
 Перевірити опубліковану версію тими самими e2e: `E2E_BASE_URL=https://whoiswho-akj.pages.dev npm run test:e2e`.
 
+## Застосунки (iOS та Android)
+
+`mobile/` — оболонка на Expo (React Native): WebView з усією грою всередині, а «екран не гасне», «Поділитися» й «Назад» — нативні. Набору 18+ у застосунках немає. Реліз у магазини — `docs/stores.md`.
+
+```bash
+npm run build:app      # гра для застосунку → mobile/www (без цього prebuild зупиниться)
+npm run test:e2e:app   # ця збірка у Chromium і WebKit, відкрита з файлу
+cd mobile && npm ci
+npm test && npm run typecheck
+npx expo prebuild      # генерує ios/ і android/ (у git їх немає)
+npx expo run:android   # потрібен Android Studio; run:ios — Xcode
+```
+
+Без Xcode й Android Studio: обидва застосунки збирає й перевіряє GitHub Actions (`.github/workflows/mobile.yml`), готовий APK — в артефактах запуску.
+
 ## Приватність
 
 Імена, фото й прогрес зберігаються лише в браузері цього телефона (localStorage). Надсилається лише звіт про технічну помилку, якщо вона сталася: текст помилки, місце в коді, сторінка, версія, браузер — без імен, фото, питань і відповідей (`src/lib/reporter.js` → `/api/error` → база D1 `pet-errors`, зберігається 30 днів). «Видалити всі фото» в налаштуваннях стирає фото й шаблони.
@@ -180,6 +195,7 @@ public/fonts/           шрифт Nunito (OFL, див. OFL.txt)
 public/icons/           іконки PWA (джерело — icon.svg, PNG — npm run icons)
 public/audio/           озвучка, якщо згенерована
 scripts/                генерація аудіо й іконок
-tests/                  юніт-тести; tests/e2e — Playwright
+mobile/                 застосунки iOS та Android (Expo)
+tests/                  юніт-тести; tests/e2e — Playwright; tests/e2e-app — збірка для застосунків
 docs/                   roadmap і беклог
 ```
