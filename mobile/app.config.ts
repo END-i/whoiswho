@@ -14,14 +14,18 @@ const config: ExpoConfig = {
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',
   backgroundColor: LIGHT,
+  locales: { ru: './locales/ru.json' }, // назва й запити дозволів російською
   ios: {
     bundleIdentifier: APP_ID,
     buildNumber: String(buildNumber(version)),
-    supportsTablet: true,
+    // на iPad іде як iPhone-застосунок: горизонтальний екран і ділення екрана гра не підтримує, окремі скриншоти iPad не потрібні
+    supportsTablet: false,
     infoPlist: {
       CFBundleDevelopmentRegion: 'uk',
       CFBundleLocalizations: ['uk', 'ru'],
       ITSAppUsesNonExemptEncryption: false,
+      // уся гра всередині — незахищені з'єднання потрібні лише серверу розробки в локальній мережі
+      NSAppTransportSecurity: { NSAllowsArbitraryLoads: false, NSAllowsLocalNetworking: true },
       NSCameraUsageDescription: 'Щоб сфотографувати гравця. Фото лишається тільки на цьому телефоні.',
       NSPhotoLibraryUsageDescription: 'Щоб вибрати фото гравця. Фото лишається тільки на цьому телефоні.',
     },

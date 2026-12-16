@@ -48,7 +48,7 @@ appId: com.endi.whoiswho
 - tapOn: "Меню"
 - tapOn: ".*Завершити гру.*"
 - takeScreenshot: 05-confirm
-- tapOn: "OK|Ok|ОК|Гаразд"
+- tapOn: "Так"
 - extendedWaitUntil:
     visible: "Гра завершена!"
     timeout: 10000

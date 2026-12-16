@@ -11,7 +11,7 @@
 
   // players — масив { id, name, photo, template } ($state у App, змінюється на місці)
   // packs — описи наборів (meta.pack) у порядку показу; gamePack — набір поточної гри
-  let { players = $bindable(), settings = $bindable(), packs = [], gamePack = null, inGame, onstart, historyCount = 0, onhistory = () => {}, showInstall = false, oninstall = () => {}, onabout = () => {}, voiceAvailable = false, audioCount = 0, audioFull = false, wakeLock = true, audio = null } = $props();
+  let { players = $bindable(), settings = $bindable(), packs = [], gamePack = null, inGame, ask, onstart, historyCount = 0, onhistory = () => {}, showInstall = false, oninstall = () => {}, onabout = () => {}, voiceAvailable = false, audioCount = 0, audioFull = false, wakeLock = true, audio = null } = $props();
   let photoFor = $state(null);
   const uid = $props.id(); // id для підписів і підказок ⓘ
   // svelte-ignore state_referenced_locally — потрібне лише початкове значення: у грі блок налаштувань відкритий
@@ -32,14 +32,14 @@
     : t('setup.limitRange', { min: pack.minPlayers, max: pack.maxPlayers }));
 
   const ADULT_Q = () => t('setup.adultConfirm');
-  function choosePack(p) {
+  async function choosePack(p) {
     if (p.id === settings.pack) return;
-    if (p.adults && !confirm(ADULT_Q())) return;
+    if (p.adults && !(await ask(ADULT_Q()))) return;
     settings.pack = p.id;
   }
   // 18+ — підтвердження ще й перед кожною новою грою: телефон міг перейти до дітей
-  function start() {
-    if (!inGame && pack.adults && !confirm(ADULT_Q())) return;
+  async function start() {
+    if (!inGame && pack.adults && !(await ask(ADULT_Q()))) return;
     onstart();
   }
 
@@ -56,14 +56,14 @@
     const next = e.currentTarget.closest('.players').querySelectorAll('input')[i + 1];
     if (next) next.focus(); else e.currentTarget.blur();
   }
-  function remove(i) {
+  async function remove(i) {
     if (players.length <= MIN) return;
     const who = players[i].name.trim() || t('setup.playerNom', { n: i + 1 });
-    if (inGame && !confirm(t('setup.removeConfirm', { who }))) return;
+    if (inGame && !(await ask(t('setup.removeConfirm', { who })))) return;
     players.splice(i, 1);
   }
-  function clearPhotos() {
-    if (!confirm(t('setup.clearPhotosConfirm'))) return;
+  async function clearPhotos() {
+    if (!(await ask(t('setup.clearPhotosConfirm')))) return;
     for (const p of players) { p.photo = null; p.template = null; p.tplPos = { x: 0, y: 0, s: 1 }; }
   }
   function move(i, d) {

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BackHandler, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
+import { Alert, BackHandler, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
@@ -7,7 +7,7 @@ import { File, Paths } from 'expo-file-system';
 import * as Sharing from 'expo-sharing';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { ASK_BACK, parseMessage, routeUrl } from './bridge';
+import { answerScript, ASK_BACK, parseMessage, routeUrl } from './bridge';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -39,6 +39,10 @@ function Game() {
     const m = parseMessage(e.nativeEvent.data);
     if (m?.type === 'awake') (m.on ? activateKeepAwakeAsync() : deactivateKeepAwake()).catch(() => {});
     else if (m?.type === 'share') share(m.name, m.data).catch(() => {}); // закрили меню — не помилка
+    else if (m?.type === 'confirm') {
+      const answer = (yes: boolean) => () => web.current?.injectJavaScript(answerScript(m.id, yes));
+      Alert.alert('', m.text, [{ text: m.no, style: 'cancel', onPress: answer(false) }, { text: m.yes, onPress: answer(true) }], { cancelable: false });
+    }
     else if (m?.type === 'back' && !m.handled) BackHandler.exitApp();
   }, []);
 

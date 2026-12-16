@@ -46,12 +46,15 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version-file: .node-version, cache: npm, cache-dependency-path: mobile/package-lock.json }
       - uses: actions/setup-java@v5
-        with: { distribution: temurin, java-version: '17' }
+        with: { distribution: temurin, java-version: '17', cache: gradle, cache-dependency-path: mobile/package-lock.json }
       - uses: actions/download-artifact@v7
         with: { name: www, path: mobile/www }
       - run: npm ci && npx expo prebuild --platform android --no-install
         working-directory: mobile
       # arm64 — телефони, x86_64 — емулятор; підпис тестовий, для магазину потрібен свій
+      # сховище плагінів Gradle іноді не відповідає — друга спроба через пів хвилини
+      - run: ./gradlew projects -q --no-daemon || { sleep 30; ./gradlew projects -q --no-daemon; }
+        working-directory: mobile/android
       - run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,x86_64
         working-directory: mobile/android
       - uses: actions/upload-artifact@v7

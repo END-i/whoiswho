@@ -1,19 +1,28 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ASK_BACK, parseMessage, routeUrl } from '../src/bridge.ts';
+import { answerScript, ASK_BACK, parseMessage, routeUrl } from '../src/bridge.ts';
 import { buildNumber } from '../version.ts';
 
 test('parseMessage: лише відомі повідомлення; ім\'я файлу — без шляхів', () => {
   assert.deepEqual(parseMessage('{"type":"awake","on":true}'), { type: 'awake', on: true });
   assert.deepEqual(parseMessage('{"type":"back","handled":false}'), { type: 'back', handled: false });
   assert.deepEqual(parseMessage('{"type":"share","name":"a.png","data":"iVB"}'), { type: 'share', name: 'a.png', data: 'iVB' });
-  for (const bad of ['', 'null', '{"type":"awake"}', '{"type":"share","name":"../a.png","data":"x"}', '{"type":"share","name":"a.png"}', '{"type":"x"}']) assert.equal(parseMessage(bad), null, bad);
+  const ask = { type: 'confirm', id: 1, text: 'Завершити гру?', yes: 'Так', no: 'Скасувати' };
+  assert.deepEqual(parseMessage(JSON.stringify(ask)), ask);
+  for (const bad of ['', 'null', '{"type":"confirm","id":"1);x(","text":"","yes":"","no":""}', '{"type":"confirm","id":1,"text":"x"}', '{"type":"awake"}', '{"type":"share","name":"../a.png","data":"x"}', '{"type":"share","name":"a.png"}', '{"type":"x"}']) assert.equal(parseMessage(bad), null, bad);
 });
 
 test('ASK_BACK: питає гру; немає __back — не оброблено', () => {
   const ask = (win: object) => { let out = ''; new Function('window', ASK_BACK)({ ...win, ReactNativeWebView: { postMessage: (m: string) => { out = m; } } }); return parseMessage(out); };
   assert.deepEqual(ask({}), { type: 'back', handled: false });
   assert.deepEqual(ask({ __back: () => true }), { type: 'back', handled: true });
+});
+
+test('answerScript: відповідь доходить до гри; гра ще не завантажилась — без помилки', () => {
+  const got: unknown[] = [];
+  new Function('window', answerScript(3, true))({ __answer: (...a: unknown[]) => got.push(a) });
+  new Function('window', answerScript(4, false))({});
+  assert.deepEqual(got, [[3, true]]);
 });
 
 test('routeUrl: гра лишається, https — у браузер, решта — ні', () => {

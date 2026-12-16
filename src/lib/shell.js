@@ -15,8 +15,14 @@ export function createShell(win = globalThis.window) {
   const native = win?.ReactNativeWebView;
   if (!native) return null;
   const post = (msg) => native.postMessage(JSON.stringify(msg));
+  const asked = new Map(); // номер питання → resolve
+  let last = 0;
+  // відповідь оболонки на 'confirm' (answerScript у mobile/src/bridge.ts)
+  win.__answer = (id, yes) => { asked.get(id)?.(yes); asked.delete(id); };
   return {
     post,
+    // системний confirm() у WebView негарний: на iPhone кнопки завжди англійські, на Android у заголовку адреса файлу
+    confirm: (text, { yes, no }) => new Promise((resolve) => { asked.set(++last, resolve); post({ type: 'confirm', id: last, text, yes, no }); }),
     nav: {
       wakeLock: {
         request: async () => { post({ type: 'awake', on: true }); return { release: async () => post({ type: 'awake', on: false }) }; },

@@ -4,6 +4,8 @@ export default {
   'app.title': 'Кто есть кто',
   'common.of': '{a} из {b}',
   'common.back': 'Назад',
+  'common.yes': 'Да',
+  'common.cancel': 'Отмена',
   'common.close': 'Закрыть',
   'common.info': 'Что это: {what}',
   // налаштування

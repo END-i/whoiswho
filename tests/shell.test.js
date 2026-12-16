@@ -19,6 +19,16 @@ test('createShell: на сайті моста немає; у застосунк�
   assert.deepEqual(new Uint8Array(Buffer.from(sent[0].data, 'base64')), bytes);
 });
 
+test('confirm: кожне питання отримує свою відповідь від оболонки', async () => {
+  const sent = [];
+  const win = { ReactNativeWebView: { postMessage: (m) => sent.push(JSON.parse(m)) } };
+  const { confirm } = createShell(win);
+  const a = confirm('Перше?', { yes: 'Так', no: 'Скасувати' }), b = confirm('Друге?', { yes: 'Так', no: 'Скасувати' });
+  assert.deepEqual(sent[0], { type: 'confirm', id: 1, text: 'Перше?', yes: 'Так', no: 'Скасувати' });
+  win.__answer(2, false); win.__answer(1, true); win.__answer(9, true); // невідомий номер — нічого
+  assert.deepEqual([await a, await b], [true, false]);
+});
+
 test('backAction: куди веде «Назад» на кожному екрані', () => {
   assert.equal(backAction({ screen: 'categories', sheet: true }), 'sheet');
   assert.equal(backAction({ screen: 'grid' }), 'categories');

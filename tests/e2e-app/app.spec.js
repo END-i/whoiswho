@@ -6,7 +6,7 @@ const sent = (page, type) => page.evaluate((t) => window.__sent.filter((m) => m.
 const back = (page) => page.evaluate(() => window.__back());
 
 test.beforeEach(async ({ page }) => {
-  page.on('dialog', (d) => d.accept());
+  page.on('dialog', () => { throw new Error('у застосунку питає оболонка, а не браузер'); });
   await page.addInitScript(() => { window.__sent = []; window.ReactNativeWebView = { postMessage: (m) => window.__sent.push(JSON.parse(m)) }; });
   await page.goto(GAME);
   await expect(page.getByRole('heading', { name: 'Хто є хто' })).toBeVisible();
@@ -44,6 +44,15 @@ test('гра з файлу: озвучка грає, екран не гасне,
   await page.getByRole('button', { name: 'Вгадано', exact: true }).click();
   await page.getByRole('button', { name: 'Меню' }).click();
   await page.getByRole('button', { name: /Завершити гру/ }).click();
+  await expect.poll(async () => (await sent(page, 'confirm')).length).toBe(1);
+  const [q] = await sent(page, 'confirm');
+  expect(q).toMatchObject({ yes: 'Так', no: 'Скасувати' });
+  await page.evaluate((id) => window.__answer(id, false), q.id);
+  await expect(page.getByRole('heading', { name: 'Вибери категорію' })).toBeVisible(); // «Скасувати» — гра триває
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await page.getByRole('button', { name: /Завершити гру/ }).click();
+  await expect.poll(async () => (await sent(page, 'confirm')).length).toBe(2);
+  await page.evaluate((id) => window.__answer(id, true), (await sent(page, 'confirm'))[1].id);
   await expect.poll(async () => (await sent(page, 'awake')).at(-1)?.on).toBe(false);
   await page.getByRole('button', { name: /Поділитися/ }).click();
   await expect.poll(async () => (await sent(page, 'share')).length).toBe(1);

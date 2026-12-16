@@ -4,6 +4,8 @@ export default {
   'app.title': 'Хто є хто',
   'common.of': '{a} з {b}',
   'common.back': 'Назад',
+  'common.yes': 'Так',
+  'common.cancel': 'Скасувати',
   // налаштування
   'setup.limitExact': ['рівно {n} гравець', 'рівно {n} гравці', 'рівно {n} гравців'],
   'setup.limitRange': 'від {min} до {max} гравців',

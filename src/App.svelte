@@ -32,6 +32,8 @@
   import { createShell, backAction } from './lib/shell.js';
 
   const shell = createShell(); // у застосунку — міст до нативної оболонки, на сайті null
+  // питання «так чи ні»: у застосунку — нативне вікно з кнопками мовою гри, на сайті — вікно браузера
+  const ask = async (text) => (shell ? shell.confirm(text, { yes: t('common.yes'), no: t('common.cancel') }) : confirm(text));
 
   // Набори питань читаються один раз під час старту: кожен файл у src/data/packs — окремий набір,
   // у src/data/packs/ru — той самий набір російською (ті самі id); немає перекладу — українською.
@@ -161,7 +163,7 @@
     audioDone = result.done;
   }
   async function removeAudio() {
-    if (!confirm(t('app.removeAudio'))) return;
+    if (!(await ask(t('app.removeAudio')))) return;
     loader.stop(); audioBusy = false;
     await clearAudio(cacheDeps); audioDone = 0; settings.offline = false;
   }
@@ -267,20 +269,20 @@
     history = addRecord(history, gameRecord($state.snapshot(game), names, { finished: true }));
     game = endGame(game); selected = null; sheet = null; screen = 'summary';
   }
-  function newGameAsk() {
+  async function newGameAsk() {
     if (game && !game.over) {
-      if (!confirm(t('app.newGameConfirm'))) return;
+      if (!(await ask(t('app.newGameConfirm')))) return;
       history = addRecord(history, gameRecord($state.snapshot(game), names, { finished: false }));
     }
     game = null; catId = null; selected = null; sheet = null; screen = 'setup';
   }
-  function endAsk() {
+  async function endAsk() {
     sheet = null;
-    if (confirm(t('app.endConfirm'))) finishGame();
+    if (await ask(t('app.endConfirm'))) finishGame();
   }
   function openHistory() { historyFrom = screen; sheet = null; screen = 'history'; }
-  function clearHistory() {
-    if (confirm(t('app.clearHistory'))) history = [];
+  async function clearHistory() {
+    if (await ask(t('app.clearHistory'))) history = [];
   }
   const go = (s) => { sheet = null; screen = s; };
   // кнопка «Назад» на Android: оболонка питає гру; false — далі нікуди, застосунок згортається
@@ -305,7 +307,7 @@
       <ul>{#each errors as e}<li>{e}</li>{/each}</ul>
     </section>
   {:else if screen === 'setup'}
-    <Setup bind:players bind:settings packs={packOrder.map((id) => packs[id].meta.pack)} gamePack={game?.pack} inGame={!!game} onstart={start} historyCount={history.length} onhistory={openHistory} showInstall={installKind !== 'installed'} oninstall={openInstall} onabout={openAbout} voiceAvailable={!!voice} audioCount={audioIds.size} wakeLock={wakeSupported(shell?.nav)}
+    <Setup {ask} bind:players bind:settings packs={packOrder.map((id) => packs[id].meta.pack)} gamePack={game?.pack} inGame={!!game} onstart={start} historyCount={history.length} onhistory={openHistory} showInstall={installKind !== 'installed'} oninstall={openInstall} onabout={openAbout} voiceAvailable={!!voice} audioCount={audioIds.size} wakeLock={wakeSupported(shell?.nav)}
       audioFull={audioFull} audio={{ total: audioTotal, done: audioDone, busy: audioBusy, mb: audioMb, fetch: fetchAudio, remove: removeAudio }} />
   {:else if screen === 'rules'}
     <Rules rules={data.meta.rules} again={!!rulesFrom}
