@@ -5,7 +5,7 @@
 </script>
 
 <header>
-  <button class="icon" onclick={onback} aria-label={t('common.back')}>←</button>
+  <button class="icon" data-back onclick={onback} aria-label={t('common.back')}>←</button>
   <h1>{t('install.title')}</h1>
 </header>
 <p class="lead">{t('install.lead')}</p>

@@ -1,0 +1,60 @@
+# Справжній застосунок: нова гра, картка, перезапуск посеред гри, підсумок. Імена латиницею: Maestro не вводить кирилицю на Android.
+appId: com.endi.whoiswho
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Хто є хто"
+    timeout: 60000
+- takeScreenshot: 01-start
+- tapOn: "Ім'я.*1"
+- inputText: "Olya"
+- tapOn: "Ім'я.*2"
+- inputText: "Taras"
+- tapOn: "Хто є хто"
+- scrollUntilVisible:
+    element: ".*Почати гру.*"
+    direction: DOWN
+- takeScreenshot: 02-names
+- tapOn: ".*Почати гру.*"
+- tapOn: ".*Граємо!.*"
+- assertVisible: "Вибери категорію"
+- takeScreenshot: 03-categories
+- tapOn: "Вгадай.*"
+- tapOn: "Карта 1"
+- extendedWaitUntil:
+    visible: "Вгадано"
+    timeout: 10000
+- takeScreenshot: 04-card
+# гра збережена: після перезапуску відкрита та сама картка
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Вгадано"
+    timeout: 60000
+- tapOn: "Вгадано"
+- assertVisible: "Вибери категорію"
+# «Назад» (лише Android): закриває меню, а не застосунок
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - tapOn: "Меню"
+      - assertVisible: ".*Завершити гру.*"
+      - back
+      - assertNotVisible: ".*Завершити гру.*"
+      - assertVisible: "Вибери категорію"
+- tapOn: "Меню"
+- tapOn: ".*Завершити гру.*"
+- takeScreenshot: 05-confirm
+- tapOn: "OK|Ok|ОК|Гаразд"
+- extendedWaitUntil:
+    visible: "Гра завершена!"
+    timeout: 10000
+- takeScreenshot: 06-summary
+- scrollUntilVisible:
+    element: ".*Поділитися.*"
+    direction: DOWN
+- tapOn: ".*Поділитися.*"
+- waitForAnimationToEnd
+- takeScreenshot: 07-share

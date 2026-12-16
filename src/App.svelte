@@ -29,6 +29,9 @@
   import { cleanLang } from './lib/i18n.js';
   import { cleanDesign } from './lib/designs.js';
   import { loadRuFiles } from './ru-packs.js';
+  import { createShell, backAction } from './lib/shell.js';
+
+  const shell = createShell(); // у застосунку — міст до нативної оболонки, на сайті null
 
   // Набори питань читаються один раз під час старту: кожен файл у src/data/packs — окремий набір,
   // у src/data/packs/ru — той самий набір російською (ті самі id); немає перекладу — українською.
@@ -92,7 +95,7 @@
   const byId = $derived(new Map(data ? data.questions.map((q) => [q.id, q]) : []));
   let historyFrom = $state('setup');
   // ---------- встановлення ----------
-  const installKind = platform(navigator.userAgent, { standalone: isStandalone(), maxTouchPoints: navigator.maxTouchPoints || 0 });
+  const installKind = platform(navigator.userAgent, { standalone: !!shell || isStandalone(), maxTouchPoints: navigator.maxTouchPoints || 0 });
   let installPrompt = $state(null); // подія Android «можна встановити»
   let installFrom = $state('setup');
   const onBeforeInstall = (e) => { e.preventDefault(); installPrompt = e; };
@@ -163,6 +166,7 @@
     await clearAudio(cacheDeps); audioDone = 0; settings.offline = false;
   }
   function syncAudio() {
+    if (shell) return; // у застосунку вся озвучка вже на телефоні — качати нічого
     const lang = settings.lang, key = offlineKey(), ids = offlineIds();
     if (loader.key !== key) { loader.stop(); audioBusy = false; }
     audioDone = 0; audioTotal = ids.length;
@@ -178,7 +182,7 @@
   $effect(() => { settings.lang; settings.pack; game?.pack; untrack(syncAudio); });
 
   // ---------- екран не гасне під час гри ----------
-  const wake = createWakeLock();
+  const wake = createWakeLock({ nav: shell?.nav });
   $effect(() => { wake.set(screen === 'categories' || screen === 'grid'); });
   onDestroy(() => { wake.dispose(); synth?.removeEventListener?.('voiceschanged', loadVoices); window.removeEventListener('beforeinstallprompt', onBeforeInstall); window.removeEventListener('whoiswho:update', onUpdate); });
   const orderPlayers = $derived(game ? game.order.map((id) => players.find((p) => p.id === id)).filter(Boolean) : players);
@@ -279,6 +283,17 @@
     if (confirm(t('app.clearHistory'))) history = [];
   }
   const go = (s) => { sheet = null; screen = s; };
+  // кнопка «Назад» на Android: оболонка питає гру; false — далі нікуди, застосунок згортається
+  function goBack() {
+    const open = document.querySelector('.sheet'); // меню, бали або фото (вона відкрита всередині Setup)
+    const action = backAction({ screen, sheet: !!open, card: !!selected, inGame: !!game });
+    if (action === 'sheet') document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    else if (action === 'categories') { catId = null; pending = null; screen = 'categories'; }
+    else if (action === 'screen') document.querySelector('[data-back]')?.click();
+    else if (action === 'game') document.querySelector('.start:not(:disabled)')?.click();
+    return action !== null;
+  }
+  if (shell) window.__back = goBack;
 </script>
 
 <main>
@@ -288,15 +303,15 @@
       <ul>{#each errors as e}<li>{e}</li>{/each}</ul>
     </section>
   {:else if screen === 'setup'}
-    <Setup bind:players bind:settings packs={packOrder.map((id) => packs[id].meta.pack)} gamePack={game?.pack} inGame={!!game} onstart={start} historyCount={history.length} onhistory={openHistory} showInstall={installKind !== 'installed'} oninstall={openInstall} onabout={openAbout} voiceAvailable={!!voice} audioCount={audioIds.size} wakeLock={wakeSupported()}
+    <Setup bind:players bind:settings packs={packOrder.map((id) => packs[id].meta.pack)} gamePack={game?.pack} inGame={!!game} onstart={start} historyCount={history.length} onhistory={openHistory} showInstall={installKind !== 'installed'} oninstall={openInstall} onabout={openAbout} voiceAvailable={!!voice} audioCount={audioIds.size} wakeLock={wakeSupported(shell?.nav)}
       audioFull={audioFull} audio={{ total: audioTotal, done: audioDone, busy: audioBusy, mb: audioMb, fetch: fetchAudio, remove: removeAudio }} />
   {:else if screen === 'rules'}
     <Rules rules={data.meta.rules} again={!!rulesFrom}
       onok={() => { if (!rulesSeen.includes(game.pack)) rulesSeen = [...rulesSeen, game.pack]; screen = rulesFrom || 'categories'; rulesFrom = null; }} />
   {:else if screen === 'summary'}
-    <Summary {game} {players} {names} onnew={newGameAsk} onhistory={openHistory} />
+    <Summary nav={shell?.nav} {game} {players} {names} onnew={newGameAsk} onhistory={openHistory} />
   {:else if screen === 'about'}
-    <About onback={() => (screen = aboutFrom === 'about' ? 'setup' : aboutFrom)} />
+    <About inApp={!!shell} onback={() => (screen = aboutFrom === 'about' ? 'setup' : aboutFrom)} />
   {:else if screen === 'install'}
     <Install kind={installKind} canPrompt={!!installPrompt} oninstall={installNow} onback={() => (screen = installFrom === 'install' ? 'setup' : installFrom)} />
   {:else if screen === 'history'}

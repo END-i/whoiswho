@@ -1,0 +1,109 @@
+# Застосунки iOS та Android: збірка й справжня гра в емуляторі/симуляторі (Maestro).
+# Готовий APK для свого телефона — в артефактах запуску (android-apk).
+name: Mobile
+on:
+  push:
+    branches: [main, mobile-app]
+    paths: &paths ['mobile/**', 'src/**', 'public/audio/**', 'scripts/**', 'tests/e2e-app/**', 'package.json', 'package-lock.json', 'vite.app.config.js', 'playwright.app.config.js', '.github/workflows/mobile.yml']
+  pull_request:
+    paths: *paths
+  workflow_dispatch:
+
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  game:
+    name: Game build and checks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: '**/package-lock.json' }
+      - run: npm ci
+      - run: npm ci
+        working-directory: mobile
+      - run: npm run build:app
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e:app
+        env: { CI: '1' }
+      - run: npm run typecheck && npm test
+        working-directory: mobile
+      - uses: actions/upload-artifact@v7
+        with: { name: www, path: mobile/www, retention-days: 1 }
+
+  android:
+    name: Android
+    needs: game
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/download-artifact@v7
+        with: { name: www, path: mobile/www }
+      - run: npm ci && npx expo prebuild --platform android --no-install
+        working-directory: mobile
+      # arm64 — телефони, x86_64 — емулятор; підпис тестовий, для магазину потрібен свій
+      - run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,x86_64
+        working-directory: mobile/android
+      - uses: actions/upload-artifact@v7
+        with: { name: android-apk, path: mobile/android/app/build/outputs/apk/release/*.apk, retention-days: 30 }
+      - run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_7
+          script: |
+            adb install -r mobile/android/app/build/outputs/apk/release/app-release.apk
+            maestro test --test-output-dir maestro-out mobile/.maestro/game.yaml || { adb logcat -d -t 400 > maestro-out/logcat.txt; exit 1; }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: android-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }
+
+  ios:
+    name: iOS
+    needs: game
+    runs-on: macos-26
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/download-artifact@v7
+        with: { name: www, path: mobile/www }
+      - run: npm ci && npx expo prebuild --platform ios --no-install
+        working-directory: mobile
+      - run: pod install
+        working-directory: mobile/ios
+      - name: Build for the simulator
+        working-directory: mobile/ios
+        run: |
+          set -o pipefail
+          ws=$(ls -d *.xcworkspace)
+          xcodebuild -workspace "$ws" -scheme "${ws%.xcworkspace}" -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO | tail -60
+      - name: Play the game
+        run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          export PATH="$HOME/.maestro/bin:$PATH" MAESTRO_DRIVER_STARTUP_TIMEOUT=180000
+          id=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
+          xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b
+          xcrun simctl install "$id" mobile/ios/build/Build/Products/Release-iphonesimulator/*.app
+          maestro --device "$id" test --test-output-dir maestro-out mobile/.maestro/game.yaml
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: ios-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }

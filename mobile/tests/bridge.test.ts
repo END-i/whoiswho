@@ -1,0 +1,31 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { ASK_BACK, parseMessage, routeUrl } from '../src/bridge.ts';
+import { buildNumber } from '../version.ts';
+
+test('parseMessage: лише відомі повідомлення; ім\'я файлу — без шляхів', () => {
+  assert.deepEqual(parseMessage('{"type":"awake","on":true}'), { type: 'awake', on: true });
+  assert.deepEqual(parseMessage('{"type":"back","handled":false}'), { type: 'back', handled: false });
+  assert.deepEqual(parseMessage('{"type":"share","name":"a.png","data":"iVB"}'), { type: 'share', name: 'a.png', data: 'iVB' });
+  for (const bad of ['', 'null', '{"type":"awake"}', '{"type":"share","name":"../a.png","data":"x"}', '{"type":"share","name":"a.png"}', '{"type":"x"}']) assert.equal(parseMessage(bad), null, bad);
+});
+
+test('ASK_BACK: питає гру; немає __back — не оброблено', () => {
+  const ask = (win: object) => { let out = ''; new Function('window', ASK_BACK)({ ...win, ReactNativeWebView: { postMessage: (m: string) => { out = m; } } }); return parseMessage(out); };
+  assert.deepEqual(ask({}), { type: 'back', handled: false });
+  assert.deepEqual(ask({ __back: () => true }), { type: 'back', handled: true });
+});
+
+test('routeUrl: гра лишається, https — у браузер, решта — ні', () => {
+  const dir = 'file:///android_asset/www/';
+  assert.equal(routeUrl(`${dir}index.html`, dir), 'stay');
+  assert.equal(routeUrl('https://github.com/END-i/whoiswho', dir), 'browser');
+  assert.equal(routeUrl('file:///data/secret', dir), 'block');
+  assert.equal(routeUrl('intent://x', dir), 'block');
+});
+
+test('buildNumber: росте з версією', () => {
+  assert.equal(buildNumber('1.12.1'), 11201);
+  assert.ok(buildNumber('2.0.0') > buildNumber('1.99.99'));
+  assert.throws(() => buildNumber('1.100.0'));
+});
