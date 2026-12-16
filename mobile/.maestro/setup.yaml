@@ -13,6 +13,7 @@ appId: com.endi.whoiswho
       - scrollUntilVisible:
           element: ".*Додати гравця.*"
           direction: DOWN
+          timeout: 60000 # симулятор на GitHub буває дуже повільним
       - tapOn: ".*Додати гравця.*"
       - pressKey: Enter
 - tapOn: "Ім'я.*6"

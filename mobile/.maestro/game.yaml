@@ -6,7 +6,7 @@ appId: com.endi.whoiswho
 # не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
     visible: "Ім'я.*1"
-    timeout: 60000
+    timeout: 120000
 - takeScreenshot: 01-start
 - tapOn: "Ім'я.*1"
 - inputText: "Olya"
@@ -33,7 +33,7 @@ appId: com.endi.whoiswho
 - launchApp
 - extendedWaitUntil:
     visible: "Вгадано"
-    timeout: 60000
+    timeout: 120000
 - tapOn: "Вгадано"
 - assertVisible: "Вибери категорію"
 # «Назад» (лише Android): закриває меню, а не застосунок
