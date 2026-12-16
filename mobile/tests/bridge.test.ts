@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { answerScript, ASK_BACK, cameraDir, parseMessage, routeUrl } from '../src/bridge.ts';
+import { answerScript, ASK_BACK, cameraDir, parseMessage, routeUrl, splitQuestion } from '../src/bridge.ts';
 import { buildNumber } from '../version.ts';
 
 test('parseMessage: лише відомі повідомлення; ім\'я файлу — без шляхів', () => {
@@ -23,6 +23,12 @@ test('answerScript: відповідь доходить до гри; гра ще
   new Function('window', answerScript(3, true))({ __answer: (...a: unknown[]) => got.push(a) });
   new Function('window', answerScript(4, false))({});
   assert.deepEqual(got, [[3, true]]);
+});
+
+test('splitQuestion: питання — у заголовок, пояснення — нижче', () => {
+  assert.deepEqual(splitQuestion('Завершити гру? Вона збережеться в історії.'), ['Завершити гру?', 'Вона збережеться в історії.']);
+  assert.deepEqual(splitQuestion('«Хто? Я» — прибрати з гри? Бали лишаться.'), ['«Хто? Я» — прибрати з гри?', 'Бали лишаться.']);
+  assert.deepEqual(splitQuestion('Усе?'), ['Усе?', undefined]);
 });
 
 test('cameraDir: тека знімків саме цього застосунку; незнайомий шлях — null', () => {

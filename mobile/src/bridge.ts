@@ -20,6 +20,12 @@ export function parseMessage(raw: string): GameMessage | null {
 /** Спитати гру, чи вона сама обробила «Назад»; відповідь — повідомлення 'back'. */
 export const ASK_BACK = `window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'back', handled: !!(window.__back && window.__back()) })); true;`;
 
+/** Питання для вікна: саме питання — заголовок, пояснення після нього — текст («Завершити гру?» / «Вона збережеться…»). */
+export function splitQuestion(text: string): [title: string, message: string | undefined] {
+  const end = text.lastIndexOf('? '); // останній: «?» може бути й в імені гравця
+  return end < 0 ? [text, undefined] : [text.slice(0, end + 1), text.slice(end + 2)];
+}
+
 /** Передати грі відповідь на 'confirm'. */
 export const answerScript = (id: number, yes: boolean) => `window.__answer && window.__answer(${id}, ${yes}); true;`;
 

@@ -3,8 +3,9 @@ appId: com.endi.whoiswho
 ---
 - launchApp:
     clearState: true
+# не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
-    visible: "Хто є хто"
+    visible: "Ім'я.*1"
     timeout: 60000
 - repeat:
     times: 4

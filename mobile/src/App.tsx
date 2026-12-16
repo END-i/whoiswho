@@ -7,7 +7,7 @@ import { Directory, File, Paths } from 'expo-file-system';
 import * as Sharing from 'expo-sharing';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { answerScript, ASK_BACK, cameraDir, parseMessage, routeUrl } from './bridge';
+import { answerScript, ASK_BACK, cameraDir, parseMessage, routeUrl, splitQuestion } from './bridge';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -52,7 +52,7 @@ function Game() {
     else if (m?.type === 'share') share(m.name, m.data).catch(() => {}); // закрили меню — не помилка
     else if (m?.type === 'confirm') {
       const answer = (yes: boolean) => () => web.current?.injectJavaScript(answerScript(m.id, yes));
-      Alert.alert('', m.text, [{ text: m.no, style: 'cancel', onPress: answer(false) }, { text: m.yes, onPress: answer(true) }], { cancelable: false });
+      Alert.alert(...splitQuestion(m.text), [{ text: m.no, style: 'cancel', onPress: answer(false) }, { text: m.yes, onPress: answer(true) }], { cancelable: false });
     }
     else if (m?.type === 'back' && !m.handled) BackHandler.exitApp();
   }, []);
@@ -90,7 +90,8 @@ function Game() {
         contentInsetAdjustmentBehavior="never"
         overScrollMode="never"
         textZoom={100}
-        dataDetectorTypes="none" // інакше iPhone робить із чисел у питаннях посилання «подзвонити»
+        // інакше iPhone робить із чисел у питаннях посилання «подзвонити»; саме список: від рядка Android-версія падає на старті
+        dataDetectorTypes={['none']}
         webviewDebuggingEnabled={__DEV__}
         style={[styles.fill, { backgroundColor }]}
       />
