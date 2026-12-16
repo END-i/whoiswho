@@ -61,6 +61,17 @@ test('гра з файлу: озвучка грає, екран не гасне,
   expect(m.data.startsWith('iVBORw0KGgo')).toBe(true); // підпис PNG
 });
 
+test('фото гравця з файлу: видно одразу й після перезапуску', async ({ page }) => {
+  const png = await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 400; c.height = 300; c.getContext('2d').fillRect(0, 0, 400, 300); return c.toDataURL('image/png').split(',')[1]; });
+  await page.getByRole('button', { name: /^Фото:/ }).first().click();
+  await page.locator('.sheet label', { hasText: 'Камера' }).locator('input').setInputFiles({ name: 'p.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
+  await expect(page.locator('.stage img')).toHaveAttribute('src', /^data:image\/jpeg/);
+  expect(await back(page)).toBe(true); // «Назад» закриває шторку з фото
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  await page.reload();
+  await expect(page.locator('.players img')).toHaveAttribute('src', /^data:image\/jpeg/);
+});
+
 test('російська: питання одразу в застосунку, 18+ немає, після перезапуску мова та сама', async ({ page }) => {
   await openSettings(page);
   await page.getByRole('radio', { name: 'Русский' }).click();

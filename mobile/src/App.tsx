@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Alert, BackHandler, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
+import { Alert, BackHandler, KeyboardAvoidingView, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
-import { File, Paths } from 'expo-file-system';
+import { Directory, File, Paths } from 'expo-file-system';
 import * as Sharing from 'expo-sharing';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { answerScript, ASK_BACK, parseMessage, routeUrl } from './bridge';
+import { answerScript, ASK_BACK, cameraDir, parseMessage, routeUrl } from './bridge';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -21,12 +21,23 @@ async function share(name: string, data: string) {
   await Sharing.shareAsync(file.uri, { mimeType: 'image/png', UTI: 'public.png' });
 }
 
+// Повні знімки з камери з минулих запусків: фото гравців мають зникати з телефона, коли їх видалили у грі
+function clearCamera() {
+  const uri = Platform.OS === 'android' ? cameraDir(Paths.cache.uri) : null;
+  if (!uri) return;
+  try {
+    const dir = new Directory(uri);
+    if (dir.exists) for (const f of dir.list()) if (f instanceof File && /^image-.*\.jpg$/.test(f.name)) f.delete();
+  } catch { /* теки немає або вона недоступна — гра працює далі */ }
+}
+
 function Game() {
   const web = useRef<WebView<object>>(null);
   const [run, setRun] = useState(0); // новий ключ — новий WebView (система могла закрити його процес)
   const dark = useColorScheme() === 'dark';
   const insets = useSafeAreaInsets();
 
+  useEffect(clearCamera, []);
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
       web.current?.injectJavaScript(ASK_BACK);
@@ -52,7 +63,9 @@ function Game() {
 
   return (
     // iPhone: гра сама тримає відступи (safe-area-inset у стилях); Android — відступи дає оболонка
-    <View style={[styles.fill, { backgroundColor }, Platform.OS === 'android' && { paddingTop: insets.top, paddingBottom: insets.bottom }]}>
+    // Android малює застосунок на весь екран і під клавіатурою: KeyboardAvoidingView піднімає гру над нею, на iPhone це робить сам WebView
+    <KeyboardAvoidingView behavior="padding" enabled={Platform.OS === 'android'} keyboardVerticalOffset={-insets.bottom} style={[styles.fill, { backgroundColor }]}>
+    <View style={[styles.fill, Platform.OS === 'android' && { paddingTop: insets.top, paddingBottom: insets.bottom }]}>
       <StatusBar style="auto" />
       <WebView<object>
         key={run}
@@ -77,10 +90,12 @@ function Game() {
         contentInsetAdjustmentBehavior="never"
         overScrollMode="never"
         textZoom={100}
+        dataDetectorTypes="none" // інакше iPhone робить із чисел у питаннях посилання «подзвонити»
         webviewDebuggingEnabled={__DEV__}
         style={[styles.fill, { backgroundColor }]}
       />
     </View>
+    </KeyboardAvoidingView>
   );
 }
 

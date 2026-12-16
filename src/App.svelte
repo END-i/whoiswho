@@ -418,7 +418,7 @@
     max-width: 560px; margin: 0 auto;
     padding: calc(env(safe-area-inset-top, 0px) + 14px) 16px calc(env(safe-area-inset-bottom, 0px) + 28px);
   }
-  .statusbar { position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 5; }
+  .statusbar { position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top, 0px); background: linear-gradient(var(--bg) 70%, transparent); z-index: 5; }
   .toast {
     position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 22px); transform: translateX(-50%); z-index: 40;
     display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 24px);

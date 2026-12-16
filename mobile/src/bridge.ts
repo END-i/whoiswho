@@ -23,6 +23,15 @@ export const ASK_BACK = `window.ReactNativeWebView.postMessage(JSON.stringify({ 
 /** Передати грі відповідь на 'confirm'. */
 export const answerScript = (id: number, yes: boolean) => `window.__answer && window.__answer(${id}, ${yes}); true;`;
 
+/**
+ * Android: тека, де WebView лишає повні знімки з камери (image-*.jpg); гра зберігає лише зменшену копію.
+ * cacheUri — file:///data/user/0/<застосунок>/cache/; інша будова шляху — null.
+ */
+export function cameraDir(cacheUri: string): string | null {
+  const m = /^file:\/\/\/data\/user\/(\d+)\/([\w.]+)\//.exec(cacheUri);
+  return m && `file:///storage/emulated/${m[1]}/Android/data/${m[2]}/files/`;
+}
+
 /** Що робити з адресою: 'stay' — сама гра, 'browser' — зовнішнє посилання, 'block' — решта. */
 export function routeUrl(url: string, gameDir: string): 'stay' | 'browser' | 'block' {
   if (url.startsWith(gameDir) || url === 'about:blank') return 'stay';

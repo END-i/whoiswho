@@ -76,8 +76,10 @@ jobs:
           target: google_apis
           profile: pixel_7
           script: |
+            adb shell settings put global hide_error_dialogs 1
+            adb shell am wait-for-broadcast-idle || true
             adb install -r mobile/android/app/build/outputs/apk/release/app-release.apk
-            maestro test --test-output-dir maestro-out mobile/.maestro/game.yaml || { adb logcat -d -t 400 > maestro-out/logcat.txt; exit 1; }
+            maestro test --test-output-dir maestro-out mobile/.maestro/game.yaml mobile/.maestro/setup.yaml || { adb logcat -d -t 400 > maestro-out/logcat.txt; exit 1; }
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: android-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }
@@ -111,7 +113,7 @@ jobs:
           id=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
           xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" mobile/ios/build/Build/Products/Release-iphonesimulator/*.app
-          maestro --device "$id" test --test-output-dir maestro-out mobile/.maestro/game.yaml
+          maestro --device "$id" test --test-output-dir maestro-out mobile/.maestro/game.yaml mobile/.maestro/setup.yaml
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: ios-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }
