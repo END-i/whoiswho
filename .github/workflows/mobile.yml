@@ -92,8 +92,9 @@ jobs:
           ram-size: 4096M
           heap-size: 576M
           disable-animations: true
-          # -gpu guest: зі звичайним swiftshader_indirect емулятор сам вимикався, щойно відкривалась клавіатура
-          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu guest
+          # без Vulkan: зі звичайним swiftshader_indirect емулятор вимикався, щойно відкривалась клавіатура,
+          # а guest і swangle на Android 15 малюють вікно «Фото» шматками (той самий APK тут малюється правильно)
+          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu swiftshader_indirect -feature -Vulkan
           script: bash mobile/.maestro/android.sh apk/app-release.apk
       - if: failure()
         run: free -m; sudo dmesg | grep -iE "oom|killed|segfault|qemu" | tail -20

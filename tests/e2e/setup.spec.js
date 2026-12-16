@@ -329,6 +329,8 @@ test('перший екран: поля імен і перший набір ви
 test('320 px: звичайне ім\'я вміщається в поле, а не обрізається', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await setPlayers(page, ['Тарас', 'Бабуся']);
+  // WebKit застосовує стилі нової ширини з наступним кадром: на завантаженому CI вимір устигав раніше
+  await expect(page.locator('.players input').first()).toHaveCSS('font-size', '16px');
   for (const el of await page.locator('.players input').all()) {
     const w = await el.evaluate((i) => {
       const c = getComputedStyle(i), g = document.createElement('canvas').getContext('2d');
