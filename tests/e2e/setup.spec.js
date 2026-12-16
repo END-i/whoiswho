@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures.js';
-import { fresh, setPlayers, openQuestion, startGame, saved, openSettings } from './helpers.js';
+import { fresh, setPlayers, openQuestion, startGame, saved, turnName, openSettings } from './helpers.js';
 
 test.beforeEach(async ({ page }) => { await fresh(page); });
 
@@ -20,13 +20,15 @@ test('2–8 гравців: додавання до восьми, видален
   await expect(page.getByRole('button', { name: /Прибрати гравця/ }).first()).toBeDisabled();
 });
 
-test('перестановка змінює порядок у списку й на схемі кола', async ({ page }) => {
+test('перестановка змінює порядок у списку й чергу ходів', async ({ page }) => {
   await setPlayers(page, ['Оля', 'Тарас', 'Мама']);
   await page.getByRole('button', { name: 'Перемістити нижче' }).first().click();
   await expect(page.locator('.players input').nth(0)).toHaveValue('Тарас');
   await expect(page.locator('.players input').nth(1)).toHaveValue('Оля');
-  await expect(page.locator('.seat b').first()).toHaveText('Тарас');
   await expect(page.getByRole('button', { name: 'Перемістити вище' }).first()).toBeDisabled();
+  await page.getByRole('button', { name: /Почати гру/ }).click();
+  await page.getByRole('button', { name: /Граємо!/ }).click();
+  expect(await turnName(page)).toBe('Тарас');
 });
 
 test('однакові імена — попередження, але грати можна', async ({ page }) => {
@@ -195,17 +197,6 @@ test('«Як грати» — одне речення й кнопка; «Гра�
   expect(await page.evaluate(() => scrollY)).toBe(0);
 });
 
-test('стрілка на схемі кола — на внутрішньому колі (всередині кільця гравців) і закінчується наконечником', async ({ page }) => {
-  const geo = await page.locator('.ring .arc').evaluate((el) => {
-    const len = el.getTotalLength(), a = el.getPointAtLength(0), b = el.getPointAtLength(len), mid = el.getPointAtLength(len / 2);
-    const r = (p) => Math.hypot(p.x - 50, p.y - 50);
-    return { r: [r(a), r(mid), r(b)], marker: el.getAttribute('marker-end'), clockwise: Math.atan2(b.y - 50, b.x - 50) > Math.atan2(a.y - 50, a.x - 50) };
-  });
-  for (const r of geo.r) expect(Math.abs(r - 24)).toBeLessThan(0.5); // гравці — на r = 38
-  expect(geo.marker).toContain('arrowhead');
-  expect(geo.clockwise).toBe(true);
-});
-
 test('налаштування: без заголовка «🔊 Звук» і без «посеред гри»; «Голос браузера» є лише там, де бракує записаної озвучки', async ({ page }) => {
   await fresh(page);
   await openSettings(page);
@@ -248,27 +239,6 @@ test('налаштування: підписи перемикачів — у ⓘ
   const auto = page.getByRole('switch', { name: 'Автоматичний вибір питання' });
   await page.getByText('🎡 Автоматичний вибір питання').click();
   await expect(auto).toBeChecked();
-});
-
-test('коло гравців: стрілку «телефон іде сюди» не закривають аватари — від 2 до 8 гравців', async ({ page }) => {
-  const names = ['Оля', 'Тарас', 'Мама', 'Тато', 'Іра', 'Марко', 'Бабуся', 'Дідусь'];
-  for (let n = 2; n <= 8; n++) {
-    await setPlayers(page, names.slice(0, n));
-    await expect(page.locator('.circle .seat')).toHaveCount(n);
-    await page.locator('.circle .seat').last().evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished)));
-    await page.waitForTimeout(350); // місця на колі переїжджають (transition .3s)
-    // початок, середина й кінець стрілки: згори має бути сама стрілка, а не аватар чи ім'я
-    await page.locator('.circle').scrollIntoViewIfNeeded();
-    const hidden = await page.locator('.circle .arc').evaluate((arc) => {
-      const svg = arc.ownerSVGElement, len = arc.getTotalLength(), m = svg.getScreenCTM();
-      return [0.02, 0.5, 0.98].map((f) => {
-        const p = arc.getPointAtLength(len * f).matrixTransform(m);
-        const top = document.elementFromPoint(p.x, p.y);
-        return !top ? `${f}: поза екраном` : top.closest('.seat') ? `${f}: під аватаром` : null;
-      }).filter(Boolean);
-    });
-    expect(hidden, `${n} гравців`).toEqual([]);
-  }
 });
 
 test('«Уся родина / Лише діти» — без зайвого підпису «Хто грає», кнопки на всю ширину рядка', async ({ page }) => {
@@ -345,4 +315,26 @@ test('перший екран: налаштування згорнуті, у з�
   await page.getByRole('button', { name: /Гравці й налаштування/ }).click();
   await expect(page.getByRole('button', { name: /Налаштування/ })).toHaveAttribute('aria-expanded', 'true');
   await expect(page.getByRole('switch', { name: 'Звуки' })).toBeVisible();
+});
+
+// без кола гравців (16.12): на звичайному телефоні обидва гравці й початок вибору набору видно без прокрутки
+test('перший екран: поля імен і перший набір видно одразу, без прокрутки; черга — за списком', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await expect(page.getByRole('heading', { name: /Гравці/ })).toContainText('хід — за списком');
+  await expect(page.locator('.players input').nth(1)).toBeInViewport({ ratio: 1 });
+  await expect(page.getByRole('radio', { name: /Сімейний/ })).toBeInViewport({ ratio: 1 });
+  expect(await page.evaluate(() => scrollY)).toBe(0);
+});
+
+test('320 px: звичайне ім\'я вміщається в поле, а не обрізається', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await setPlayers(page, ['Тарас', 'Бабуся']);
+  for (const el of await page.locator('.players input').all()) {
+    const w = await el.evaluate((i) => {
+      const c = getComputedStyle(i), g = document.createElement('canvas').getContext('2d');
+      g.font = `${c.fontWeight} ${c.fontSize} ${c.fontFamily}`;
+      return { text: g.measureText(i.value).width, room: i.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight) };
+    });
+    expect(w.text, JSON.stringify(w)).toBeLessThanOrEqual(w.room);
+  }
 });

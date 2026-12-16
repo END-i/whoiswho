@@ -63,11 +63,6 @@
     const j = i + d; if (j < 0 || j >= players.length) return;
     [players[i], players[j]] = [players[j], players[i]];
   }
-  // Позиції на колі: перший зверху, далі за годинниковою стрілкою
-  const seats = $derived(players.map((p, i) => {
-    const a = -Math.PI / 2 + (i * 2 * Math.PI) / players.length;
-    return { p, x: 50 + Math.cos(a) * 38, y: 50 + Math.sin(a) * 38 };
-  }));
 </script>
 
 {#if showInstall && !inGame}<button class="installbar" onclick={oninstall}>{t('setup.installBar')} <b>→</b></button>{/if}
@@ -78,20 +73,8 @@
 </header>
 
 <section class="panel">
-  <!-- без «Хто де сидить?» і «за годинниковою стрілкою»: місця за столом не важливі, людину на картці вибирає гра (19.11) -->
-  <div class="circle" aria-hidden="true">
-    <svg viewBox="0 0 100 100" class="ring">
-      <defs><marker id="arrowhead" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="tip" /></marker></defs>
-      <circle cx="50" cy="50" r="38" />
-      <!-- стрілка на внутрішньому колі: гравці (r = 38) її не закривають, скільки б їх не було -->
-      <path class="arc" d="M 41.79 27.45 A 24 24 0 0 1 72.55 41.79" marker-end="url(#arrowhead)" />
-    </svg>
-    <span class="hint">{t('setup.arrow1')}<br />{t('setup.arrow2')}</span>
-    {#each seats as s, i (s.p.id)}
-      <span class="seat" style="left:{s.x}%; top:{s.y}%"><Avatar player={s.p} size={players.length > 6 ? 36 : 42} /><b>{s.p.name.trim() || i + 1}</b></span>
-    {/each}
-  </div>
-
+  <!-- кола з аватарками немає (16.12): воно займало третину першого екрана й повторювало цей список -->
+  <h2>{t('setup.players')} <small>{t('setup.order')}</small></h2>
   <ol class="players">
     {#each players as p, i (p.id)}
       <li>
@@ -250,14 +233,6 @@
   .note.wake { margin: 0 4px 14px; }
   .panel { background: var(--card); border: 2px solid var(--line); border-radius: 26px; padding: 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
   h2 { margin: 0 0 4px; font-size: 18px; font-weight: 900; }
-  .circle { position: relative; width: min(100%, 300px); aspect-ratio: 1; margin: 0 auto; }
-  .ring { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .ring circle { fill: none; stroke: var(--line); stroke-width: 1.4; stroke-dasharray: 2 2.5; }
-  .ring .arc { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
-  .ring .tip { fill: var(--accent); }
-  .hint { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 13px; color: var(--dim); font-weight: 800; }
-  .seat { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px; transition: left .3s, top .3s; }
-  .seat b { font-size: 12px; font-weight: 900; max-width: 72px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: var(--card); padding: 0 6px; border-radius: 8px; }
   .players { list-style: none; padding: 0; margin: 6px 0 10px; display: flex; flex-direction: column; gap: 8px; }
   li { display: flex; align-items: center; gap: 8px; background: var(--soft); border-radius: 18px; padding: 6px 6px 6px 8px; animation: rise .3s cubic-bezier(.2, 1.4, .4, 1); }
   @keyframes rise { from { transform: scale(.9); opacity: 0; } }
@@ -272,6 +247,14 @@
   .ord button:disabled { opacity: .3; }
   .del { width: 40px; height: 40px; border-radius: 12px; border: none; background: var(--card); color: var(--no); font-weight: 900; }
   .del:disabled { opacity: .3; }
+  /* найвужчі телефони: полю імені лишалось ~35 px, і «Тарас» обрізався */
+  @media (max-width: 360px) {
+    .players li { gap: 4px; padding-inline: 6px; }
+    .no { width: 14px; }
+    .players input { padding-inline: 8px; font-size: 16px; }
+    .ord button { width: 28px; }
+    .del { width: 32px; }
+  }
   .add { width: 100%; min-height: 54px; border-radius: 18px; border: 2px dashed var(--line); background: transparent; color: var(--ink); font-weight: 900; }
   .add small { color: var(--dim); font-weight: 700; }
   .clearph { width: 100%; min-height: 44px; margin-top: 8px; border: none; background: none; color: var(--no); font-weight: 800; }
