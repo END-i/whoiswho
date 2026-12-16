@@ -10,10 +10,12 @@ appId: com.endi.whoiswho
 - takeScreenshot: 01-start
 - tapOn: "Ім'я.*1"
 - inputText: "Olya"
-# «Далі» на клавіатурі веде до другого імені, а потім ховає клавіатуру
-- pressKey: Enter
+# «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід
+- tapOn: "Ім'я.*2"
 - inputText: "Taras"
-- pressKey: Enter
+- assertVisible: "Olya"
+- assertVisible: "Taras"
+- pressKey: Enter # після останнього імені ховає клавіатуру
 - scrollUntilVisible:
     element: ".*Почати гру.*"
     direction: DOWN

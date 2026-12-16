@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Alert, BackHandler, KeyboardAvoidingView, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
+import { Alert, BackHandler, Keyboard, KeyboardAvoidingView, Linking, Platform, StyleSheet, useColorScheme, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
@@ -36,6 +36,14 @@ function Game() {
   const [run, setRun] = useState(0); // новий ключ — новий WebView (система могла закрити його процес)
   const dark = useColorScheme() === 'dark';
   const insets = useSafeAreaInsets();
+
+  // iPhone: з відкритою клавіатурою WebView зсуває всю сторінку разом зі смугою під годинником — тоді її малює оболонка
+  const [typing, setTyping] = useState(false);
+  useEffect(() => {
+    if (Platform.OS !== 'ios') return;
+    const subs = [Keyboard.addListener('keyboardWillShow', () => setTyping(true)), Keyboard.addListener('keyboardDidHide', () => setTyping(false))];
+    return () => subs.forEach((s) => s.remove());
+  }, []);
 
   useEffect(clearCamera, []);
   useEffect(() => {
@@ -95,6 +103,7 @@ function Game() {
         webviewDebuggingEnabled={__DEV__}
         style={[styles.fill, { backgroundColor }]}
       />
+      {typing && <View pointerEvents="none" style={[styles.strip, { height: insets.top, backgroundColor }]} />}
     </View>
     </KeyboardAvoidingView>
   );
@@ -104,4 +113,4 @@ export default function App() {
   return <SafeAreaProvider><Game /></SafeAreaProvider>;
 }
 
-const styles = StyleSheet.create({ fill: { flex: 1 } });
+const styles = StyleSheet.create({ fill: { flex: 1 }, strip: { position: 'absolute', top: 0, left: 0, right: 0 } });
