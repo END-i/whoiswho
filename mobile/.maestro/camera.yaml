@@ -10,13 +10,8 @@ appId: com.endi.whoiswho
 - extendedWaitUntil:
     visible: ".*Камера.*"
     timeout: 30000
+- waitForAnimationToEnd
 - takeScreenshot: 12-photo
-# програмна графіка емулятора домальовує вікно не одразу — другий знімок показує, чи домалювала
-- extendedWaitUntil:
-    visible: "такого тексту немає"
-    timeout: 8000
-    optional: true
-- takeScreenshot: 12-photo-later
 - tapOn: ".*Камера.*"
 - extendedWaitUntil:
     notVisible: ".*Галерея.*"

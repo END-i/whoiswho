@@ -70,8 +70,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { api: 35, target: google_apis }
-          - { api: 34, target: default }
+          - { api: 35, target: google_apis, gpu: swiftshader_indirect -feature -Vulkan }
+          - { api: 34, target: default, gpu: guest }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v7
@@ -92,9 +92,9 @@ jobs:
           ram-size: 4096M
           heap-size: 576M
           disable-animations: true
-          # без Vulkan: зі звичайним swiftshader_indirect емулятор вимикався, щойно відкривалась клавіатура,
-          # а guest і swangle на Android 15 малюють вікно «Фото» шматками (той самий APK тут малюється правильно)
-          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu swiftshader_indirect -feature -Vulkan
+          # gpu: зі звичайним swiftshader_indirect емулятор вимикався, щойно відкривалась клавіатура.
+          # Android 15: guest малює вікно «Фото» шматками; Android 14: без Vulkan усе одно вимикається, guest — ні
+          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu ${{ matrix.gpu }}
           script: bash mobile/.maestro/android.sh apk/app-release.apk
       - if: failure()
         run: free -m; sudo dmesg | grep -iE "oom|killed|segfault|qemu" | tail -20

@@ -20,9 +20,20 @@ appId: com.endi.whoiswho
     element: ".*Почати гру.*"
     direction: DOWN
 - takeScreenshot: 02-names
-- tapOn: ".*Почати гру.*"
-- tapOn: ".*Граємо!.*"
-- assertVisible: "Вибери категорію"
+- tapOn:
+    text: ".*Почати гру.*"
+    retryTapIfNoChange: true
+# екран щойно змінився, а клавіатура ще ховається — дотик міг пропасти
+- extendedWaitUntil:
+    visible: ".*Граємо!.*"
+    timeout: 30000
+- waitForAnimationToEnd
+- tapOn:
+    text: ".*Граємо!.*"
+    retryTapIfNoChange: true
+- extendedWaitUntil:
+    visible: "Вибери категорію"
+    timeout: 30000
 - takeScreenshot: 03-categories
 - tapOn: "Вгадай.*"
 - tapOn: "Карта 1"
