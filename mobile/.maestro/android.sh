@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Грає у застосунок в емуляторі (GitHub Actions, mobile.yml): android.sh <apk>
+# Грає у застосунок в емуляторі (GitHub Actions, mobile.yml): android.sh <apk> <перевірка>…
 set -euo pipefail
 mkdir -p maestro-out
 adb logcat > maestro-out/logcat.txt & # пишеться одразу: якщо емулятор зникне, видно, що було перед цим
@@ -11,9 +11,10 @@ adb shell settings put global hide_error_dialogs 1
 adb shell pm disable-user --user 0 com.google.android.apps.nexuslauncher || true # в образі без Google його немає
 adb shell am wait-for-broadcast-idle > /dev/null || true
 adb install -r "$1"
+shift
 adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null || true
 failed=0
-for flow in camera game keyboard; do
+for flow in "$@"; do
   maestro test --test-output-dir "maestro-out/$flow" "mobile/.maestro/$flow.yaml" || failed=1
 done
 exit $failed

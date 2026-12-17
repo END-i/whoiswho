@@ -295,11 +295,7 @@
     else if (action === 'game') document.querySelector('.start:not(:disabled)')?.click();
     return action !== null;
   }
-  if (shell) {
-    window.__back = goBack;
-    // розмите тло під шторкою — найважче для графіки: у WebView на Android вікно «Фото» малювалось шматками; там лише затемнення
-    if (/Android/.test(navigator.userAgent)) document.documentElement.style.setProperty('--blur', 'none');
-  }
+  if (shell) window.__back = goBack;
 </script>
 
 <!-- iPhone: вміст прокручується під годинник і батарею — смуга кольору тла тримає їх читабельними -->

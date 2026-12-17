@@ -62,7 +62,7 @@ jobs:
 
   # окрема машина: чиста після збірки, і гру можна перезапустити без неї
   android-game:
-    name: Android game (API ${{ matrix.api }})
+    name: Android ${{ matrix.flows }} (API ${{ matrix.api }})
     needs: android
     runs-on: ubuntu-24.04
     timeout-minutes: 35
@@ -70,8 +70,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { api: 35, target: google_apis, gpu: swiftshader_indirect -feature -Vulkan }
-          - { api: 34, target: default, gpu: guest }
+          - { api: 35, target: google_apis, gpu: swiftshader_indirect -feature -Vulkan, flows: camera game }
+          - { api: 35, target: google_apis, gpu: guest, flows: keyboard }
+          - { api: 34, target: default, gpu: guest, flows: camera game keyboard }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v7
@@ -93,14 +94,15 @@ jobs:
           heap-size: 576M
           disable-animations: true
           # gpu: зі звичайним swiftshader_indirect емулятор вимикався, щойно відкривалась клавіатура.
-          # Android 15: guest малює вікно «Фото» шматками; Android 14: без Vulkan усе одно вимикається, guest — ні
+          # Android 15: guest малює вікно «Фото» шматками, а без Vulkan емулятор часом вимикається на клавіатурі, тож вона окремо;
+          # Android 14: без Vulkan вимикається завжди, guest — ні
           emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu ${{ matrix.gpu }}
-          script: bash mobile/.maestro/android.sh apk/app-release.apk
+          script: bash mobile/.maestro/android.sh apk/app-release.apk ${{ matrix.flows }}
       - if: failure()
         run: free -m; sudo dmesg | grep -iE "oom|killed|segfault|qemu" | tail -20
       - uses: actions/upload-artifact@v7
         if: always()
-        with: { name: 'android-screens-${{ matrix.api }}', path: 'maestro-out', retention-days: 14, include-hidden-files: true }
+        with: { name: 'android-screens-${{ matrix.api }}-${{ strategy.job-index }}', path: 'maestro-out', retention-days: 14, include-hidden-files: true }
 
   ios:
     name: iOS
