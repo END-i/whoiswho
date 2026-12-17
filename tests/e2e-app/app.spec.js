@@ -63,7 +63,10 @@ test('гра з файлу: озвучка грає, екран не гасне,
 
 test('фото гравця з файлу: видно одразу й після перезапуску', async ({ page }) => {
   const png = await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 400; c.height = 300; c.getContext('2d').fillRect(0, 0, 400, 300); return c.toDataURL('image/png').split(',')[1]; });
+  const moving = () => page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length);
+  await expect.poll(moving).toBe(3); // логотип
   await page.getByRole('button', { name: /^Фото:/ }).first().click();
+  await expect.poll(moving).toBe(0); // під вікном ніщо не рухається: інакше телефон щокадру заново розмиває весь екран
   await page.locator('.sheet label', { hasText: 'Камера' }).locator('input').setInputFiles({ name: 'p.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
   await expect(page.locator('.stage img')).toHaveAttribute('src', /^data:image\/jpeg/);
   // напис кнопки не виділяється довгим дотиком

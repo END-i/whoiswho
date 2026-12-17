@@ -224,6 +224,8 @@
   .logo span { width: 50px; height: 50px; display: grid; place-items: center; font-size: 26px; border-radius: 16px; background: var(--card); box-shadow: 0 4px 0 var(--line), var(--shadow); animation: bob 2.4s ease-in-out infinite; }
   .logo span:nth-child(2) { animation-delay: .3s; transform: rotate(6deg); }
   .logo span:nth-child(3) { animation-delay: .6s; }
+  /* під вікном логотип стоїть: інакше телефон щокадру заново розмиває весь екран */
+  :global(body:has([aria-modal="true"])) .logo span { animation-play-state: paused; }
   @keyframes bob { 50% { transform: translateY(-5px) rotate(-3deg); } }
   h1 { font-size: 34px; margin: 0; font-weight: 1000; letter-spacing: -.02em;
     background: linear-gradient(90deg, #FF7A1A, #E8467A 45%, #5B3DF0); -webkit-background-clip: text; background-clip: text; color: transparent; }
