@@ -200,7 +200,7 @@
   .overlay {
     position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; overflow-y: auto;
     padding: calc(env(safe-area-inset-top, 0px) + 16px) 14px calc(env(safe-area-inset-bottom, 0px) + 16px);
-    background: rgba(26, 14, 36, .55); backdrop-filter: blur(4px); animation: fade .2s;
+    background: rgba(26, 14, 36, .55); backdrop-filter: var(--blur, blur(4px)); animation: fade .2s;
   }
   @keyframes fade { from { opacity: 0; } }
   .card {

@@ -22,7 +22,7 @@
 </div>
 
 <style>
-  .bg { position: fixed; inset: 0; background: rgba(26, 14, 36, .5); backdrop-filter: blur(3px); z-index: 10; animation: fade .2s; }
+  .bg { position: fixed; inset: 0; background: rgba(26, 14, 36, .5); backdrop-filter: var(--blur, blur(3px)); z-index: 10; animation: fade .2s; }
   .sheet {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 11; max-width: 560px; margin: 0 auto;
     max-height: 88vh; overflow-y: auto; background: var(--bg); border-radius: 30px 30px 0 0; box-shadow: 0 -10px 40px rgba(0, 0, 0, .25);

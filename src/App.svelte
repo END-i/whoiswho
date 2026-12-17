@@ -295,7 +295,11 @@
     else if (action === 'game') document.querySelector('.start:not(:disabled)')?.click();
     return action !== null;
   }
-  if (shell) window.__back = goBack;
+  if (shell) {
+    window.__back = goBack;
+    // розмите тло під шторкою — найважче для графіки: у WebView на Android вікно «Фото» малювалось шматками; там лише затемнення
+    if (/Android/.test(navigator.userAgent)) document.documentElement.style.setProperty('--blur', 'none');
+  }
 </script>
 
 <!-- iPhone: вміст прокручується під годинник і батарею — смуга кольору тла тримає їх читабельними -->
@@ -401,6 +405,8 @@
   }
   :global(button) { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
   :global(button:disabled) { cursor: default; }
+  /* довгий дотик до кнопки не виділяє її напис (у застосунку з'являлось «Copy / Share / Select all») */
+  :global(button), :global(label) { -webkit-user-select: none; user-select: none; }
   :global(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
   /* Об'ємна «ігрова» кнопка: --c — колір, --c2 — тінь */
   :global(.chunky) {

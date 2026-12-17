@@ -66,6 +66,11 @@ test('фото гравця з файлу: видно одразу й після
   await page.getByRole('button', { name: /^Фото:/ }).first().click();
   await page.locator('.sheet label', { hasText: 'Камера' }).locator('input').setInputFiles({ name: 'p.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
   await expect(page.locator('.stage img')).toHaveAttribute('src', /^data:image\/jpeg/);
+  // на Android тло без розмиття (WebView малював шторку шматками); напис кнопки не виділяється довгим дотиком
+  const blur = await page.locator('.bg').evaluate((el) => getComputedStyle(el).backdropFilter || getComputedStyle(el).webkitBackdropFilter);
+  expect(blur).toBe(test.info().project.name === 'android' ? 'none' : 'blur(3px)');
+  const select = await page.locator('.sheet label').first().evaluate((el) => getComputedStyle(el).userSelect || getComputedStyle(el).webkitUserSelect);
+  expect(select).toBe('none');
   expect(await back(page)).toBe(true); // «Назад» закриває шторку з фото
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await page.reload();
