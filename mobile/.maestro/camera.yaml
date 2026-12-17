@@ -1,0 +1,19 @@
+# Кнопка «Камера» справді відкриває камеру (Android: потрібен запис у <queries>; у симуляторі iPhone камери немає).
+appId: com.endi.whoiswho
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Ім'я.*1"
+    timeout: 120000
+- tapOn: "Фото: гравець 1"
+- extendedWaitUntil:
+    visible: ".*Камера.*"
+    timeout: 30000
+- waitForAnimationToEnd
+- takeScreenshot: 12-photo
+- tapOn: ".*Камера.*"
+- extendedWaitUntil:
+    notVisible: ".*Галерея.*"
+    timeout: 30000
+- takeScreenshot: 13-camera

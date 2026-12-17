@@ -329,6 +329,8 @@ test('перший екран: поля імен і перший набір ви
 test('320 px: звичайне ім\'я вміщається в поле, а не обрізається', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await setPlayers(page, ['Тарас', 'Бабуся']);
+  // WebKit застосовує стилі нової ширини з наступним кадром: на завантаженому CI вимір устигав раніше
+  await expect(page.locator('.players input').first()).toHaveCSS('font-size', '16px');
   for (const el of await page.locator('.players input').all()) {
     const w = await el.evaluate((i) => {
       const c = getComputedStyle(i), g = document.createElement('canvas').getContext('2d');
@@ -337,4 +339,17 @@ test('320 px: звичайне ім\'я вміщається в поле, а н�
     });
     expect(w.text, JSON.stringify(w)).toBeLessThanOrEqual(w.room);
   }
+});
+
+test('«Далі» на клавіатурі веде до наступного імені, а після останнього ховає клавіатуру', async ({ page }) => {
+  const inputs = page.locator('.players input');
+  await expect(inputs.nth(0)).toHaveAttribute('enterkeyhint', 'next');
+  await expect(inputs.nth(1)).toHaveAttribute('enterkeyhint', 'done');
+  await inputs.nth(0).fill('Оля');
+  await inputs.nth(0).press('Enter');
+  await expect(inputs.nth(1)).toBeFocused();
+  await page.keyboard.type('Тарас');
+  await page.keyboard.press('Enter');
+  await expect(inputs.nth(1)).not.toBeFocused();
+  await expect(inputs.nth(1)).toHaveValue('Тарас');
 });

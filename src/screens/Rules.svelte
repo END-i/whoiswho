@@ -10,7 +10,7 @@
   {#each rules as r}<p class="lead">{r}</p>{/each}
   <p class="hint">{t('rules.hint')}</p>
 </div>
-<button class="chunky ok" onclick={onok}>{again ? t('rules.back') : t('rules.play')}</button>
+<button class="chunky ok" data-back onclick={onok}>{again ? t('rules.back') : t('rules.play')}</button>
 
 <style>
   .wrap { min-height: 52vh; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; text-align: center; margin: 8px 0 22px; }

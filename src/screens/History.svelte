@@ -18,7 +18,7 @@
 </script>
 
 <header>
-  <button class="icon" onclick={onback} aria-label={t('common.back')}>←</button>
+  <button class="icon" data-back onclick={onback} aria-label={t('common.back')}>←</button>
   <h1>{t('history.title')}</h1>
 </header>
 

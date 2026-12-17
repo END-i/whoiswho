@@ -11,7 +11,7 @@
 
   // players — масив { id, name, photo, template } ($state у App, змінюється на місці)
   // packs — описи наборів (meta.pack) у порядку показу; gamePack — набір поточної гри
-  let { players = $bindable(), settings = $bindable(), packs = [], gamePack = null, inGame, onstart, historyCount = 0, onhistory = () => {}, showInstall = false, oninstall = () => {}, onabout = () => {}, voiceAvailable = false, audioCount = 0, audioFull = false, wakeLock = true, audio = null } = $props();
+  let { players = $bindable(), settings = $bindable(), packs = [], gamePack = null, inGame, ask, onstart, historyCount = 0, onhistory = () => {}, showInstall = false, oninstall = () => {}, onabout = () => {}, voiceAvailable = false, audioCount = 0, audioFull = false, wakeLock = true, audio = null } = $props();
   let photoFor = $state(null);
   const uid = $props.id(); // id для підписів і підказок ⓘ
   // svelte-ignore state_referenced_locally — потрібне лише початкове значення: у грі блок налаштувань відкритий
@@ -32,14 +32,14 @@
     : t('setup.limitRange', { min: pack.minPlayers, max: pack.maxPlayers }));
 
   const ADULT_Q = () => t('setup.adultConfirm');
-  function choosePack(p) {
+  async function choosePack(p) {
     if (p.id === settings.pack) return;
-    if (p.adults && !confirm(ADULT_Q())) return;
+    if (p.adults && !(await ask(ADULT_Q()))) return;
     settings.pack = p.id;
   }
   // 18+ — підтвердження ще й перед кожною новою грою: телефон міг перейти до дітей
-  function start() {
-    if (!inGame && pack.adults && !confirm(ADULT_Q())) return;
+  async function start() {
+    if (!inGame && pack.adults && !(await ask(ADULT_Q()))) return;
     onstart();
   }
 
@@ -49,14 +49,21 @@
     players.push(assignColors([...players, { id: newId(), name: '', photo: null, template: null, tplPos: { x: 0, y: 0, s: 1 } }]).at(-1));
     requestAnimationFrame(() => document.querySelectorAll('.players input')[players.length - 1]?.focus());
   }
-  function remove(i) {
+  // «Далі» на клавіатурі: наступне ім'я, а після останнього — сховати клавіатуру (вона закривала «Почати гру»)
+  function nextName(e, i) {
+    if (e.key !== 'Enter' || e.isComposing) return;
+    e.preventDefault();
+    const next = e.currentTarget.closest('.players').querySelectorAll('input')[i + 1];
+    if (next) next.focus(); else e.currentTarget.blur();
+  }
+  async function remove(i) {
     if (players.length <= MIN) return;
     const who = players[i].name.trim() || t('setup.playerNom', { n: i + 1 });
-    if (inGame && !confirm(t('setup.removeConfirm', { who }))) return;
+    if (inGame && !(await ask(t('setup.removeConfirm', { who })))) return;
     players.splice(i, 1);
   }
-  function clearPhotos() {
-    if (!confirm(t('setup.clearPhotosConfirm'))) return;
+  async function clearPhotos() {
+    if (!(await ask(t('setup.clearPhotosConfirm')))) return;
     for (const p of players) { p.photo = null; p.template = null; p.tplPos = { x: 0, y: 0, s: 1 }; }
   }
   function move(i, d) {
@@ -82,7 +89,7 @@
         <button class="ph" onclick={() => (photoFor = i)} aria-label={t('setup.photoFor', { name: p.name || t('setup.playerNom', { n: i + 1 }) })}>
           <Avatar player={p} size={50} /><span class="cam" aria-hidden="true">📷</span>
         </button>
-        <input bind:value={p.name} placeholder={t('setup.namePh', { n: i + 1 })} maxlength="16" autocomplete="off" enterkeyhint="next" aria-label={t('setup.nameLabel', { n: i + 1 })} />
+        <input bind:value={p.name} placeholder={t('setup.namePh', { n: i + 1 })} maxlength="16" autocomplete="off" enterkeyhint={i < players.length - 1 ? 'next' : 'done'} onkeydown={(e) => nextName(e, i)} aria-label={t('setup.nameLabel', { n: i + 1 })} />
         <div class="ord">
           <button onclick={() => move(i, -1)} disabled={i === 0} aria-label={t('setup.up')}>▲</button>
           <button onclick={() => move(i, 1)} disabled={i === players.length - 1} aria-label={t('setup.down')}>▼</button>
@@ -217,6 +224,8 @@
   .logo span { width: 50px; height: 50px; display: grid; place-items: center; font-size: 26px; border-radius: 16px; background: var(--card); box-shadow: 0 4px 0 var(--line), var(--shadow); animation: bob 2.4s ease-in-out infinite; }
   .logo span:nth-child(2) { animation-delay: .3s; transform: rotate(6deg); }
   .logo span:nth-child(3) { animation-delay: .6s; }
+  /* під вікном логотип стоїть: інакше телефон щокадру заново розмиває весь екран */
+  :global(body:has([aria-modal="true"])) .logo span { animation-play-state: paused; }
   @keyframes bob { 50% { transform: translateY(-5px) rotate(-3deg); } }
   h1 { font-size: 34px; margin: 0; font-weight: 1000; letter-spacing: -.02em;
     background: linear-gradient(90deg, #FF7A1A, #E8467A 45%, #5B3DF0); -webkit-background-clip: text; background-clip: text; color: transparent; }

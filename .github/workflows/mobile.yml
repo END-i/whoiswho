@@ -1,0 +1,136 @@
+# Застосунки iOS та Android: збірка й справжня гра в емуляторі/симуляторі (Maestro).
+# Готовий APK для свого телефона — в артефактах запуску (android-apk).
+name: Mobile
+on:
+  push:
+    branches: [main, mobile-app]
+    paths: &paths ['mobile/**', 'src/**', 'public/audio/**', 'scripts/**', 'tests/e2e-app/**', 'package.json', 'package-lock.json', 'vite.app.config.js', 'playwright.app.config.js', '.github/workflows/mobile.yml']
+  pull_request:
+    paths: *paths
+  workflow_dispatch:
+
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  game:
+    name: Game build and checks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: '**/package-lock.json' }
+      - run: npm ci
+      - run: npm ci
+        working-directory: mobile
+      - run: npm run build:app
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e:app
+        env: { CI: '1' }
+      - run: npm run typecheck && npm test
+        working-directory: mobile
+      - uses: actions/upload-artifact@v7
+        with: { name: www, path: mobile/www, retention-days: 1 }
+
+  android:
+    name: Android
+    needs: game
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '17', cache: gradle, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/download-artifact@v7
+        with: { name: www, path: mobile/www }
+      - run: npm ci && npx expo prebuild --platform android --no-install
+        working-directory: mobile
+      # arm64 — телефони, x86_64 — емулятор; підпис тестовий, для магазину потрібен свій
+      # сховище плагінів Gradle іноді не відповідає — друга спроба через пів хвилини
+      - run: ./gradlew projects -q --no-daemon || { sleep 30; ./gradlew projects -q --no-daemon; }
+        working-directory: mobile/android
+      - run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,x86_64
+        working-directory: mobile/android
+      - uses: actions/upload-artifact@v7
+        with: { name: android-apk, path: mobile/android/app/build/outputs/apk/release/*.apk, retention-days: 30 }
+
+  # окрема машина: чиста після збірки, і гру можна перезапустити без неї
+  android-game:
+    name: Android ${{ matrix.flows }} (API ${{ matrix.api }})
+    needs: android
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 35, target: google_apis, gpu: swiftshader_indirect -feature -Vulkan, flows: camera game }
+          - { api: 35, target: google_apis, gpu: guest, flows: keyboard }
+          - { api: 34, target: default, gpu: guest, flows: camera game keyboard }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: android-apk, path: apk }
+      - run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        timeout-minutes: 25 # емулятор іноді вимикається, і дія чекала б на нього до кінця
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096M
+          heap-size: 576M
+          disable-animations: true
+          # gpu: зі звичайним swiftshader_indirect емулятор вимикався, щойно відкривалась клавіатура.
+          # Android 15: guest малює вікно «Фото» шматками, а без Vulkan емулятор часом вимикається на клавіатурі, тож вона окремо;
+          # Android 14: без Vulkan вимикається завжди, guest — ні
+          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -camera-front emulated -camera-back emulated -gpu ${{ matrix.gpu }}
+          script: bash mobile/.maestro/android.sh apk/app-release.apk ${{ matrix.flows }}
+      - if: failure()
+        run: free -m; sudo dmesg | grep -iE "oom|killed|segfault|qemu" | tail -20
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: 'android-screens-${{ matrix.api }}-${{ strategy.job-index }}', path: 'maestro-out', retention-days: 14, include-hidden-files: true }
+
+  ios:
+    name: iOS
+    needs: game
+    runs-on: macos-26
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version-file: .node-version, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/download-artifact@v7
+        with: { name: www, path: mobile/www }
+      - run: npm ci && npx expo prebuild --platform ios --no-install
+        working-directory: mobile
+      - run: pod install
+        working-directory: mobile/ios
+      - name: Build for the simulator
+        working-directory: mobile/ios
+        run: |
+          set -o pipefail
+          ws=$(ls -d *.xcworkspace)
+          xcodebuild -workspace "$ws" -scheme "${ws%.xcworkspace}" -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO | tail -60
+      - name: Play the game
+        run: |
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          export PATH="$HOME/.maestro/bin:$PATH"
+          bash mobile/.maestro/ios.sh mobile/ios/build/Build/Products/Release-iphonesimulator/*.app
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: ios-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }

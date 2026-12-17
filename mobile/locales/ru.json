@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Кто есть кто",
+    "NSCameraUsageDescription": "Чтобы сфотографировать игрока. Фото остаётся только на этом телефоне.",
+    "NSPhotoLibraryUsageDescription": "Чтобы выбрать фото игрока. Фото остаётся только на этом телефоне."
+  },
+  "android": {
+    "app_name": "Кто есть кто"
+  }
+}

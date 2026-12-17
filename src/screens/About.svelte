@@ -4,7 +4,8 @@
   import changelog from '../../CHANGELOG.md?raw';
   import changelogRu from '../../CHANGELOG.ru.md?raw';
 
-  let { onback } = $props();
+  // inApp — у застосунку: оновлення приходять з магазину, звітів про помилки немає
+  let { inApp = false, onback } = $props();
   const version = formatVersion({ version: __APP_VERSION__, date: __BUILD_DATE__, commit: __COMMIT__ });
   const news = $derived(parseChangelog(i18n.lang === 'ru' ? changelogRu : changelog).slice(0, 2));
   let checking = $state(false);
@@ -19,15 +20,15 @@
 </script>
 
 <header>
-  <button class="icon" onclick={onback} aria-label={t('common.back')}>←</button>
+  <button class="icon" data-back onclick={onback} aria-label={t('common.back')}>←</button>
   <h1>{t('about.title')}</h1>
 </header>
 
 <section class="ver">
-  <img src="/icons/icon-192.png" alt="" width="64" height="64" />
+  <img src="{import.meta.env.BASE_URL}icons/icon-192.png" alt="" width="64" height="64" />
   <div><b>{t('app.title')}</b><span data-testid="version">{t('about.version', { v: version })}</span></div>
 </section>
-<button class="chunky light wide" onclick={check} disabled={checking}>{checking ? t('about.checking') : t('about.check')}</button>
+{#if !inApp}<button class="chunky light wide" onclick={check} disabled={checking}>{checking ? t('about.checking') : t('about.check')}</button>{/if}
 {#if checked}<p class="note">{checked}</p>{/if}
 
 <h2>{t('about.news')}</h2>
@@ -39,7 +40,7 @@
 {/each}
 
 <h2>{t('about.privacy')}</h2>
-<p class="txt">{t('about.privacyText')}</p>
+<p class="txt">{t(inApp ? 'about.privacyApp' : 'about.privacyText')}</p>
 
 <h2>{t('about.credits')}</h2>
 <ul class="txt">

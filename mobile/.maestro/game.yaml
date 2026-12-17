@@ -1,0 +1,78 @@
+# Справжній застосунок: нова гра, картка, перезапуск посеред гри, підсумок. Імена латиницею: Maestro не вводить кирилицю на Android.
+appId: com.endi.whoiswho
+---
+- launchApp:
+    clearState: true
+# не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
+- extendedWaitUntil:
+    visible: "Ім'я.*1"
+    timeout: 120000
+- takeScreenshot: 01-start
+- tapOn: "Ім'я.*1"
+- inputText: "Olya"
+# «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід
+- tapOn: "Ім'я.*2"
+- inputText: "Taras"
+- assertVisible: "Olya"
+- assertVisible: "Taras"
+- pressKey: Enter # після останнього імені ховає клавіатуру
+- scrollUntilVisible:
+    element: ".*Почати гру.*"
+    direction: DOWN
+- takeScreenshot: 02-names
+- tapOn:
+    text: ".*Почати гру.*"
+    retryTapIfNoChange: true
+# екран щойно змінився, а клавіатура ще ховається — дотик міг пропасти
+- extendedWaitUntil:
+    visible: ".*Граємо!.*"
+    timeout: 30000
+- waitForAnimationToEnd
+- tapOn:
+    text: ".*Граємо!.*"
+    retryTapIfNoChange: true
+- extendedWaitUntil:
+    visible: "Вибери категорію"
+    timeout: 30000
+- takeScreenshot: 03-categories
+- tapOn: "Вгадай.*"
+- tapOn: "Карта 1"
+- extendedWaitUntil:
+    visible: "Вгадано"
+    timeout: 10000
+- takeScreenshot: 04-card
+# гра збережена: після перезапуску відкрита та сама картка
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Вгадано"
+    timeout: 120000
+- tapOn: "Вгадано"
+- assertVisible: "Вибери категорію"
+# «Назад» (лише Android): закриває меню, а не застосунок
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - tapOn: "Меню"
+      - assertVisible: ".*Завершити гру.*"
+      - back
+      - assertNotVisible: ".*Завершити гру.*"
+      - assertVisible: "Вибери категорію"
+- tapOn: "Меню"
+- tapOn: ".*Завершити гру.*"
+- takeScreenshot: 05-confirm
+- tapOn: "Так"
+- extendedWaitUntil:
+    visible: "Гра завершена!"
+    timeout: 10000
+- takeScreenshot: 06-summary
+- scrollUntilVisible:
+    element: ".*Поділитися.*"
+    direction: DOWN
+- tapOn: ".*Поділитися.*"
+# саме меню телефона з нашою картинкою, а не підсумок під ним
+- extendedWaitUntil:
+    visible: ".*(Sharing|Share|whoiswho).*"
+    timeout: 90000
+- takeScreenshot: 07-share

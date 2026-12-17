@@ -6,7 +6,7 @@
   import { shareLines, shareImage } from '../lib/share.js';
   import { LOCALES } from '../lib/i18n.js';
 
-  let { game, players, names = {}, onnew, onhistory } = $props();
+  let { game, players, names = {}, nav, onnew, onhistory } = $props();
   // Поточні гравці + ті, кого прибрали посеред гри (з позначкою)
   const ranked = $derived(rank([
     ...players.filter((p) => game.order.includes(p.id)).map((p) => ({ id: p.id, p, gone: false, score: game.scores[p.id] || 0 })),
@@ -46,7 +46,7 @@
     const lines = shareLines(ranked.map((r) => ({ name: r.p.name, score: r.score, place: r.place })), { title: t('app.title'), footer: date });
     const canvas = drawShare(lines);
     const blob = await new Promise((ok) => canvas.toBlob(ok, 'image/png'));
-    await shareImage(blob, 'whoiswho.png');
+    await shareImage(blob, 'whoiswho.png', { navigator: nav });
     sharing = false;
   }
   const order = $derived([steps.find((g) => g.place === 2), steps.find((g) => g.place === 1), steps.find((g) => g.place === 3)].filter(Boolean));

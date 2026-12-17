@@ -39,3 +39,10 @@ test('«Перевірити оновлення» питає service worker; б�
   await page.getByRole('button', { name: /Перевірити оновлення/ }).click();
   await expect(page.getByText(/Не вдалося перевірити/)).toBeVisible();
 });
+
+test('сторінка приватності для магазинів застосунків відкривається окремо від гри', async ({ page }) => {
+  await page.goto('/privacy.html');
+  await expect(page.getByRole('heading', { name: 'Приватність гри «Хто є хто»' })).toBeVisible();
+  await expect(page.getByText(/collect no data/)).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
