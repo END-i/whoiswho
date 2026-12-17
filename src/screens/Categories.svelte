@@ -68,7 +68,7 @@
     background: rgba(255, 255, 255, .95); border-radius: 12px; box-shadow: 0 3px 0 rgba(0, 0, 0, .12);
   }
   .row { display: flex; align-items: flex-start; justify-content: space-between; width: 100%; margin-bottom: 2px; }
-  .title { flex: 1; font-weight: 900; font-size: 14.5px; line-height: 1.12; overflow-wrap: break-word; hyphens: auto; }
+  .title { flex: 1; font-weight: 900; font-size: 14.5px; line-height: 1.12; overflow-wrap: break-word; }
   .meter { width: 100%; height: 6px; background: rgba(0, 0, 0, .18); border-radius: 6px; overflow: hidden; margin-top: 4px; }
   .meter i { display: block; height: 100%; background: #fff; border-radius: 6px; box-shadow: 0 1px 2px rgba(0, 0, 0, .15); }
   .left { font-size: 13px; font-weight: 900; padding: 2px 7px; border-radius: 10px; background: rgba(255, 255, 255, .28); }

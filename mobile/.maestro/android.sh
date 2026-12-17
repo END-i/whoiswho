@@ -13,6 +13,13 @@ adb shell am wait-for-broadcast-idle > /dev/null || true
 adb install -r "$1"
 shift
 adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null || true
+# щойно ввімкнена система зайнята сервісами Google (навантаження 18 на 4 ядра), і Android убивав гру як завислу: чекаємо спокою до 4 хвилин
+for _ in $(seq 48); do
+  load=$(adb shell cat /proc/loadavg | cut -d. -f1)
+  [ "$load" -lt 3 ] && break
+  sleep 5
+done
+echo "навантаження перед грою: $(adb shell cat /proc/loadavg)"
 failed=0
 for flow in "$@"; do
   maestro test --test-output-dir "maestro-out/$flow" "mobile/.maestro/$flow.yaml" || failed=1

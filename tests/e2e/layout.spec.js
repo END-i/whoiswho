@@ -1,3 +1,4 @@
+import { readFileSync, readdirSync } from 'node:fs';
 import { test, expect } from './fixtures.js';
 import { startGame, category, openCard, openQuestion, QUESTIONS, fresh, setDesign, openSettings } from './helpers.js';
 import { DESIGNS } from '../../src/lib/designs.js';
@@ -16,6 +17,21 @@ for (const scheme of ['light', 'dark']) {
     await expect(page.getByRole('button', { name: 'Вгадано', exact: true })).toBeInViewport({ ratio: 0.5 });
   });
 }
+
+test('назви категорій усіх наборів обома мовами: жодне слово не ламається, переносів немає', async ({ page }) => {
+  const dir = new URL('../../src/data/packs/', import.meta.url);
+  const titles = [...new Set(readdirSync(dir, { recursive: true }).filter((f) => f.endsWith('.json')).flatMap((f) => (JSON.parse(readFileSync(new URL(f, dir))).categories ?? []).map((c) => c.title)))];
+  expect(titles).toEqual(expect.arrayContaining(['Скажи приємне', 'Что о тебе знают']));
+  await page.setViewportSize({ width: 351, height: 800 }); // найвужчі плитки: ще три в ряд
+  await startGame(page, ['Оля', 'Тарас']);
+  const title = page.locator('.cat .title').first();
+  expect(await title.evaluate((el) => getComputedStyle(el).hyphens || getComputedStyle(el).webkitHyphens)).toBe('manual');
+  const broken = await title.evaluate((el, all) => {
+    el.style.overflowWrap = 'normal';
+    return all.filter((t) => { el.textContent = t; return el.scrollWidth > el.clientWidth; });
+  }, titles);
+  expect(broken).toEqual([]);
+});
 
 test('найдовше питання вміщується на 320 px без обрізання', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
