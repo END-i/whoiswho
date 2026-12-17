@@ -127,11 +127,8 @@ jobs:
       - name: Play the game
         run: |
           curl -fsSL https://get.maestro.mobile.dev | bash
-          export PATH="$HOME/.maestro/bin:$PATH" MAESTRO_DRIVER_STARTUP_TIMEOUT=180000
-          id=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
-          xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b
-          xcrun simctl install "$id" mobile/ios/build/Build/Products/Release-iphonesimulator/*.app
-          maestro --device "$id" test --test-output-dir maestro-out mobile/.maestro/game.yaml mobile/.maestro/keyboard.yaml
+          export PATH="$HOME/.maestro/bin:$PATH"
+          bash mobile/.maestro/ios.sh mobile/ios/build/Build/Products/Release-iphonesimulator/*.app
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: ios-screens, path: 'maestro-out', retention-days: 14, include-hidden-files: true }

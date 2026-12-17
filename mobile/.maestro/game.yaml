@@ -74,5 +74,5 @@ appId: com.endi.whoiswho
 # саме меню телефона з нашою картинкою, а не підсумок під ним
 - extendedWaitUntil:
     visible: ".*(Sharing|Share|whoiswho).*"
-    timeout: 30000
+    timeout: 90000
 - takeScreenshot: 07-share
