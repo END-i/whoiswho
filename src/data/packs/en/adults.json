@@ -1,0 +1,1215 @@
+{
+  "meta": {
+    "pack": {
+      "id": "adults",
+      "emoji": "🔥",
+      "title": "18+",
+      "description": "Spicy: dates, flirting, confessions. Adults only",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "adults": true
+    },
+    "title": "Who's Who: 18+",
+    "rules": [
+      "Adults only. Pass the phone around and answer the cards."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "aconfess",
+      "adate",
+      "aflirt",
+      "awho",
+      "aguess",
+      "adesire",
+      "abold"
+    ]
+  },
+  "categories": [
+    {
+      "id": "aconfess",
+      "emoji": "🤫",
+      "title": "Confessions",
+      "description": "Honestly about love and relationships",
+      "brave": true
+    },
+    {
+      "id": "adate",
+      "emoji": "🍷",
+      "title": "Dates",
+      "description": "First dates, perfect ones and disasters"
+    },
+    {
+      "id": "aflirt",
+      "emoji": "😉",
+      "title": "Flirting",
+      "description": "Compliments, glances and a little play",
+      "brave": true
+    },
+    {
+      "id": "awho",
+      "emoji": "👆",
+      "title": "Which of us?",
+      "description": "On the count of three, everyone points"
+    },
+    {
+      "id": "aguess",
+      "emoji": "🔮",
+      "title": "Guess",
+      "description": "What another person thinks about love"
+    },
+    {
+      "id": "adesire",
+      "emoji": "🔥",
+      "title": "Desires",
+      "description": "Dreams, romance and closeness",
+      "brave": true
+    },
+    {
+      "id": "abold",
+      "emoji": "🎲",
+      "title": "Bold",
+      "description": "For the boldest in the group",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "ac-01",
+      "category": "aconfess",
+      "text": "What is your most awkward date?"
+    },
+    {
+      "id": "ac-02",
+      "category": "aconfess",
+      "text": "Have you ever fallen for a friend?"
+    },
+    {
+      "id": "ac-03",
+      "category": "aconfess",
+      "text": "What attracts you most in people at first sight?"
+    },
+    {
+      "id": "ac-04",
+      "category": "aconfess",
+      "text": "What is your strangest secret celebrity crush?"
+    },
+    {
+      "id": "ac-05",
+      "category": "aconfess",
+      "text": "When did someone last flirt with you, and how did it go?"
+    },
+    {
+      "id": "ac-06",
+      "category": "aconfess",
+      "text": "Which pickup line would actually work on you?"
+    },
+    {
+      "id": "ac-07",
+      "category": "aconfess",
+      "text": "What is an absolute “no” for you in a relationship?"
+    },
+    {
+      "id": "ac-08",
+      "category": "aconfess",
+      "text": "Which message you sent still makes you cringe?"
+    },
+    {
+      "id": "ac-09",
+      "category": "aconfess",
+      "text": "Do you believe in love at first sight? Why?"
+    },
+    {
+      "id": "ac-10",
+      "category": "aconfess",
+      "text": "What is your most romantic dream?"
+    },
+    {
+      "id": "ac-11",
+      "category": "aconfess",
+      "text": "What turns you off right away on a first date?"
+    },
+    {
+      "id": "ac-12",
+      "category": "aconfess",
+      "text": "What is your biggest disappointment in love? No names!"
+    },
+    {
+      "id": "ac-13",
+      "category": "aconfess",
+      "text": "What do you do to get someone to like you?"
+    },
+    {
+      "id": "ac-14",
+      "category": "aconfess",
+      "text": "What do you never talk about on a first date?"
+    },
+    {
+      "id": "ac-15",
+      "category": "aconfess",
+      "text": "Have you ever been jealous for no reason?"
+    },
+    {
+      "id": "ac-16",
+      "category": "aconfess",
+      "text": "What do you find most attractive in a person, apart from looks?"
+    },
+    {
+      "id": "ac-17",
+      "category": "aconfess",
+      "text": "Whose love story do you think is the best?"
+    },
+    {
+      "id": "ac-18",
+      "category": "aconfess",
+      "text": "What is the biggest lie you've heard on a date?"
+    },
+    {
+      "id": "ac-19",
+      "category": "aconfess",
+      "text": "How long does it take you to realize you like someone?"
+    },
+    {
+      "id": "ac-20",
+      "category": "aconfess",
+      "text": "What song do you connect with your first love?"
+    },
+    {
+      "id": "ac-21",
+      "category": "aconfess",
+      "text": "Which habit of a partner would be hardest for you to put up with?"
+    },
+    {
+      "id": "ac-22",
+      "category": "aconfess",
+      "text": "What is better in a relationship: passion or calm?"
+    },
+    {
+      "id": "ac-23",
+      "category": "aconfess",
+      "text": "Can cheating be forgiven? Why?"
+    },
+    {
+      "id": "ac-24",
+      "category": "aconfess",
+      "text": "What do you think is the most romantic gesture?"
+    },
+    {
+      "id": "ac-25",
+      "category": "aconfess",
+      "text": "What confession would you like to hear?"
+    },
+    {
+      "id": "ac-26",
+      "category": "aconfess",
+      "text": "What was your first kiss like? Keep it short!"
+    },
+    {
+      "id": "ac-27",
+      "category": "aconfess",
+      "text": "What do you miss most in a relationship now, or what did you miss before?"
+    },
+    {
+      "id": "ac-28",
+      "category": "aconfess",
+      "text": "What is the craziest thing you would do for love?"
+    },
+    {
+      "id": "ad-01",
+      "category": "adate",
+      "text": "What should the perfect first date be like?"
+    },
+    {
+      "id": "ad-02",
+      "category": "adate",
+      "text": "Which date will you never forget, in a good way or a bad way?"
+    },
+    {
+      "id": "ad-03",
+      "category": "adate",
+      "text": "Who should pay on a first date?"
+    },
+    {
+      "id": "ad-04",
+      "category": "adate",
+      "text": "Restaurant, movies or a walk: what is best for a date?"
+    },
+    {
+      "id": "ad-05",
+      "category": "adate",
+      "text": "What is the weirdest place for a date you can imagine?"
+    },
+    {
+      "id": "ad-06",
+      "category": "adate",
+      "text": "What do you wear when you want to make an impression?"
+    },
+    {
+      "id": "ad-07",
+      "category": "adate",
+      "text": "How many dates should there be before the first kiss?"
+    },
+    {
+      "id": "ad-08",
+      "category": "adate",
+      "text": "What makes you most nervous before a date?"
+    },
+    {
+      "id": "ad-09",
+      "category": "adate",
+      "text": "What is the best place for a date in your town?"
+    },
+    {
+      "id": "ad-10",
+      "category": "adate",
+      "text": "What is the worst thing to say on a date?"
+    },
+    {
+      "id": "ad-11",
+      "category": "adate",
+      "text": "Dating apps: for or against?"
+    },
+    {
+      "id": "ad-12",
+      "category": "adate",
+      "text": "What do you write in a first message?"
+    },
+    {
+      "id": "ad-13",
+      "category": "adate",
+      "text": "What date would you set up for the person of your dreams?"
+    },
+    {
+      "id": "ad-14",
+      "category": "adate",
+      "text": "What matters more on a date: the conversation or the atmosphere?"
+    },
+    {
+      "id": "ad-15",
+      "category": "adate",
+      "text": "Is it OK to go on a date with an ex?"
+    },
+    {
+      "id": "ad-16",
+      "category": "adate",
+      "text": "What was the longest date of your life?"
+    },
+    {
+      "id": "ad-17",
+      "category": "adate",
+      "text": "Who usually asks first: you or the other person?"
+    },
+    {
+      "id": "ad-18",
+      "category": "adate",
+      "text": "How can you tell a date went well?"
+    },
+    {
+      "id": "ad-19",
+      "category": "adate",
+      "text": "What is your red line on a first date?"
+    },
+    {
+      "id": "ad-20",
+      "category": "adate",
+      "text": "What do you do if a date is boring?"
+    },
+    {
+      "id": "ad-21",
+      "category": "adate",
+      "text": "What place seems the most romantic in the world to you?"
+    },
+    {
+      "id": "ad-22",
+      "category": "adate",
+      "text": "What is better: a surprise date or one planned to the minute?"
+    },
+    {
+      "id": "ad-23",
+      "category": "adate",
+      "text": "How long should you wait after a date before texting?"
+    },
+    {
+      "id": "ad-24",
+      "category": "adate",
+      "text": "Which date would you like to repeat?"
+    },
+    {
+      "id": "ad-25",
+      "category": "adate",
+      "text": "Is it OK to talk about exes on a first date?"
+    },
+    {
+      "id": "ad-26",
+      "category": "adate",
+      "text": "Dancing on a date: yes or no?"
+    },
+    {
+      "id": "ad-27",
+      "category": "adate",
+      "text": "What should you order on a first date to avoid embarrassment?"
+    },
+    {
+      "id": "ad-28",
+      "category": "adate",
+      "text": "A date at home or out in public: which is more romantic?"
+    },
+    {
+      "id": "ad-29",
+      "category": "adate",
+      "text": "How do you know you want a second date?"
+    },
+    {
+      "id": "af-01",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Give this person a sincere compliment."
+    },
+    {
+      "id": "af-02",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Say a pickup line that would never work."
+    },
+    {
+      "id": "af-03",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Show your look that drives people wild."
+    },
+    {
+      "id": "af-04",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Wink at someone so that only they notice."
+    },
+    {
+      "id": "af-05",
+      "category": "aflirt",
+      "text": "Describe the perfect kiss in three words."
+    },
+    {
+      "id": "af-06",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Read the weather forecast in your most seductive voice."
+    },
+    {
+      "id": "af-07",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Give every player a compliment that starts with “You have the best…”"
+    },
+    {
+      "id": "af-08",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Show how you flirt when you like someone."
+    },
+    {
+      "id": "af-09",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Come up with the most romantic greeting for this person."
+    },
+    {
+      "id": "af-10",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Say something nice to this person while looking into their eyes for 10 seconds."
+    },
+    {
+      "id": "af-11",
+      "category": "aflirt",
+      "text": "Describe yourself as the perfect date in three sentences."
+    },
+    {
+      "id": "af-12",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Act out meeting this person at a bar. Keep it funny!"
+    },
+    {
+      "id": "af-13",
+      "category": "aflirt",
+      "text": "What about people's looks attracts you most?"
+    },
+    {
+      "id": "af-14",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Slow dance with an imaginary partner for 15 seconds."
+    },
+    {
+      "id": "af-15",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Make up a 2 a.m. confession text and read it out loud."
+    },
+    {
+      "id": "af-16",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Say “good night” so that everyone blushes."
+    },
+    {
+      "id": "af-17",
+      "category": "aflirt",
+      "text": "What is most attractive about you: a thing or a trait?"
+    },
+    {
+      "id": "af-18",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Strike your best “seductive” photo pose. Keep it funny!"
+    },
+    {
+      "id": "af-19",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Describe this person as the hero of a romance novel. Compliments only!"
+    },
+    {
+      "id": "af-20",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Give a compliment in the voice of a late-night radio host."
+    },
+    {
+      "id": "af-21",
+      "category": "aflirt",
+      "text": "What is your strongest flirting weapon?"
+    },
+    {
+      "id": "af-22",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "If this person doesn't mind, whisper a compliment in their ear."
+    },
+    {
+      "id": "af-23",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "How do you confess your feelings using food? Show it!"
+    },
+    {
+      "id": "af-24",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Hum the song that suits flirting best."
+    },
+    {
+      "id": "af-25",
+      "category": "aflirt",
+      "type": "activity",
+      "about": "any",
+      "text": "Explain why red suits this person best."
+    },
+    {
+      "id": "af-26",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Show how you react when someone you like texts first."
+    },
+    {
+      "id": "af-27",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Blow the best air kiss of the evening."
+    },
+    {
+      "id": "af-28",
+      "category": "aflirt",
+      "text": "What should the perfect first message from a crush be like?"
+    },
+    {
+      "id": "af-29",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Show without words what a person in love looks like."
+    },
+    {
+      "id": "aw-01",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us flirts best?"
+    },
+    {
+      "id": "aw-02",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to fall in love on vacation?"
+    },
+    {
+      "id": "aw-03",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the most romantic?"
+    },
+    {
+      "id": "aw-04",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us hesitates longest before texting first?"
+    },
+    {
+      "id": "aw-05",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to get married first?"
+    },
+    {
+      "id": "aw-06",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the best kisser, according to most?"
+    },
+    {
+      "id": "aw-07",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us falls in love most often?"
+    },
+    {
+      "id": "aw-08",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to go on a blind date?"
+    },
+    {
+      "id": "aw-09",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us gives the best compliments?"
+    },
+    {
+      "id": "aw-10",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the most jealous?"
+    },
+    {
+      "id": "aw-11",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to get a tattoo of a loved one's name?"
+    },
+    {
+      "id": "aw-12",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us dances the most seductively?"
+    },
+    {
+      "id": "aw-13",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to text an ex at 3 a.m.?"
+    },
+    {
+      "id": "aw-14",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the shyest in love?"
+    },
+    {
+      "id": "aw-15",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us dresses best for a date?"
+    },
+    {
+      "id": "aw-16",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to propose in public?"
+    },
+    {
+      "id": "aw-17",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us knows the most about relationships?"
+    },
+    {
+      "id": "aw-18",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us gives love advice most often?"
+    },
+    {
+      "id": "aw-19",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to have a secret crush right now?"
+    },
+    {
+      "id": "aw-20",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us hides their feelings best?"
+    },
+    {
+      "id": "aw-21",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the most passionate?"
+    },
+    {
+      "id": "aw-22",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to plan a romantic surprise?"
+    },
+    {
+      "id": "aw-23",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us blushes the fastest?"
+    },
+    {
+      "id": "aw-24",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to meet the love of their life online?"
+    },
+    {
+      "id": "aw-25",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is best at noticing that someone likes someone?"
+    },
+    {
+      "id": "aw-26",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to fall for a coworker?"
+    },
+    {
+      "id": "aw-27",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is the most mysterious in relationships?"
+    },
+    {
+      "id": "aw-28",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us writes the best romantic messages?"
+    },
+    {
+      "id": "aw-29",
+      "category": "awho",
+      "type": "who",
+      "text": "Which of us is most likely to get married in Las Vegas?"
+    },
+    {
+      "id": "ag-01",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What type does this person go for?"
+    },
+    {
+      "id": "ag-02",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does this person find most romantic?"
+    },
+    {
+      "id": "ag-03",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How many dates does this person need before the first kiss?"
+    },
+    {
+      "id": "ag-04",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What is this person's perfect date?"
+    },
+    {
+      "id": "ag-05",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What attracts this person most in others?"
+    },
+    {
+      "id": "ag-06",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person wear to an important date?"
+    },
+    {
+      "id": "ag-07",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What is this person's favorite romantic song?"
+    },
+    {
+      "id": "ag-08",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Does this person believe in love at first sight?"
+    },
+    {
+      "id": "ag-09",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What would this person never forgive in a relationship?"
+    },
+    {
+      "id": "ag-10",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which celebrity is this person's secret crush?"
+    },
+    {
+      "id": "ag-11",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which compliment would please this person most?"
+    },
+    {
+      "id": "ag-12",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How jealous is this person, from 1 to 10?"
+    },
+    {
+      "id": "ag-13",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person pick: a romantic dinner or an adventure?"
+    },
+    {
+      "id": "ag-14",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which pickup line does this person think is the worst?"
+    },
+    {
+      "id": "ag-15",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does this person do when they like someone?"
+    },
+    {
+      "id": "ag-16",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Where is the best place for a kiss, according to this person?"
+    },
+    {
+      "id": "ag-17",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What Valentine's Day gift does this person think is the best?"
+    },
+    {
+      "id": "ag-18",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How many times has this person been truly in love?"
+    },
+    {
+      "id": "ag-19",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What would turn this person off fastest on a date?"
+    },
+    {
+      "id": "ag-20",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What word best describes this person in a relationship?"
+    },
+    {
+      "id": "ag-21",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Would this person agree to a blind date?"
+    },
+    {
+      "id": "ag-22",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which love movie does this person watch again and again?"
+    },
+    {
+      "id": "ag-23",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does this person find most attractive in others?"
+    },
+    {
+      "id": "ag-24",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Who should make the first move, according to this person?"
+    },
+    {
+      "id": "ag-25",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What would this person do on a first date to make an impression?"
+    },
+    {
+      "id": "ag-26",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does this person value above all in a relationship?"
+    },
+    {
+      "id": "ag-27",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How does this person react to compliments?"
+    },
+    {
+      "id": "ag-28",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Has this person ever written poems for someone they loved?"
+    },
+    {
+      "id": "ag-29",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What date would this person consider a total flop?"
+    },
+    {
+      "id": "ae-01",
+      "category": "adesire",
+      "text": "Which of your romantic wishes is still waiting to come true?"
+    },
+    {
+      "id": "ae-02",
+      "category": "adesire",
+      "text": "Where would you like to be with the one you love right now?"
+    },
+    {
+      "id": "ae-03",
+      "category": "adesire",
+      "text": "What is the most romantic night you can imagine?"
+    },
+    {
+      "id": "ae-04",
+      "category": "adesire",
+      "text": "If you could spend a weekend with any celebrity, who would it be?"
+    },
+    {
+      "id": "ae-05",
+      "category": "adesire",
+      "text": "What attracts you most in a partner: character, voice or the way they look at you?"
+    },
+    {
+      "id": "ae-06",
+      "category": "adesire",
+      "text": "What is your boldest fantasy about a getaway for two?"
+    },
+    {
+      "id": "ae-07",
+      "category": "adesire",
+      "text": "What does perfect closeness mean to you?"
+    },
+    {
+      "id": "ae-08",
+      "category": "adesire",
+      "text": "What scent on a person do you like most?"
+    },
+    {
+      "id": "ae-09",
+      "category": "adesire",
+      "text": "What would you like to hear more often from the one you love?"
+    },
+    {
+      "id": "ae-10",
+      "category": "adesire",
+      "text": "What is the best place in the world for a honeymoon?"
+    },
+    {
+      "id": "ae-11",
+      "category": "adesire",
+      "text": "If you could relive one romantic moment, which would it be?"
+    },
+    {
+      "id": "ae-12",
+      "category": "adesire",
+      "text": "What works on you more: words or touch?"
+    },
+    {
+      "id": "ae-13",
+      "category": "adesire",
+      "text": "If you could spend one night in any city in the world with the one you love, where would it be?"
+    },
+    {
+      "id": "ae-14",
+      "category": "adesire",
+      "text": "What is the best song for a slow dance?"
+    },
+    {
+      "id": "ae-15",
+      "category": "adesire",
+      "text": "What do you dream of doing with the one you love at least once?"
+    },
+    {
+      "id": "ae-16",
+      "category": "adesire",
+      "text": "What little thing from a partner can melt you instantly?"
+    },
+    {
+      "id": "ae-17",
+      "category": "adesire",
+      "text": "Which hugs are the best: morning, evening or unexpected ones?"
+    },
+    {
+      "id": "ae-18",
+      "category": "adesire",
+      "text": "What matters more to you in a relationship: passion, tenderness or laughter?"
+    },
+    {
+      "id": "ae-19",
+      "category": "adesire",
+      "text": "What is your secret birthday wish?"
+    },
+    {
+      "id": "ae-20",
+      "category": "adesire",
+      "text": "What should the perfect morning after a romantic evening be like?"
+    },
+    {
+      "id": "ae-21",
+      "category": "adesire",
+      "text": "If you could get one romantic gift, what would it be?"
+    },
+    {
+      "id": "ae-22",
+      "category": "adesire",
+      "text": "What would you like to try in a relationship but don't dare to yet?"
+    },
+    {
+      "id": "ae-23",
+      "category": "adesire",
+      "text": "Which pet name from the one you love do you like most?"
+    },
+    {
+      "id": "ae-24",
+      "category": "adesire",
+      "text": "Which love movie best captures your dreams?"
+    },
+    {
+      "id": "ae-25",
+      "category": "adesire",
+      "text": "What makes a kiss unforgettable?"
+    },
+    {
+      "id": "ae-26",
+      "category": "adesire",
+      "text": "What romantic tradition would you like to have in a relationship?"
+    },
+    {
+      "id": "ae-27",
+      "category": "adesire",
+      "text": "If you were the most attractive person in the world for a day, what would you do?"
+    },
+    {
+      "id": "ae-28",
+      "category": "adesire",
+      "text": "What attracts you more: mystery or openness?"
+    },
+    {
+      "id": "ab-01",
+      "category": "abold",
+      "text": "Tell about your most awkward kiss."
+    },
+    {
+      "id": "ab-02",
+      "category": "abold",
+      "type": "activity",
+      "text": "Show on your palm what a kiss at sixteen was like."
+    },
+    {
+      "id": "ab-03",
+      "category": "abold",
+      "text": "Repeat the last compliment someone gave you."
+    },
+    {
+      "id": "ab-04",
+      "category": "abold",
+      "text": "Whose smile here do you like most?"
+    },
+    {
+      "id": "ab-05",
+      "category": "abold",
+      "text": "Confess: have you ever had a crush on someone here?"
+    },
+    {
+      "id": "ab-06",
+      "category": "abold",
+      "about": "any",
+      "type": "activity",
+      "text": "Give this person a compliment that makes them blush."
+    },
+    {
+      "id": "ab-07",
+      "category": "abold",
+      "type": "activity",
+      "text": "Dance your most passionate dance for 15 seconds."
+    },
+    {
+      "id": "ab-08",
+      "category": "abold",
+      "text": "Tell the spiciest story that can be told in this group."
+    },
+    {
+      "id": "ab-09",
+      "category": "abold",
+      "type": "activity",
+      "text": "Show your best “come over here” look."
+    },
+    {
+      "id": "ab-10",
+      "category": "abold",
+      "text": "What is the craziest thing anyone has written to you on a dating app?"
+    },
+    {
+      "id": "ab-11",
+      "category": "abold",
+      "text": "Describe your type in three words, without hesitating."
+    },
+    {
+      "id": "ab-12",
+      "category": "abold",
+      "about": "any",
+      "text": "What was the first thing you noticed about this person when you met?"
+    },
+    {
+      "id": "ab-13",
+      "category": "abold",
+      "type": "activity",
+      "text": "Act out the most romantic proposal in 20 seconds."
+    },
+    {
+      "id": "ab-14",
+      "category": "abold",
+      "about": "any",
+      "type": "activity",
+      "text": "If this person doesn't mind, whisper your best pickup line to them."
+    },
+    {
+      "id": "ab-15",
+      "category": "abold",
+      "text": "What is your boldest romantic decision?"
+    },
+    {
+      "id": "ab-16",
+      "category": "abold",
+      "type": "activity",
+      "text": "Give a 30-second shoulder massage to whichever player agrees."
+    },
+    {
+      "id": "ab-17",
+      "category": "abold",
+      "text": "Tell about a date you wanted to escape from."
+    },
+    {
+      "id": "ab-18",
+      "category": "abold",
+      "text": "How many dates does it take you to fall in love?"
+    },
+    {
+      "id": "ab-19",
+      "category": "abold",
+      "type": "activity",
+      "text": "Show how you confess your love when you're very shy."
+    },
+    {
+      "id": "ab-20",
+      "category": "abold",
+      "text": "Name three things that attract you, quickly and without thinking."
+    },
+    {
+      "id": "ab-21",
+      "category": "abold",
+      "text": "How do you act when you're jealous?"
+    },
+    {
+      "id": "ab-22",
+      "category": "abold",
+      "type": "activity",
+      "about": "any",
+      "text": "Jokingly plan the perfect date for you and this person."
+    },
+    {
+      "id": "ab-23",
+      "category": "abold",
+      "text": "What is the boldest thing you'd do on a dare?"
+    },
+    {
+      "id": "ab-24",
+      "category": "abold",
+      "type": "activity",
+      "text": "Say “I like you” in five different ways."
+    },
+    {
+      "id": "ab-25",
+      "category": "abold",
+      "text": "Which celebrity did you have the biggest crush on?"
+    },
+    {
+      "id": "ab-26",
+      "category": "abold",
+      "type": "activity",
+      "text": "Show how you fix your hair when you like someone."
+    },
+    {
+      "id": "ab-27",
+      "category": "abold",
+      "text": "Tell the most romantic story you've ever witnessed."
+    },
+    {
+      "id": "ab-28",
+      "category": "abold",
+      "type": "activity",
+      "text": "Make a toast to love: short and with a spark."
+    }
+  ]
+}

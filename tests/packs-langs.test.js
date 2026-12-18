@@ -68,7 +68,7 @@ for (const lang of LANGS) {
   test(`${lang}: без повторів і подвійних пробілів, питання закінчуються розділовим знаком`, () => {
     const seen = new Map();
     for (const q of questionsOf(lang)) {
-      assert.ok(/[.?!…»")]$/.test(q.text), `${q.id}: закінчення`);
+      assert.ok(/[.?!…»"”)]$/.test(q.text), `${q.id}: закінчення`);
       assert.ok(!/ {2}/.test(q.text), `${q.id}: подвійний пробіл`);
       const k = q.text.toLowerCase();
       assert.ok(!seen.has(k), `${q.id}: такий самий текст, як у ${seen.get(k)}`);

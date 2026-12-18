@@ -49,7 +49,28 @@
 >
 > • Понад 700 питань: для всієї родини, для пар і для друзів
 > • Від 2 до 8 гравців на одному телефоні
-> • Питання звучать уголос українською та російською
+> • Питання звучать уголос українською, російською та англійською
 > • Колесо, якщо не хочеться вибирати категорію
 > • Фото гравців з короною, вусами чи котячими вушками
 > • Працює без інтернету. Без реклами, акаунтів і збору даних
+
+### Англійською (з версії 1.13.0)
+
+У магазинах — окремий опис для англійської; назва застосунку на англомовному телефоні — «Who's Who» (`mobile/locales/en.json`). Скриншоти англійською ще треба зробити: `scripts/store-shots.mjs` поки знімає українську гру.
+
+**Назва (до 30 символів):** Who's Who: Party Question Game
+
+**Короткий опис (Google, до 80):** Questions for family, couples and friends. One phone for all, works offline.
+
+**Підзаголовок (Apple, до 30):** Questions for family & friends
+
+**Повний опис:**
+
+> Get to know each other better. Pass the phone around, draw a card and answer: guess what your family thinks, remember shared stories, act things out without words, and argue over which of you talks on the phone the longest.
+>
+> • Over 700 questions: for the whole family, for couples and for friends
+> • 2 to 8 players on one phone
+> • Every question is read aloud in English, Ukrainian and Russian
+> • A wheel, if you don't feel like picking a category
+> • Player photos with a crown, a mustache or cat ears
+> • Works offline. No ads, no accounts, no data collection

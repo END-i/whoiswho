@@ -28,11 +28,18 @@ test('версія в package.json — semver, і CHANGELOG починаєтьс
   assert.equal(new Set(entries.map((e) => e.version)).size, entries.length, 'версії не повторюються');
 });
 
-test('CHANGELOG.<мова>.md: ті самі версії й дати, що й CHANGELOG.md, з тією самою кількістю пунктів', async () => {
+// мова, що з'явилася пізніше, починає «Що нового» зі своєї першої версії: старі зміни її гравцям не потрібні
+test('CHANGELOG.<мова>.md: ті самі версії й дати, що й CHANGELOG.md (від першої версії цієї мови), з тією самою кількістю пунктів', async () => {
   const { readFileSync, readdirSync } = await import('node:fs');
   const read = (f) => parseChangelog(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'));
   const uk = read('CHANGELOG.md');
   const others = readdirSync(new URL('../', import.meta.url)).filter((f) => /^CHANGELOG\.\w+\.md$/.test(f));
   assert.ok(others.includes('CHANGELOG.ru.md'));
-  for (const f of others) assert.deepEqual(read(f).map((v) => [v.version, v.date, v.items.length]), uk.map((v) => [v.version, v.date, v.items.length]), f);
+  const rows = (list) => list.map((v) => [v.version, v.date, v.items.length]);
+  for (const f of others) {
+    const tr = read(f);
+    assert.ok(tr.length > 0, `${f}: порожній`);
+    assert.deepEqual(rows(tr), rows(uk.slice(0, tr.length)), f);
+  }
+  assert.equal(read('CHANGELOG.ru.md').length, uk.length, 'російська — з самого початку');
 });

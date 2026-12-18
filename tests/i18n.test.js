@@ -46,7 +46,7 @@ test('translate: параметри, множина за n, невідомий �
 
 test('cleanLang: лише відомі мови, інакше українська; у кожної мови є назва', () => {
   assert.equal(cleanLang('ru'), 'ru');
-  for (const bad of [undefined, 'en', '', null]) assert.equal(cleanLang(bad), 'uk');
+  for (const bad of [undefined, 'de', '', null]) assert.equal(cleanLang(bad), 'uk');
   for (const l of LANGS) assert.ok(LANG_NAMES[l] && LOCALES[l]?.startsWith(`${l}-`), l);
 });
 
@@ -56,13 +56,15 @@ test('словники й правила наборів: без роду й ві
   const RULES = {
     uk: { prep: /(для|про|від|до|у|в|з|біля|Прогноз|Прибрати) \{(name|who)\}/, pron: /(^|[^а-яіїєґ'])(його|її|йому|їй|нього|неї)([^а-яіїєґ']|$)/i, past: /(^|[^а-яіїєґ'])(Вгадав|Вгадала|Відповів|Відповіла)([^а-яіїєґ']|$)/ }, // \b не бачить кирилиці
     ru: { prep: /(для|о|от|до|у|с|Прогноз|Убрать) \{(name|who)\}/, pron: /(^|[^а-яё])(его|её|ее|ему|ей)([^а-яё]|$)/i, past: /(^|[^а-яё])(Угадал|Угадала|Ответил|Ответила)([^а-яё]|$)/ },
+    // в англійській імена не відмінюються й дієслова роду не мають — лишаються займенники
+    en: { prep: null, past: null, pron: /\b(he|she|him|her|his|hers)\b/i },
   };
   for (const [lang, d] of Object.entries(DICTS)) {
     assert.ok(RULES[lang] && GENDERED[lang], `${lang}: опиши, як у цій мові виглядає рід і відмінок (RULES, GENDERED)`);
     const texts = [...Object.entries(d).flatMap(([k, v]) => (Array.isArray(v) ? v : [v]).map((x) => [k, x])), ...packRules(lang).map((x) => ['rules', x])];
     for (const [k, v] of texts) {
-      assert.doesNotMatch(v, RULES[lang].prep, `${lang} ${k}: ім'я після прийменника треба відмінювати`);
-      assert.doesNotMatch(v, RULES[lang].past, `${lang} ${k}: дієслово в минулому часі має рід`);
+      if (RULES[lang].prep) assert.doesNotMatch(v, RULES[lang].prep, `${lang} ${k}: ім'я після прийменника треба відмінювати`);
+      if (RULES[lang].past) assert.doesNotMatch(v, RULES[lang].past, `${lang} ${k}: дієслово в минулому часі має рід`);
       if (/\{(name|who)\}/.test(v)) assert.doesNotMatch(v, RULES[lang].pron, `${lang} ${k}: займенник має рід`);
       assert.doesNotMatch(v, GENDERED[lang], `${lang} ${k}: слово має рід гравця`);
     }
@@ -73,12 +75,14 @@ test('словники й правила наборів: без роду й ві
 const GENDERED = {
   uk: /(^|[^а-яіїєґ'ʼ])(сам|вийшов з|вийшла з|влучив|влучила|справжнього|справжню|сусід|сусідка)([^а-яіїєґ'ʼ]|$)/i,
   ru: /(^|[^а-яё])(сам|вышел из|вышла из|настоящий|настоящая|сосед|соседка)([^а-яё]|$)/i,
+  en: /\b(he|she|him|her|his|hers|himself|herself)\b/i,
 };
 // в описах наборів і категорій про інших гравців — «інша людина», «хтось інший», а не «він», «інший гравець», «друг»
 // (у словнику «він» буває про речі: «шаблон … і він зникне», тому тут, а не в GENDERED)
 const PLAYER = {
   uk: /(^|[^а-яіїєґ'ʼ])(він|іншого|гравець|гравця|друга|другу)([^а-яіїєґ'ʼ]|$)/i,
   ru: /(^|[^а-яё])(он|игрок|игрока|о друге|о другом,)([^а-яё]|$)/i,
+  en: /\b(he|she|him|his|player|friend)\b/i,
 };
 
 test('описи наборів і категорій: без роду гравця', async () => {

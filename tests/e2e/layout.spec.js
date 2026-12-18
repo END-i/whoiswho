@@ -18,7 +18,7 @@ for (const scheme of ['light', 'dark']) {
   });
 }
 
-test('назви категорій усіх наборів обома мовами: жодне слово не ламається, переносів немає', async ({ page }) => {
+test('назви категорій усіх наборів усіма мовами: жодне слово не ламається, переносів немає', async ({ page }) => {
   const dir = new URL('../../src/data/packs/', import.meta.url);
   const titles = [...new Set(readdirSync(dir, { recursive: true }).filter((f) => f.endsWith('.json')).flatMap((f) => (JSON.parse(readFileSync(new URL(f, dir))).categories ?? []).map((c) => c.title)))];
   expect(titles).toEqual(expect.arrayContaining(['Скажи приємне', 'Что о тебе знают']));
@@ -96,14 +96,14 @@ for (const design of DESIGNS) for (const width of sizes(design)) {
   });
 }
 
-for (const [lang, turn] of [['Українська', 'Зараз хід'], ['Русский', 'Сейчас ходит']]) {
+for (const [lang, turn] of [['Українська', 'Зараз хід'], ['Русский', 'Сейчас ходит'], ['English', 'Now playing']]) {
   test(`320 px, ${lang}: у верхній панелі ім'я й «${turn}» вміщаються, нічого не залазить під кнопки`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await startGame(page, ['Оля', 'Тарас']);
     await page.getByRole('button', { name: 'Меню' }).click();
     await page.getByRole('button', { name: /Гравці й налаштування/ }).click();
     await page.getByRole('radio', { name: lang }).click();
-    await page.getByRole('button', { name: /Повернутися до гри|Вернуться к игре/ }).click();
+    await page.getByRole('button', { name: /Повернутися до гри|Вернуться к игре|Back to the game/ }).click();
     await page.locator('.cat').first().click(); // з кнопкою «Назад» місця найменше
     const fits = (sel) => page.locator(`.bar ${sel}`).evaluate((el) => el.scrollWidth <= el.clientWidth);
     // шапка щойно стала звичайною (на екрані категорій вона велика) — чекаємо, поки розкладка встановиться
@@ -118,7 +118,7 @@ for (const [lang, turn] of [['Українська', 'Зараз хід'], ['Р�
   });
 }
 
-for (const lang of ['Українська', 'Русский']) {
+for (const lang of ['Українська', 'Русский', 'English']) {
   test(`320 px, ${lang}: налаштування — перемикачі мови й «Уся родина / Лише діти» не вилазять за картку`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await fresh(page);
@@ -148,7 +148,7 @@ for (const design of DESIGNS) {
 }
 
 // налаштування на 320 px: назви з ⓘ не вилазять за межі, а емодзі не лишається сам на рядку (24.11)
-for (const lang of ['Українська', 'Русский']) {
+for (const lang of ['Українська', 'Русский', 'English']) {
   test(`320 px, ${lang}: назви налаштувань з ⓘ вміщаються, емодзі — на одному рядку з назвою`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
     await fresh(page);

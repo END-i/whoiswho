@@ -229,7 +229,11 @@ export function edgeEngine({ run, voice = 'uk-UA-PolinaNeural', rate = '-5%', bi
 // ---------- Gemini TTS ----------
 export const GEMINI_STYLE = 'тепло й весело, як ведучий сімейної гри для дітей, чітко й не поспішаючи';
 /** Стиль читання мовою питань (моделі 3.x отримують його в speech_metadata.style). */
-export const GEMINI_STYLES = { uk: GEMINI_STYLE, ru: 'тепло и весело, как ведущий семейной игры для детей, чётко и не спеша' };
+export const GEMINI_STYLES = {
+  uk: GEMINI_STYLE,
+  ru: 'тепло и весело, как ведущий семейной игры для детей, чётко и не спеша',
+  en: 'warm and cheerful, like the host of a family game for kids, clear and unhurried',
+};
 export const GEMINI_MODEL = 'gemini-3.8-flash-tts';
 export const GEMINI_VOICE = 'Achird'; // вибір 11.11: чоловічий, привітний
 

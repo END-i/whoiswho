@@ -8,11 +8,24 @@ appId: com.endi.whoiswho
     visible: "Ім'я.*1"
     timeout: 120000
 - takeScreenshot: 01-start
-- tapOn: "Ім'я.*1"
-- inputText: "Olya"
-# «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід
-- tapOn: "Ім'я.*2"
-- inputText: "Taras"
+# «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід.
+# Симулятор iPhone інколи губить дотик до поля (18.12: друге поле лишилось порожнім, клавіатури не було) — тоді ще раз, з порожнього поля.
+- repeat:
+    while:
+      notVisible: "Olya"
+    times: 5
+    commands:
+      - tapOn: "Ім'я.*1"
+      - eraseText: 20
+      - inputText: "Olya"
+- repeat:
+    while:
+      notVisible: "Taras"
+    times: 5
+    commands:
+      - tapOn: "Ім'я.*2"
+      - eraseText: 20
+      - inputText: "Taras"
 - assertVisible: "Olya"
 - assertVisible: "Taras"
 - pressKey: Enter # після останнього імені ховає клавіатуру

@@ -456,7 +456,7 @@ test('playQuestion: без onend теж працює (голос і файл, щ
 test('vite-плагін: virtual:audio-ids містить id з теки озвучки', () => {
   const dir = mkdtempSync(join(tmpdir(), 'audio-'));
   wf(join(dir, 'gs-01.mp3'), ''); wf(join(dir, 'am-02.mp3'), ''); wf(join(dir, 'note.txt'), '');
-  const p = audioIdsPlugin(dir);
+  const p = audioIdsPlugin(dir, undefined, {}, ['uk', 'ru']);
   const resolved = p.resolveId(VIRTUAL_ID);
   assert.ok(resolved.startsWith('\0'));
   assert.equal(p.resolveId('other'), null);
@@ -466,13 +466,13 @@ test('vite-плагін: virtual:audio-ids містить id з теки озв�
   wf(join(dir, 'gs-01.mp3'), 'abc');
   assert.equal(p.load(resolved), 'export default {"uk":["am-02","gs-01"],"ru":["gs-01"],"start":{"uk":{"gs-01":0.3},"ru":{}},"size":{"uk":{"am-02":0,"gs-01":3},"ru":{"gs-01":0}}};');
   rmSync(dir, { recursive: true });
-  assert.equal(audioIdsPlugin(join(dir, 'nope')).load(resolved), 'export default {"uk":[],"ru":[],"start":{"uk":{},"ru":{}},"size":{"uk":{},"ru":{}}};');
+  assert.equal(audioIdsPlugin(join(dir, 'nope'), undefined, {}, ['uk', 'ru']).load(resolved), 'export default {"uk":[],"ru":[],"start":{"uk":{},"ru":{}},"size":{"uk":{},"ru":{}}};');
 });
 
 test('vite-плагін: E2E_AUDIO_IDS підміняє список (лише для e2e)', () => {
-  const p = audioIdsPlugin('/nope', { readdirSync: () => ['real.mp3'] }, { uk: 'gs-02,gs-01,' });
+  const p = audioIdsPlugin('/nope', { readdirSync: () => ['real.mp3'] }, { uk: 'gs-02,gs-01,' }, ['uk', 'ru']);
   assert.equal(p.load(p.resolveId(VIRTUAL_ID)), 'export default {"uk":["gs-01","gs-02"],"ru":[],"start":{"uk":{},"ru":{}},"size":{"uk":{"gs-01":0,"gs-02":0},"ru":{}}};');
-  const r = audioIdsPlugin('/nope', { readdirSync: () => [] }, { ru: 'gs-01' });
+  const r = audioIdsPlugin('/nope', { readdirSync: () => [] }, { ru: 'gs-01' }, ['uk', 'ru']);
   assert.equal(r.load(r.resolveId(VIRTUAL_ID)), 'export default {"uk":[],"ru":["gs-01"],"start":{"uk":{},"ru":{}},"size":{"uk":{},"ru":{"gs-01":0}}};');
 });
 
@@ -630,10 +630,11 @@ test('маніфест озвучки: відбиток тексту, оновл
 
 test('--lang: українська за замовчуванням, російська зі своїм стилем читання; невідома мова — помилка', () => {
   assert.equal(parseArgs(['--engine', 'gemini', '--lang', 'ru']).lang, 'ru');
-  assert.throws(() => parseArgs(['--lang', 'en']), /Невідома мова: en/);
+  assert.throws(() => parseArgs(['--lang', 'de']), /Невідома мова: de/);
   assert.equal(GEMINI_STYLES.uk, GEMINI_STYLE);
   assert.match(GEMINI_STYLES.ru, /весело/);
   assert.ok(!/[іїєґ]/.test(GEMINI_STYLES.ru), 'стиль для російської — російською');
+  assert.ok(!/[а-яіїєґ]/i.test(GEMINI_STYLES.en), 'стиль для англійської — англійською');
 });
 
 test('geminiBatch: великий список — кількома пакетами по chunk; відповідь, що не прочиталася, — помилка, а не тиша', async () => {

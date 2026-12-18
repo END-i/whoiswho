@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "Couples",
+      "description": "Just the two of you: memories, dreams, “guess me”",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "your partner"
+      }
+    },
+    "title": "Who's Who: Couples",
+    "rules": [
+      "Two players: pass the phone to each other and answer the cards."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Guess me",
+      "description": "Guess what your partner would answer"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "Our story",
+      "description": "Memories worth telling again"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Dreams and plans",
+      "description": "About the future you are building together"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Warmth",
+      "description": "Things worth saying more often",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "Which of us two?",
+      "description": "On the count of three, point at each other"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Dare for two",
+      "description": "Little tasks that leave you laughing",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what dish will your partner order at a new restaurant?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what song is stuck in your partner's head right now?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What is the first thing your partner does in the morning?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: where would your partner go right now if they could go anywhere?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What would your partner pick: a night in under a blanket or a party with friends?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess your partner's favorite movie."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What word does your partner use most often?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What lifts your partner's mood the fastest?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what scares your partner most — spiders, heights, or calls from unknown numbers?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What superpower would your partner like to have?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: how long does your partner need to get ready to go out?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What gift would your partner definitely not want to get?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does your partner do when they're nervous?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what does your partner drink in the morning, coffee or tea, and with what?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Who was your partner's best friend as a kid?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: which season is your partner's favorite, and why?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does your partner never eat, no matter how hard you try?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which chore does your partner like least?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what did your partner dream of becoming as a kid?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What is your partner's favorite place in town?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what would your partner do first after winning a million?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does your partner consider their best trait?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: how would your partner spend a perfect day off alone?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What pet would your partner like to get?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: which book or TV show changed something in your partner?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What annoys your partner most? Be honest!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: whose concert would your partner go to right now?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What would your partner do with a free day and no plans at all?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: what was your partner's favorite toy as a kid?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What can your partner do that you can't?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: which ice cream flavor will your partner pick?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What is hardest for your partner to forgive?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Guess: which celebrity would your partner like to have dinner with?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How does your partner most like to be cared for: words, hugs, gifts, help, or time together?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "What was your first impression of your partner?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "What is your favorite photo of the two of you, and why?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Remember a time you laughed so hard you couldn't stop."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "What was your first date like? What do you remember best?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Remember your best trip together."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "When did you first realize this was serious?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Remember a gift from your partner that still warms your heart."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "What is your song, and where did it come from?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Remember a day when nothing went to plan, but it turned out great."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "Which of your traditions together do you love most?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Remember the tastiest dinner you had together."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "When did your partner surprise you the most?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Remember your first fight. What was it about, and how did you make up?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "Which of your shared achievements are you proudest of?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Remember how you got through something hard together."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "Which holiday together do you remember best?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Remember the most romantic moment of your relationship."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "What do you remember about your first messages or phone call?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Remember a time your partner supported you exactly when you needed it most."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "What silly thing did you do together that you still laugh about?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Remember a place you'd love to go back to, just the two of you."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "Which movie or show did you watch together that became “yours”?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Remember the longest conversation you've ever had. What was it about?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "What has changed in you since you got together?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Remember when your partner first met your family or friends."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "What inside joke do only the two of you get, and where did it come from?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Remember the most unexpected surprise you've given each other."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "What weather, smell or song instantly reminds you of the two of you?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Remember a morning that was perfect."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "When did you last do something together for the first time?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Remember a moment when you felt proud of your partner."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "What adventure have you had together that you could tell your grandkids about?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Remember a time you cooked something together, and how it turned out."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "Which day of your relationship would you like to live again?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "Where do you see the two of you in ten years?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "What trip do you absolutely have to take together?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "If you could live in any country, where would you move?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "What shared dream have you not said out loud yet?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "What could you learn together this year?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "What would your perfect home be like?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "If you had a year of vacation, how would you spend it?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "What new tradition would you like to start together?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "What would you like to do together more often?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "What business could the two of you start?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "How will you celebrate your next anniversary?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "What would you like to try together at least once in your life?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "If you wrote a book about your relationship, what would it be called?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "What hobby could you share?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "What does “being happy together” in twenty years mean to you?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "What adventure will you plan for your next vacation?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "If you could stop time for one day, how would you spend it?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "What should change in your daily routine so you have more time for each other?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "What healthy habit would you like to build together?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "If you won a week-long trip anywhere, where would you go?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "What should a perfect evening for two look like next week?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "What goal are you setting for yourself this year, and how can your partner help?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "If you had your own song, what would it be about?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "What in your relationship would you like to keep forever?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "What can you teach each other?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "If you lived in a fairy tale, what would your story be?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "What will you do when you finally have lots of free time?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "What dish do you want to learn to cook together?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "Where will you go when you are both eighty?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "What small wish of your partner's can you make come true this month?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "What would you do if you didn't have to go to work for a whole month?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "What photo of the two of you do you want to take in the future?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "How do you want your friends to talk about you many years from now?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "Which of your traits would you like to pass on to your kids?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner what you are thankful to them for today."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What was the very first thing that charmed you about your partner?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Name three things you love about your partner."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Give your partner a compliment they have never heard before."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Which trait of your partner's makes your life better?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What does your partner do like nobody else?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Say what you are proud of in your partner."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What little thing from your partner always makes you happy?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Describe your partner in three warm words."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "When does your partner look most beautiful, in your opinion?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner what they did for you this week that you remember."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "How does your partner inspire you?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Which pet name suits your partner best?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What would you like to tell your partner that you usually don't say?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What do you love about your partner even when they are angry?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Which of your partner's habits touches your heart?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner where their greatest strength lies."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What do you like most about your partner's voice or laugh?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What do you value most in your relationship?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What has your partner taught you?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Thank your partner for something they do every day without anyone noticing."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What superpower does your partner have?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner which moment with them was your happiest."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What about your partner hasn't changed since day one, in a good way?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "How does your partner make an ordinary day special?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Describe your partner as a fairy-tale hero."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What does your partner do for you best?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "What word best describes your relationship?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "How does your partner still surprise you?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner why you choose them again and again."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Which song is about your partner?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Which of your partner's traits would you like to pick up?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Tell your partner what is on your heart right now."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two is late more often?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two says “good night” first?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two cooks better?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two stays upset longer?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loves surprises more?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two is first to make up?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two snores louder?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two spends more on little things?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two finds their way better in a new city?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loses the keys more often?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two is the bigger romantic?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two falls asleep faster?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two takes longer to get ready?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two remembers important dates better?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two said “I love you” first?"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two is more scared of horror movies?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two takes the last bite more often?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loves sleeping in on weekends more?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two is calmer behind the wheel?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two sings in the shower more often?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two cries at movies sooner?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two has the bigger sweet tooth?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two says “I told you so” more often?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two dances better?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two wakes up first?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two takes up more space in bed?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loves planning everything more?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loses patience in a line faster?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two takes pictures of everything more often?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two gives better advice?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two loves hugs more?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two would last longer on a desert island?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "Which of us two picks what to watch in the evening more often?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Look into each other's eyes for 30 seconds without laughing."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Give your partner three compliments in ten seconds."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dance together to the first song that comes on."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Draw your partner's portrait in one minute without looking at the paper."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Hug and stay like that for 20 seconds."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Show without words what your partner is like in the morning."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Declare your love in the voice of a sports commentator."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Come up with a name and a motto for your team together."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tell the story of how you met as a fairy tale: “Once upon a time…”"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Copy the gesture or phrase your partner uses most often."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Write each other a short note and swap."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Take a selfie together with your weirdest faces."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sing your partner a verse of any love song."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Give your partner a one-minute shoulder massage."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Show what a declaration of love would have looked like at seventeen."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Plan a date together in 30 seconds."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Play “mirror”: one of you moves, the other copies, for 30 seconds."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Whisper something sweet in your partner's ear."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Make your partner laugh in 30 seconds, no tickling."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Describe your first meeting in three emojis and explain."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Make a heart with your hands together and take a photo."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Describe your partner as if you were selling them at an auction: only the good stuff!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Hold hands and take turns naming five places you want to visit."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Talk to your partner for one minute using only questions."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Act out a scene from your favorite movie."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Say “I love you” in five different voices."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "On the count of three, both say each other's favorite food at once."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Waltz once around the room."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mime your funniest shared story, and your partner guesses."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Invent your own greeting: a three-move handshake."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Give your partner a “coupon” for one wish, and say what it's for."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tell your partner what is best about them, but in a poem."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Kiss the way you did on your first date."
+    }
+  ]
+}

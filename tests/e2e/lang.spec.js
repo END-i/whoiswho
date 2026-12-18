@@ -99,3 +99,37 @@ test('російські питання — окремим файлом: укр�
   await expect(page.getByRole('radio', { name: /Семейный/ })).toBeVisible();
   await expect(page.getByRole('radio', { name: /Сімейний/ })).toHaveCount(0);
 });
+
+test('гра англійською: інтерфейс, правила, категорії й питання англійською, 🔊 — файл з audio/en; збережена англійська — одразу англійською', async ({ page }) => {
+  const hits = [];
+  const MP3 = Buffer.from('ID3\u0003\u0000\u0000\u0000\u0000\u0000\u0000', 'binary');
+  await page.route('**/audio/**/*.mp3', (r) => { hits.push(new URL(r.request().url()).pathname); r.fulfill({ status: 200, contentType: 'audio/mpeg', body: MP3 }); });
+  await fresh(page);
+  await openSettings(page);
+  await lang(page, 'English').click();
+  await expect(page.getByRole('heading', { name: "Who's Who" })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.getByRole('radio', { name: /Family/ })).toBeVisible();
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Start the game/ }).click();
+  await expect(page.getByText('Pass the phone around and answer the cards.')).toBeVisible();
+  await page.getByRole('button', { name: /Let's play!/ }).click();
+  await expect(page.locator('.cat .title').first()).toHaveText('Guess');
+  await page.locator('.cat', { hasText: 'Guess' }).first().click();
+  hits.length = 0;
+  await page.getByRole('button', { name: `Card ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  await expect(card.getByText('What does this person love to eat most?')).toBeVisible();
+  await expect.poll(() => hits).toContain('/audio/en/gs-01.mp3');
+  expect(hits).not.toContain('/audio/gs-01.mp3');
+  await card.getByRole('button', { name: 'Guessed', exact: true }).click();
+  await expect(page.getByText('+20 — Olya')).toBeVisible();
+  // після перезавантаження — з першого кадру англійською, а дата в історії — англійською
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Pick a category' })).toBeVisible();
+  await page.getByRole('button', { name: 'Menu' }).click();
+  await page.getByRole('button', { name: /End the game/ }).click();
+  await page.getByRole('button', { name: /History/ }).click();
+  const month = new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'long' });
+  await expect(page.locator('.date').first()).toContainText(month);
+});
