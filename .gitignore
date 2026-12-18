@@ -5,3 +5,4 @@ public/audio/*.wav
 .DS_Store
 test-results/
 playwright-report/
+store-shots/

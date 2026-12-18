@@ -167,7 +167,7 @@ npm run audio -- --engine gemini --stressed
 
 ## Застосунки (iOS та Android)
 
-`mobile/` — оболонка на Expo (React Native): WebView з усією грою всередині, а «екран не гасне», «Поділитися» й «Назад» — нативні. Набору 18+ у застосунках немає. Реліз у магазини — `docs/stores.md`.
+`mobile/` — оболонка на Expo (React Native): WebView з усією грою всередині, а «екран не гасне», «Поділитися» й «Назад» — нативні. Набору 18+ у застосунках немає. Реліз у магазини — `docs/stores.md`. Скриншоти для магазинів: `npm run build:app && npm run store:shots` → `store-shots/`.
 
 ```bash
 npm run build:app      # гра для застосунку → mobile/www (без цього prebuild зупиниться)
