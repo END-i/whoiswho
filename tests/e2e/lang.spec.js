@@ -160,3 +160,30 @@ test('гра іспанською: інтерфейс, правила, кате�
   const month = new Date().toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
   await expect(page.locator('.date').first()).toContainText(month);
 });
+
+test('гра болгарською: інтерфейс, правила, категорії й питання болгарською, 🔊 — файл з audio/bg, дата — болгарською', async ({ page }) => {
+  const hits = [];
+  const MP3 = Buffer.from('ID3\u0003\u0000\u0000\u0000\u0000\u0000\u0000', 'binary');
+  await page.route('**/audio/**/*.mp3', (r) => { hits.push(new URL(r.request().url()).pathname); r.fulfill({ status: 200, contentType: 'audio/mpeg', body: MP3 }); });
+  await fresh(page);
+  await openSettings(page);
+  await lang(page, 'Български').click();
+  await expect(page.getByRole('heading', { name: 'Кой кой е' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'bg');
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Започни играта/ }).click();
+  await expect(page.getByText('Подавайте си телефона поред и отговаряйте на картите.')).toBeVisible();
+  await page.getByRole('button', { name: /Да играем!/ }).click();
+  await page.locator('.cat', { hasText: 'Познай' }).first().click();
+  hits.length = 0;
+  await page.getByRole('button', { name: `Карта ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  await expect(card.getByText('Какво обича да яде най-много този човек?')).toBeVisible();
+  await expect.poll(() => hits).toContain('/audio/bg/gs-01.mp3');
+  await card.getByRole('button', { name: 'Познато', exact: true }).click();
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await page.getByRole('button', { name: /Край на играта/ }).click();
+  await page.getByRole('button', { name: /История/ }).click();
+  const month = new Date().toLocaleDateString('bg-BG', { day: 'numeric', month: 'long' });
+  await expect(page.locator('.date').first()).toContainText(month);
+});

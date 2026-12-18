@@ -49,7 +49,7 @@
 >
 > • Понад 700 питань: для всієї родини, для пар і для друзів
 > • Від 2 до 8 гравців на одному телефоні
-> • Питання звучать уголос українською, російською, англійською та іспанською
+> • Питання звучать уголос українською, російською, англійською, іспанською та болгарською
 > • Колесо, якщо не хочеться вибирати категорію
 > • Фото гравців з короною, вусами чи котячими вушками
 > • Працює без інтернету. Без реклами, акаунтів і збору даних
@@ -70,7 +70,7 @@
 >
 > • Over 700 questions: for the whole family, for couples and for friends
 > • 2 to 8 players on one phone
-> • Every question is read aloud in English, Spanish, Ukrainian and Russian
+> • Every question is read aloud in English, Spanish, Bulgarian, Ukrainian and Russian
 > • A wheel, if you don't feel like picking a category
 > • Player photos with a crown, a mustache or cat ears
 > • Works offline. No ads, no accounts, no data collection
@@ -91,7 +91,28 @@
 >
 > • Más de 700 preguntas: para toda la familia, en pareja y en grupo
 > • De 2 a 8 jugadores en un solo teléfono
-> • Cada pregunta se lee en voz alta en español, inglés, ucraniano y ruso
+> • Cada pregunta se lee en voz alta en español, inglés, búlgaro, ucraniano y ruso
 > • Una ruleta, si no apetece elegir categoría
 > • Fotos de jugadores con corona, bigote u orejas de gato
 > • Funciona sin internet. Sin anuncios, sin cuentas y sin recopilar datos
+
+### Болгарською (з версії 1.15.0)
+
+Назва застосунку на болгарськомовному телефоні — «Кой кой е» (`mobile/locales/bg.json`). Тексти без роду гравця: «този човек», «половинката ти», без форм минулого часу на -л/-ла про гравця. Скриншотів болгарською ще немає.
+
+**Назва (до 30 символів):** Кой кой е: въпроси
+
+**Короткий опис (Google, до 80):** Въпроси за семейство, двойки и приятели. Един телефон, без интернет.
+
+**Підзаголовок (Apple, до 30):** Въпроси за цялото семейство
+
+**Повний опис:**
+
+> Опознайте се по-добре. Подавайте си телефона поред, теглете карта и отговаряйте: познайте какво мисли семейството, спомнете си общи истории, покажете без думи и спорете кой говори най-дълго по телефона.
+>
+> • Над 700 въпроса: за цялото семейство, за двойки и за приятели
+> • От 2 до 8 играчи на един телефон
+> • Всеки въпрос се чете на глас на български, английски, испански, украински и руски
+> • Колело на късмета, ако не ви се избира категория
+> • Снимки на играчите с корона, мустаци или котешки уши
+> • Работи без интернет. Без реклами, без акаунти и без събиране на данни

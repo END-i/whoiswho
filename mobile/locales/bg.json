@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Кой кой е",
+    "NSCameraUsageDescription": "За да снимаш играч. Снимката остава само на този телефон.",
+    "NSPhotoLibraryUsageDescription": "За да избереш снимка на играч. Снимката остава само на този телефон."
+  },
+  "android": {
+    "app_name": "Кой кой е"
+  }
+}

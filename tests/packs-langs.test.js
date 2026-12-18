@@ -68,7 +68,7 @@ for (const lang of LANGS) {
   test(`${lang}: без повторів і подвійних пробілів, питання закінчуються розділовим знаком`, () => {
     const seen = new Map();
     for (const q of questionsOf(lang)) {
-      assert.ok(/[.?!…»"”)]$/.test(q.text), `${q.id}: закінчення`);
+      assert.ok(/[.?!…»"”“)]$/.test(q.text), `${q.id}: закінчення`);
       assert.ok(!/ {2}/.test(q.text), `${q.id}: подвійний пробіл`);
       const k = q.text.toLowerCase();
       assert.ok(!seen.has(k), `${q.id}: такий самий текст, як у ${seen.get(k)}`);
@@ -85,4 +85,13 @@ for (const lang of LANGS) {
 
 test('translation-pending.json: лише відомі мови', () => {
   for (const k of Object.keys(PENDING).filter((x) => x !== '_')) assert.ok(LANGS.includes(k), k);
+});
+
+// латинська літера посеред кириличного слова (с/c, о/o, і/i) — у тексті не видно, а голос і пошук спотикаються
+test('кириличні мови: жодної латинської літери всередині кириличного слова', () => {
+  const mixed = /\p{Script=Cyrillic}[a-zA-Z]|[a-zA-Z]\p{Script=Cyrillic}/u;
+  for (const lang of ['uk', 'ru', 'bg'].filter((l) => langFiles[l])) {
+    const bad = questionsOf(lang).flatMap((q) => [q.text, q.answer, q.tip].filter(Boolean).map((s) => [q.id, s])).filter(([, s]) => mixed.test(s));
+    assert.deepEqual(bad, [], lang);
+  }
 });
