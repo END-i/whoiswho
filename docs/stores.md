@@ -49,7 +49,7 @@
 >
 > • Понад 700 питань: для всієї родини, для пар і для друзів
 > • Від 2 до 8 гравців на одному телефоні
-> • Питання звучать уголос українською, російською та англійською
+> • Питання звучать уголос українською, російською, англійською та іспанською
 > • Колесо, якщо не хочеться вибирати категорію
 > • Фото гравців з короною, вусами чи котячими вушками
 > • Працює без інтернету. Без реклами, акаунтів і збору даних
@@ -70,7 +70,28 @@
 >
 > • Over 700 questions: for the whole family, for couples and for friends
 > • 2 to 8 players on one phone
-> • Every question is read aloud in English, Ukrainian and Russian
+> • Every question is read aloud in English, Spanish, Ukrainian and Russian
 > • A wheel, if you don't feel like picking a category
 > • Player photos with a crown, a mustache or cat ears
 > • Works offline. No ads, no accounts, no data collection
+
+### Іспанською (з версії 1.14.0)
+
+Назва застосунку на іспаномовному телефоні — «Quién es quién» (`mobile/locales/es.json`). Іспанська — без «vosotros», щоб її однаково розуміли в Іспанії й Латинській Америці. Скриншотів іспанською ще немає.
+
+**Назва (до 30 символів):** Quién es quién: preguntas
+
+**Короткий опис (Google, до 80):** Preguntas para familia, parejas y amistades. Un teléfono, sin internet.
+
+**Підзаголовок (Apple, до 30):** Preguntas para familia y amigos
+
+**Повний опис:**
+
+> Conózcanse mejor. Pásense el teléfono por turnos, saquen una carta y respondan: adivinen lo que piensa la familia, recuerden historias compartidas, representen sin palabras y discutan quién habla más rato por teléfono.
+>
+> • Más de 700 preguntas: para toda la familia, en pareja y en grupo
+> • De 2 a 8 jugadores en un solo teléfono
+> • Cada pregunta se lee en voz alta en español, inglés, ucraniano y ruso
+> • Una ruleta, si no apetece elegir categoría
+> • Fotos de jugadores con corona, bigote u orejas de gato
+> • Funciona sin internet. Sin anuncios, sin cuentas y sin recopilar datos

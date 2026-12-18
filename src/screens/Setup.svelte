@@ -137,7 +137,7 @@
 </button>
 <div id="{uid}-opts" class="optwrap" hidden={!showOpts}>
 <section class="panel opts">
-  <div class="opt choice">
+  <div class="opt choice langs">
     <span class="lbl">{t('lang.label')}</span>
     <div class="seg" role="radiogroup" aria-label={t('lang.label')}>
       {#each LANGS as l}
@@ -301,6 +301,9 @@
   .hist { width: 100%; min-height: 52px; margin-top: 12px; border-radius: 18px; border: 2px solid var(--line); background: var(--card); font-weight: 900; box-shadow: 0 3px 0 var(--line); }
   .start { width: 100%; font-size: 21px; min-height: 64px; }
   @media (max-width: 380px) { .opt.choice { flex-direction: column; align-items: stretch; } .seg button { flex: 1; } }
+  /* мов чотири й більше — у ряд не вміщаються: назва над кнопками, кнопки сіткою (на вузькому — 2 × 2) */
+  .opt.langs { flex-direction: column; align-items: stretch; }
+  .langs .seg { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5em, 1fr)); }
   .aud { margin-top: 10px; }
   .packs .note { margin-top: 8px; }
   .aud .seg { flex: 1; }

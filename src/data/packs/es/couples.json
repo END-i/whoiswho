@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "En pareja",
+      "description": "Solo ustedes dos: recuerdos, sueños, «adivíname»",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "tu pareja"
+      }
+    },
+    "title": "Quién es quién: en pareja",
+    "rules": [
+      "Juegan dos: pásense el teléfono y respondan las cartas."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Adivíname",
+      "description": "Adivina qué respondería tu pareja"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "Nuestra historia",
+      "description": "Recuerdos que vale la pena contar otra vez"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Sueños y planes",
+      "description": "Sobre el futuro que construyen en pareja"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Cariño",
+      "description": "Lo que vale la pena decir más a menudo",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "¿Quién de la pareja?",
+      "description": "A la de tres, cada quien señala a quien cree"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Reto para dos",
+      "description": "Pequeñas tareas que terminan en risas",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué plato pedirá tu pareja en un restaurante nuevo?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué canción le da vueltas en la cabeza a tu pareja ahora mismo?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo primero que hace tu pareja por la mañana?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿adónde iría tu pareja ahora mismo si pudiera ir a cualquier sitio?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegiría tu pareja: una noche en casa bajo la manta o una fiesta con amistades?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina la película favorita de tu pareja."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué palabra usa tu pareja más a menudo?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué le levanta el ánimo a tu pareja más rápido?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿a qué le tiene más miedo tu pareja: a las arañas, a las alturas o a las llamadas de números desconocidos?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué superpoder le gustaría tener a tu pareja?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿cuánto tiempo necesita tu pareja para arreglarse y salir?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué regalo seguro que tu pareja no querría recibir?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué hace tu pareja cuando tiene nervios?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué bebe tu pareja por la mañana, café o té, y con qué?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Quién fue la mejor amistad de tu pareja en la infancia?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué estación del año prefiere tu pareja y por qué?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué no come nunca tu pareja, por mucho que insistas?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué tarea de la casa es la que menos le gusta a tu pareja?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué soñaba ser tu pareja en la infancia?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuál es el lugar favorito de tu pareja en la ciudad?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué haría primero tu pareja al ganar un millón?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué cree tu pareja que es su mejor rasgo?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿cómo pasaría tu pareja un día libre perfecto a solas?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué mascota le gustaría tener a tu pareja?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué libro o serie cambió algo en tu pareja?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo que más le molesta a tu pareja? ¡Con sinceridad!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿a qué concierto iría tu pareja ahora mismo?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué haría tu pareja con un día libre sin ningún plan?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿cuál era el juguete favorito de tu pareja en la infancia?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué sabe hacer tu pareja que tú no sabes?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿qué sabor de helado elegirá tu pareja?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo que más le cuesta perdonar a tu pareja?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿con qué persona famosa le gustaría cenar a tu pareja?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cómo prefiere tu pareja recibir cariño: con palabras, abrazos, regalos, ayuda o tiempo en pareja?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "¿Cuál fue tu primera impresión de tu pareja?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "¿Cuál es su foto favorita en pareja y por qué?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Recuerda un momento en que se rieron tanto que no podían parar."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "¿Cómo fue su primera cita? ¿Qué recuerdas mejor?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Recuerda su mejor viaje en pareja."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "¿Cuándo te diste cuenta por primera vez de que esto iba en serio?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Recuerda un regalo de tu pareja que todavía te calienta el corazón."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "¿Cuál es su canción y de dónde salió?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Recuerda un día en que nada salió según el plan, pero todo terminó genial."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "¿Qué tradición de pareja te gusta más?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Recuerda la cena más rica que han compartido."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "¿Cuándo te sorprendió más tu pareja?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Recuerda su primera pelea. ¿Por qué fue y cómo hicieron las paces?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "¿De qué logro compartido sientes más orgullo?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Recuerda cómo superaron algo difícil en pareja."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "¿Qué fiesta en pareja recuerdas más?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Recuerda el momento más romántico de su relación."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "¿Qué recuerdas de sus primeros mensajes o de su primera llamada?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Recuerda una vez que tu pareja te apoyó justo cuando más lo necesitabas."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "¿Qué tontería hicieron en pareja que todavía les da risa?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Recuerda un lugar al que te gustaría volver con tu pareja."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "¿Qué película o serie vieron en pareja y se convirtió en «la suya»?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Recuerda la conversación más larga que han tenido. ¿De qué trataba?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "¿Qué ha cambiado en ti desde que están en pareja?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Recuerda cuando tu pareja conoció a tu familia o a tus amistades."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "¿Qué broma solo entienden ustedes dos y de dónde salió?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Recuerda la sorpresa más inesperada que se han dado."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "¿Qué clima, olor o canción te recuerda al instante a su relación?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Recuerda una mañana que fue perfecta."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "¿Cuándo fue la última vez que hicieron algo por primera vez en pareja?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Recuerda un momento en que tu pareja te llenó de orgullo."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "¿Qué aventura han vivido que podrían contar a sus nietos?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Recuerda una vez que cocinaron algo en pareja y cómo salió."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "¿Qué día de su relación te gustaría vivir otra vez?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "¿Dónde ves su relación dentro de diez años?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "¿Qué viaje tienen que hacer en pareja sí o sí?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "Si pudieran vivir en cualquier país, ¿adónde se mudarían?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "¿Qué sueño compartido todavía no han dicho en voz alta?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "¿Qué podrían aprender en pareja este año?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "¿Cómo sería su casa ideal?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "Si tuvieran un año de vacaciones, ¿cómo lo pasarían?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "¿Qué tradición nueva te gustaría empezar en pareja?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "¿Qué te gustaría hacer más a menudo en pareja?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "¿Qué negocio podrían abrir ustedes dos?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "¿Cómo celebrarán su próximo aniversario?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "¿Qué te gustaría probar en pareja al menos una vez en la vida?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "Si escribieran un libro sobre su relación, ¿cómo se llamaría?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "¿Qué afición podrían compartir?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "¿Qué significa para ti «ser felices en pareja» dentro de veinte años?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "¿Qué aventura planearán para sus próximas vacaciones?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "Si pudieran detener el tiempo un día, ¿cómo lo pasarían?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "¿Qué habría que cambiar en el día a día para tener más tiempo en pareja?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "¿Qué hábito sano les gustaría adquirir en pareja?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "Si ganaran un viaje de una semana a cualquier lugar, ¿adónde irían?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "¿Cómo debería ser una noche perfecta para dos la semana que viene?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "¿Qué meta te pones este año y cómo puede ayudarte tu pareja?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "Si tuvieran su propia canción, ¿de qué trataría?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "¿Qué te gustaría conservar para siempre en su relación?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "¿Qué pueden enseñarse mutuamente?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "Si vivieran en un cuento, ¿cómo sería su historia?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "¿Qué harán cuando por fin tengan mucho tiempo libre?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "¿Qué plato quieren aprender a cocinar en pareja?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "¿Adónde irán cuando tengan ochenta años?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "¿Qué pequeño deseo de tu pareja puedes cumplir este mes?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "¿Qué harían si durante un mes entero no tuvieran que ir a trabajar?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "¿Qué foto en pareja quieren hacerse en el futuro?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "¿Cómo quieren que hablen de ustedes sus amistades dentro de muchos años?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "¿Qué rasgo tuyo te gustaría transmitir a tus hijos o hijas?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja por qué le das las gracias hoy."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué fue lo primero que te encantó de tu pareja?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Nombra tres cosas que te gustan de tu pareja."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja un cumplido que nunca haya oído."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué rasgo de tu pareja hace mejor tu vida?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué hace tu pareja como nadie más?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di qué te llena de orgullo de tu pareja."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué detalle de tu pareja siempre te alegra?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Describe a tu pareja con tres palabras cariñosas."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Cuándo está tu pareja más guapa, en tu opinión?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja qué hizo por ti esta semana que se te quedó grabado."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿En qué te inspira tu pareja?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué apodo cariñoso le va mejor a tu pareja?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué te gustaría decirle a tu pareja que normalmente no dices?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué te gusta de tu pareja incluso cuando se enfada?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué costumbre de tu pareja te enternece?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja cuál es su mayor fortaleza."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué es lo que más te gusta de la voz o la risa de tu pareja?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué es lo que más valoras de su relación?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué te ha enseñado tu pareja?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Agradécele a tu pareja algo que hace cada día sin que nadie lo note."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué superpoder tiene tu pareja?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja qué momento a su lado fue el más feliz para ti."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué no ha cambiado en tu pareja desde el primer día, y menos mal?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Cómo convierte tu pareja un día normal en uno especial?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Describe a tu pareja como un personaje de cuento."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué es lo que mejor hace tu pareja por ti?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué palabra describe mejor su relación?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿En qué te sigue sorprendiendo tu pareja?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja por qué la eliges una y otra vez."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué canción habla de tu pareja?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "¿Qué rasgo de tu pareja te gustaría copiar?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Dile a tu pareja qué sientes ahora mismo en el corazón."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja llega tarde más a menudo?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja escribe primero «buenas noches»?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja cocina mejor?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja tarda más en olvidar un enfado?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿A quién de la pareja le gustan más las sorpresas?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja da primero el paso para hacer las paces?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja ronca más fuerte?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja gasta más en caprichos?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja se orienta mejor en una ciudad desconocida?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja pierde las llaves más a menudo?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja tiene más alma romántica?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja se duerme antes?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja tarda más en arreglarse?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja recuerda mejor las fechas importantes?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja dijo primero «te quiero»?"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja pasa más miedo con las películas de terror?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja se come el último trozo más a menudo?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿A quién de la pareja le gusta más dormir hasta tarde los fines de semana?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja mantiene más la calma al volante?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja canta en la ducha más a menudo?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja llora antes con las películas?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja es más de dulces?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja dice «ya te lo dije» más a menudo?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja baila mejor?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja se despierta primero?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja ocupa más sitio en la cama?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿A quién de la pareja le gusta más planearlo todo?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja pierde antes la paciencia en una fila?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja le hace fotos a todo más a menudo?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja da mejores consejos?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿A quién de la pareja le gustan más los abrazos?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja aguantaría más en una isla desierta?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "¿Quién de la pareja elige más a menudo qué ver por la noche?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mírense a los ojos durante 30 segundos sin reírse."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dile a tu pareja tres cumplidos en diez segundos."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Bailen en pareja la primera canción que suene."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dibuja el retrato de tu pareja en un minuto sin mirar el papel."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Abrácense y quédense así 20 segundos."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Muestra sin palabras cómo es tu pareja por la mañana."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Declara tu amor con la voz de un comentarista deportivo."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventen en pareja un nombre y un lema para su equipo."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Cuenta cómo se conocieron como si fuera un cuento: «Érase una vez…»"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Repite el gesto o la frase que tu pareja hace y dice más a menudo."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Escríbanse una nota corta y cámbienla."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Háganse un selfi en pareja con las caras más raras."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Cántale a tu pareja una estrofa de cualquier canción de amor."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dale a tu pareja un masaje de hombros de un minuto."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Muestra cómo habría sido una declaración de amor a los diecisiete años."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Planeen una cita en pareja en 30 segundos."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Jueguen al «espejo»: una persona se mueve y la otra copia, durante 30 segundos."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Susúrrale a tu pareja algo bonito al oído."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Haz reír a tu pareja en 30 segundos sin cosquillas."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Describe su primer encuentro con tres emojis y explícalo."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Formen un corazón con las manos y háganse una foto."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Habla de tu pareja como si la subastaras: ¡solo ventajas!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tómense de la mano y, por turnos, nombren cinco lugares que quieren visitar."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Habla con tu pareja durante un minuto solo con preguntas."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Representen una escena de su película favorita."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Di «te quiero» con cinco voces diferentes."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "A la de tres, digan a la vez la comida favorita de la otra persona."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Bailen un vals dando una vuelta a la habitación."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Representa con mímica su historia compartida más graciosa, y tu pareja adivina."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventen su propio saludo: un apretón de manos de tres movimientos."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Regálale a tu pareja un «vale» por un deseo y di para qué es."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dile a tu pareja qué es lo mejor de ella, pero en verso."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Bésense como en su primera cita."
+    }
+  ]
+}

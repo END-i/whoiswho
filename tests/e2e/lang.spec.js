@@ -133,3 +133,30 @@ test('гра англійською: інтерфейс, правила, кат�
   const month = new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'long' });
   await expect(page.locator('.date').first()).toContainText(month);
 });
+
+test('гра іспанською: інтерфейс, правила, категорії й питання іспанською, 🔊 — файл з audio/es, дата — іспанською', async ({ page }) => {
+  const hits = [];
+  const MP3 = Buffer.from('ID3\u0003\u0000\u0000\u0000\u0000\u0000\u0000', 'binary');
+  await page.route('**/audio/**/*.mp3', (r) => { hits.push(new URL(r.request().url()).pathname); r.fulfill({ status: 200, contentType: 'audio/mpeg', body: MP3 }); });
+  await fresh(page);
+  await openSettings(page);
+  await lang(page, 'Español').click();
+  await expect(page.getByRole('heading', { name: 'Quién es quién' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'es');
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Empezar a jugar/ }).click();
+  await expect(page.getByText('Pásense el teléfono por turnos y respondan las cartas.')).toBeVisible();
+  await page.getByRole('button', { name: /¡A jugar!/ }).click();
+  await page.locator('.cat', { hasText: 'Adivina' }).first().click();
+  hits.length = 0;
+  await page.getByRole('button', { name: `Carta ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  await expect(card.getByText('¿Qué es lo que más le gusta comer a esta persona?')).toBeVisible();
+  await expect.poll(() => hits).toContain('/audio/es/gs-01.mp3');
+  await card.getByRole('button', { name: 'Acertado', exact: true }).click();
+  await page.getByRole('button', { name: 'Menú' }).click();
+  await page.getByRole('button', { name: /Terminar la partida/ }).click();
+  await page.getByRole('button', { name: /Historial/ }).click();
+  const month = new Date().toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
+  await expect(page.locator('.date').first()).toContainText(month);
+});

@@ -1,0 +1,1978 @@
+{
+  "meta": {
+    "pack": {
+      "id": "family",
+      "emoji": "👨‍👩‍👧",
+      "title": "Familia",
+      "description": "Para toda la familia, también para peques",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "kids": true
+    },
+    "title": "Quién es quién",
+    "rules": [
+      "Pásense el teléfono por turnos y respondan las cartas."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "guess",
+      "aboutme",
+      "who",
+      "remember",
+      "kind",
+      "open",
+      "ifwhat",
+      "show",
+      "facts"
+    ]
+  },
+  "categories": [
+    {
+      "id": "guess",
+      "emoji": "🔮",
+      "title": "Adivina",
+      "description": "Adivina algo sobre otra persona y descubre si acertaste"
+    },
+    {
+      "id": "aboutme",
+      "emoji": "🔄",
+      "title": "Lo que saben de ti",
+      "description": "Otra persona responde por ti y tú dices si acertó"
+    },
+    {
+      "id": "who",
+      "emoji": "👆",
+      "title": "¿Quién?",
+      "description": "A la de tres, todo el grupo señala con el dedo"
+    },
+    {
+      "id": "remember",
+      "emoji": "🧠",
+      "title": "Recuerda",
+      "description": "Historias compartidas que vale la pena contar"
+    },
+    {
+      "id": "kind",
+      "emoji": "💛",
+      "title": "Di algo bonito",
+      "description": "Lo que pensamos pero casi nunca decimos en voz alta"
+    },
+    {
+      "id": "open",
+      "emoji": "💬",
+      "title": "Ábrete",
+      "description": "Sobre ti, un poco más a fondo de lo habitual",
+      "brave": true
+    },
+    {
+      "id": "ifwhat",
+      "emoji": "🌈",
+      "title": "¿Y si…?",
+      "description": "Situaciones imaginarias que dicen mucho de ti"
+    },
+    {
+      "id": "show",
+      "emoji": "🎭",
+      "title": "¡Muéstralo!",
+      "description": "Sin palabras, con sonidos o movimientos",
+      "brave": true
+    },
+    {
+      "id": "facts",
+      "emoji": "🧐",
+      "title": "Datos curiosos",
+      "description": "¿Verdad o mito? Responde y luego comprueba"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gs-01",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo que más le gusta comer a esta persona?"
+    },
+    {
+      "id": "gs-02",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Tiene esta persona alergia a algo? Si es así, ¿a qué?",
+      "tip": "Una buena ocasión para que todo el mundo recuerde las alergias reales de la familia."
+    },
+    {
+      "id": "gs-03",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué no comería esta persona ni por un millón?"
+    },
+    {
+      "id": "gs-04",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué superpoder elegiría esta persona?"
+    },
+    {
+      "id": "gs-05",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué hace esta persona cuando cree que nadie la ve?"
+    },
+    {
+      "id": "gs-06",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué canción tararea esta persona más a menudo?"
+    },
+    {
+      "id": "gs-07",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿A qué hora se iría a dormir esta persona si nadie se lo recordara?"
+    },
+    {
+      "id": "gs-08",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿A qué le tiene un poquito de miedo esta persona?"
+    },
+    {
+      "id": "gs-09",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué animal le gustaría tener en casa a esta persona?"
+    },
+    {
+      "id": "gs-10",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué le pediría primero esta persona a un mago?"
+    },
+    {
+      "id": "gs-11",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué frase dice esta persona más a menudo?"
+    },
+    {
+      "id": "gs-12",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué soñaba ser esta persona de pequeña? ¿O qué sueña ser ahora?"
+    },
+    {
+      "id": "gs-13",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué podría hacer esta persona durante horas sin cansarse?"
+    },
+    {
+      "id": "gs-14",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegiría esta persona: una fuerza enorme o una inteligencia enorme?"
+    },
+    {
+      "id": "gs-15",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegiría esta persona: el mar o la montaña?"
+    },
+    {
+      "id": "gs-16",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué color le gusta más a esta persona?"
+    },
+    {
+      "id": "gs-17",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegirá esta persona: dulce o salado?"
+    },
+    {
+      "id": "gs-18",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuántos minutos aguanta esta persona sin teléfono ni tele?"
+    },
+    {
+      "id": "gs-19",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué cuento o libro le gusta más a esta persona?"
+    },
+    {
+      "id": "gs-20",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué tarea de la casa es la que menos le gusta hacer a esta persona?"
+    },
+    {
+      "id": "gs-21",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿sabe silbar esta persona? Después que lo intente, y así lo comprobamos."
+    },
+    {
+      "id": "gs-22",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué estación del año le gusta más a esta persona?"
+    },
+    {
+      "id": "gs-23",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿A qué personaje de dibujos animados o de película le gustaría conocer a esta persona?"
+    },
+    {
+      "id": "gs-24",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivina: ¿puede esta persona tocarse la nariz con la lengua? Después que lo intente, y así lo comprobamos."
+    },
+    {
+      "id": "gs-25",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegirá esta persona: convertirse en una hormiguita o en una jirafa altísima?"
+    },
+    {
+      "id": "gs-26",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuál es ahora mismo la canción favorita de esta persona?"
+    },
+    {
+      "id": "gs-27",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué canción de dibujos animados se sabe de memoria esta persona?"
+    },
+    {
+      "id": "gs-28",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo que más le gusta hacer a esta persona en un paseo?"
+    },
+    {
+      "id": "gs-29",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿A qué hora se despierta esta persona los fines de semana?"
+    },
+    {
+      "id": "gs-30",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegirá esta persona: helado o pizza?"
+    },
+    {
+      "id": "gs-31",
+      "category": "guess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué color le parece más bonito a esta persona?"
+    },
+    {
+      "id": "am-01",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Sabe cocinar esta persona? ¿Cuál es su plato estrella?"
+    },
+    {
+      "id": "am-02",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué es lo que más le gusta hacer a esta persona los fines de semana?"
+    },
+    {
+      "id": "am-03",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Cómo cambia el humor de esta persona cuando tiene mucha hambre? Descríbelo con tres palabras."
+    },
+    {
+      "id": "am-04",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué sabe hacer esta persona que nadie más en esta habitación sabe?"
+    },
+    {
+      "id": "am-05",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué pierde esta persona más a menudo?"
+    },
+    {
+      "id": "am-06",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué hace reír más a esta persona?"
+    },
+    {
+      "id": "am-07",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Cuál es el desayuno perfecto para esta persona, si vale cualquier cosa?"
+    },
+    {
+      "id": "am-08",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Sabe esta persona hacer huevos revueltos sin ayuda? ¿Y sin que se quemen?"
+    },
+    {
+      "id": "am-09",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué película o dibujos animados puede ver esta persona una y otra vez?"
+    },
+    {
+      "id": "am-10",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué es lo primero que hace esta persona al llegar a casa?"
+    },
+    {
+      "id": "am-11",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué sueña aprender esta persona?"
+    },
+    {
+      "id": "am-12",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué tarea deja esta persona para más tarde durante más tiempo?"
+    },
+    {
+      "id": "am-13",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué no le daría nunca esta persona ni a su mejor amistad?"
+    },
+    {
+      "id": "am-14",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué dice esta persona cuando algo sale mal?"
+    },
+    {
+      "id": "am-15",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué postre pedirá esta persona en una cafetería?"
+    },
+    {
+      "id": "am-16",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Cómo sería el cumpleaños perfecto de esta persona?"
+    },
+    {
+      "id": "am-17",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué hace esta persona cuando se aburre?"
+    },
+    {
+      "id": "am-18",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué es lo primero que se llevaría esta persona a una isla desierta?"
+    },
+    {
+      "id": "am-19",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Cuántas cucharadas de azúcar le pone esta persona al té?"
+    },
+    {
+      "id": "am-20",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué puede hacer esta persona con los ojos cerrados?"
+    },
+    {
+      "id": "am-21",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué regalo seguro que no le haría ilusión a esta persona?"
+    },
+    {
+      "id": "am-22",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué hace esta persona cuando gana un juego?"
+    },
+    {
+      "id": "am-23",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué plato podría comer esta persona todos los días?"
+    },
+    {
+      "id": "am-24",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿A qué juego podría jugar esta persona sin parar?"
+    },
+    {
+      "id": "am-25",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué es lo que más espera esta persona este mes?"
+    },
+    {
+      "id": "am-26",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué palabra dice esta persona más a menudo?"
+    },
+    {
+      "id": "am-27",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Cuál es el color favorito de esta persona?"
+    },
+    {
+      "id": "am-28",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué anima más rápido a esta persona cuando está triste?"
+    },
+    {
+      "id": "am-29",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Adónde le gustaría más ir de vacaciones a esta persona?"
+    },
+    {
+      "id": "am-30",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué animal elegiría esta persona como amigo?"
+    },
+    {
+      "id": "am-31",
+      "category": "aboutme",
+      "type": "guess",
+      "answerer": "any",
+      "about": "self",
+      "text": "¿Qué lleva siempre esta persona en el bolsillo o en la mochila?"
+    },
+    {
+      "id": "wh-01",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se duerme más rápido?"
+    },
+    {
+      "id": "wh-02",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién sería capaz de estropear hasta unos huevos revueltos?"
+    },
+    {
+      "id": "wh-03",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién pierde cosas más a menudo?"
+    },
+    {
+      "id": "wh-04",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se comerá primero el último caramelo?"
+    },
+    {
+      "id": "wh-05",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién cuenta mejor los cuentos?"
+    },
+    {
+      "id": "wh-06",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién sobreviviría en una isla desierta?"
+    },
+    {
+      "id": "wh-07",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se ríe más fuerte?"
+    },
+    {
+      "id": "wh-08",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién consuela mejor cuando alguien está triste?"
+    },
+    {
+      "id": "wh-09",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién podría dirigir un circo?"
+    },
+    {
+      "id": "wh-10",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién baila mejor en la cocina?"
+    },
+    {
+      "id": "wh-11",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién encuentra antes el control remoto de la tele?"
+    },
+    {
+      "id": "wh-12",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién tarda más en arreglarse para salir?"
+    },
+    {
+      "id": "wh-13",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién hace los panqueques más ricos?"
+    },
+    {
+      "id": "wh-14",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién aguanta más tiempo sin reírse?"
+    },
+    {
+      "id": "wh-15",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se despierta primero los fines de semana?"
+    },
+    {
+      "id": "wh-16",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se esconde mejor jugando al escondite?"
+    },
+    {
+      "id": "wh-17",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién canta en la ducha más a menudo?"
+    },
+    {
+      "id": "wh-18",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién corre más rápido?"
+    },
+    {
+      "id": "wh-19",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién sabe mejor hacer las paces entre quienes se han peleado?"
+    },
+    {
+      "id": "wh-20",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de perderse en un centro comercial?"
+    },
+    {
+      "id": "wh-21",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién inventa los mejores apodos?"
+    },
+    {
+      "id": "wh-22",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién habla más rato por teléfono?"
+    },
+    {
+      "id": "wh-23",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién arma los rompecabezas más rápido?"
+    },
+    {
+      "id": "wh-24",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién presentaría mejor las noticias en la tele?"
+    },
+    {
+      "id": "wh-25",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se atreve más a probar comida nueva?"
+    },
+    {
+      "id": "wh-26",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién recuerda mejor los cumpleaños de toda la familia?"
+    },
+    {
+      "id": "wh-27",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién se termina antes su plato?"
+    },
+    {
+      "id": "wh-28",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién notará primero que algo ha cambiado en casa?"
+    },
+    {
+      "id": "wh-29",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién sabe mover las orejas?"
+    },
+    {
+      "id": "wh-30",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién bosteza más a menudo?"
+    },
+    {
+      "id": "wh-31",
+      "category": "who",
+      "type": "who",
+      "text": "¿Quién encontrará antes una cosa perdida?"
+    },
+    {
+      "id": "rm-01",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda una vez que esta persona te hizo reír. ¿Qué pasó?"
+    },
+    {
+      "id": "rm-02",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda una vez que esta persona te ayudó."
+    },
+    {
+      "id": "rm-03",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Cuándo te sorprendió esta persona por última vez? ¿Con qué?"
+    },
+    {
+      "id": "rm-04",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué frase graciosa dijo una vez esta persona que todavía recuerdas?"
+    },
+    {
+      "id": "rm-05",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué le sigues agradeciendo a esta persona?"
+    },
+    {
+      "id": "rm-06",
+      "category": "remember",
+      "text": "Recuerda lo más gracioso que ha pasado en tu familia."
+    },
+    {
+      "id": "rm-07",
+      "category": "remember",
+      "text": "Recuerda un día que te llena de orgullo."
+    },
+    {
+      "id": "rm-08",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué costumbre graciosa tenía antes esta persona?"
+    },
+    {
+      "id": "rm-09",
+      "category": "remember",
+      "text": "¿Qué celebración familiar recuerdas más? ¿Por qué?"
+    },
+    {
+      "id": "rm-10",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué te ha enseñado esta persona?"
+    },
+    {
+      "id": "rm-11",
+      "category": "remember",
+      "text": "Recuerda el plato más rico que alguien te ha preparado. ¿Quién fue?"
+    },
+    {
+      "id": "rm-12",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda el mejor regalo que te ha hecho esta persona."
+    },
+    {
+      "id": "rm-13",
+      "category": "remember",
+      "text": "¿Qué juego recuerdas como el más divertido? ¿Con quién jugabas?"
+    },
+    {
+      "id": "rm-14",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué cosa muy valiente ha hecho alguna vez esta persona?"
+    },
+    {
+      "id": "rm-15",
+      "category": "remember",
+      "text": "Recuerda un lugar al que te gustaría volver. ¿Qué tiene de especial?"
+    },
+    {
+      "id": "rm-16",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda algo que a esta persona le apasionó mucho alguna vez."
+    },
+    {
+      "id": "rm-17",
+      "category": "remember",
+      "text": "¿Qué historia graciosa de tu infancia todavía se cuenta en la familia?",
+      "tip": "Si no se acuerda, ayuden a recordarla."
+    },
+    {
+      "id": "rm-18",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué aventura ha vivido esta persona contigo?"
+    },
+    {
+      "id": "rm-19",
+      "category": "remember",
+      "text": "Recuerda lo más gracioso que pasó en un viaje."
+    },
+    {
+      "id": "rm-20",
+      "category": "remember",
+      "text": "¿Qué canción te recuerda a tu familia?"
+    },
+    {
+      "id": "rm-21",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda una vez que esta persona estaba muy feliz. ¿Qué había pasado?"
+    },
+    {
+      "id": "rm-22",
+      "category": "remember",
+      "text": "Recuerda la primera nevada de este año o del anterior. ¿Qué hicieron?"
+    },
+    {
+      "id": "rm-23",
+      "category": "remember",
+      "about": "any",
+      "text": "¿Qué hace esta persona como nadie más? Pon un ejemplo."
+    },
+    {
+      "id": "rm-24",
+      "category": "remember",
+      "text": "¿Cuál es tu foto familiar favorita y por qué?"
+    },
+    {
+      "id": "rm-25",
+      "category": "remember",
+      "text": "Recuerda un error que lograste arreglar."
+    },
+    {
+      "id": "rm-26",
+      "category": "remember",
+      "text": "Recuerda el momento más divertido en la carretera o de viaje."
+    },
+    {
+      "id": "rm-27",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda un día con esta persona que te gustaría repetir."
+    },
+    {
+      "id": "rm-28",
+      "category": "remember",
+      "text": "Recuerda la primera vez que lograste algo difícil: andar en bici, nadar u otra cosa."
+    },
+    {
+      "id": "rm-29",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda algo que te enseñó esta persona."
+    },
+    {
+      "id": "rm-30",
+      "category": "remember",
+      "text": "¿Cuál es el plato más rico que recuerdas? ¿Dónde fue?"
+    },
+    {
+      "id": "rm-31",
+      "category": "remember",
+      "about": "any",
+      "text": "Recuerda un momento gracioso que compartiste con esta persona."
+    },
+    {
+      "id": "kd-01",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué hace esta persona mejor que nadie que conozcas?"
+    },
+    {
+      "id": "kd-02",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué cosa buena hizo esta persona esta semana?"
+    },
+    {
+      "id": "kd-03",
+      "category": "kind",
+      "about": "any",
+      "text": "¿En qué te inspira esta persona?"
+    },
+    {
+      "id": "kd-04",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Cómo te sientes cuando esta persona está cerca? ¿Por qué?"
+    },
+    {
+      "id": "kd-05",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué superhéroe sería esta persona? ¿Cuál es su superpoder?"
+    },
+    {
+      "id": "kd-06",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué sabe hacer esta persona que a ti también te gustaría aprender?"
+    },
+    {
+      "id": "kd-07",
+      "category": "kind",
+      "about": "any",
+      "text": "Busca tres palabras bonitas sobre esta persona."
+    },
+    {
+      "id": "kd-08",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Por qué te llena de orgullo esta persona?"
+    },
+    {
+      "id": "kd-09",
+      "category": "kind",
+      "type": "activity",
+      "text": "Dile un cumplido a cada jugador. ¡Que sea sincero!"
+    },
+    {
+      "id": "kd-10",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Por qué esta persona es una buena amistad?"
+    },
+    {
+      "id": "kd-11",
+      "category": "kind",
+      "about": "any",
+      "text": "Esta persona se merece un gracias. ¿Por qué exactamente?"
+    },
+    {
+      "id": "kd-12",
+      "category": "kind",
+      "about": "any",
+      "text": "Esta persona tiene un talento. ¿Cuál es?"
+    },
+    {
+      "id": "kd-13",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué hace esta persona para que los demás se sientan bien?"
+    },
+    {
+      "id": "kd-14",
+      "category": "kind",
+      "about": "any",
+      "text": "Si esta persona fuera una flor, ¿cuál sería y por qué?"
+    },
+    {
+      "id": "kd-15",
+      "category": "kind",
+      "about": "any",
+      "text": "¿En qué no se parece esta persona a nadie más? ¡Solo cosas buenas!"
+    },
+    {
+      "id": "kd-16",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué hace esta persona que te mejora el humor?"
+    },
+    {
+      "id": "kd-17",
+      "category": "kind",
+      "about": "any",
+      "text": "Le entregas una medalla a esta persona. ¿Por qué?"
+    },
+    {
+      "id": "kd-18",
+      "category": "kind",
+      "about": "any",
+      "text": "¿En qué tiene esta persona una auténtica maestría?"
+    },
+    {
+      "id": "kd-19",
+      "category": "kind",
+      "type": "activity",
+      "text": "Abraza a quien más te ha ayudado hoy y dile por qué le das las gracias."
+    },
+    {
+      "id": "kd-20",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué te dijo una vez esta persona que todavía recuerdas?"
+    },
+    {
+      "id": "kd-21",
+      "category": "kind",
+      "about": "any",
+      "text": "Si esta persona fuera un superhéroe de la bondad, ¿cómo se llamaría?"
+    },
+    {
+      "id": "kd-22",
+      "category": "kind",
+      "about": "any",
+      "text": "¿En qué se parece esta persona a un rayito de sol?"
+    },
+    {
+      "id": "kd-23",
+      "category": "kind",
+      "type": "activity",
+      "text": "Inventa un apodo bonito para cada jugador."
+    },
+    {
+      "id": "kd-24",
+      "category": "kind",
+      "about": "any",
+      "text": "Si esta persona nos diera una clase, ¿qué nos enseñaría?"
+    },
+    {
+      "id": "kd-25",
+      "category": "kind",
+      "about": "any",
+      "text": "Esta persona recibe de ti un deseo mágico. ¿Cuál es?"
+    },
+    {
+      "id": "kd-26",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Por qué quieres darle las gracias a esta persona?"
+    },
+    {
+      "id": "kd-27",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué rasgo de esta persona hace mejor nuestra casa?"
+    },
+    {
+      "id": "kd-28",
+      "category": "kind",
+      "about": "any",
+      "text": "Di cómo te alegra la vida esta persona."
+    },
+    {
+      "id": "kd-29",
+      "category": "kind",
+      "about": "any",
+      "text": "Inventa un apodo cariñoso para esta persona. ¡Solo uno bonito!"
+    },
+    {
+      "id": "kd-30",
+      "category": "kind",
+      "about": "any",
+      "text": "¿Qué es lo que más te sorprende de esta persona, para bien?"
+    },
+    {
+      "id": "kd-31",
+      "category": "kind",
+      "type": "activity",
+      "text": "Dile una palabra cariñosa a cada persona que tengas al lado."
+    },
+    {
+      "id": "op-01",
+      "category": "open",
+      "text": "¿Qué no sabe todavía tu familia sobre ti y te gustaría que supiera?",
+      "tip": "Escuchen sin consejos ni juicios. Simplemente agradezcan la sinceridad."
+    },
+    {
+      "id": "op-02",
+      "category": "open",
+      "text": "¿Cuándo fue la última vez que te sentiste feliz de verdad?"
+    },
+    {
+      "id": "op-03",
+      "category": "open",
+      "text": "¿Qué te pone triste aunque no lo demuestres?",
+      "tip": "No se apresuren a consolar ni a corregir. Basta con decir: «Gracias por contárnoslo»."
+    },
+    {
+      "id": "op-04",
+      "category": "open",
+      "text": "¿De qué sientes orgullo aunque nadie se haya dado cuenta?"
+    },
+    {
+      "id": "op-05",
+      "category": "open",
+      "text": "¿A qué le tienes miedo aunque sabes que no hace falta?",
+      "tip": "Pueden contar un miedo propio así, para que a quien responde le resulte más fácil."
+    },
+    {
+      "id": "op-06",
+      "category": "open",
+      "text": "¿Qué te ayuda a calmarte cuando te enfadas?"
+    },
+    {
+      "id": "op-07",
+      "category": "open",
+      "text": "¿Qué te gustaría hacer más a menudo con tu familia?"
+    },
+    {
+      "id": "op-08",
+      "category": "open",
+      "text": "¿Qué consejo te darías hace un año?"
+    },
+    {
+      "id": "op-09",
+      "category": "open",
+      "text": "¿Qué es lo que más te cuesta?"
+    },
+    {
+      "id": "op-10",
+      "category": "open",
+      "text": "¿Por qué puedes felicitarte hoy?"
+    },
+    {
+      "id": "op-11",
+      "category": "open",
+      "text": "¿Cuándo tienes más valor?"
+    },
+    {
+      "id": "op-12",
+      "category": "open",
+      "answerer": "any",
+      "text": "¿Qué te da alegría de verdad?"
+    },
+    {
+      "id": "op-13",
+      "category": "open",
+      "text": "¿Qué es lo que más te sorprende de la gente?"
+    },
+    {
+      "id": "op-14",
+      "category": "open",
+      "text": "¿Qué fue nuevo para ti esta semana?"
+    },
+    {
+      "id": "op-15",
+      "category": "open",
+      "text": "¿Cuál es tu sueño más grande ahora mismo?"
+    },
+    {
+      "id": "op-16",
+      "category": "open",
+      "text": "¿Cuándo lo pasaste peor y quién te ayudó?",
+      "tip": "No interrumpan. Agradezcan la respuesta sincera."
+    },
+    {
+      "id": "op-17",
+      "category": "open",
+      "text": "¿Qué es lo que más te gusta de ti?"
+    },
+    {
+      "id": "op-18",
+      "category": "open",
+      "text": "¿Cuándo sientes que eres una persona especial?"
+    },
+    {
+      "id": "op-19",
+      "category": "open",
+      "text": "¿En qué piensas antes de dormirte?"
+    },
+    {
+      "id": "op-20",
+      "category": "open",
+      "text": "¿Qué norma de casa te parece injusta? ¿Por qué?",
+      "tip": "Escuchen y no discutan enseguida. Pueden quedar en hablarlo más tarde."
+    },
+    {
+      "id": "op-21",
+      "category": "open",
+      "text": "¿Qué te gustaría cambiar de ti y qué no cambiarías nunca?"
+    },
+    {
+      "id": "op-22",
+      "category": "open",
+      "text": "¿Qué consejo puedes dar a quienes tienen menos años que tú?"
+    },
+    {
+      "id": "op-23",
+      "category": "open",
+      "text": "¿Cuándo fue la última vez que te reíste hasta llorar?"
+    },
+    {
+      "id": "op-24",
+      "category": "open",
+      "text": "¿Qué significa para ti la valentía?"
+    },
+    {
+      "id": "op-25",
+      "category": "open",
+      "answerer": "any",
+      "text": "¿Qué es lo que más orgullo te da de este año?"
+    },
+    {
+      "id": "op-26",
+      "category": "open",
+      "text": "¿Qué te tranquiliza cuando tienes nervios?"
+    },
+    {
+      "id": "op-27",
+      "category": "open",
+      "text": "¿Qué sueño tienes desde hace mucho tiempo?"
+    },
+    {
+      "id": "op-28",
+      "category": "open",
+      "text": "¿Qué quieres cambiar de ti este año?"
+    },
+    {
+      "id": "op-29",
+      "category": "open",
+      "text": "¿Cuándo sientes más valentía?"
+    },
+    {
+      "id": "op-30",
+      "category": "open",
+      "text": "¿Qué significa para ti la amistad de verdad?"
+    },
+    {
+      "id": "op-31",
+      "category": "open",
+      "text": "¿Qué cosa buena te ha pasado hoy?"
+    },
+    {
+      "id": "op-32",
+      "category": "open",
+      "text": "¿Qué consejo te ayudó mucho alguna vez?"
+    },
+    {
+      "id": "if-01",
+      "category": "ifwhat",
+      "text": "Si mandaras en casa durante un día, ¿cuál sería la primera norma nueva?"
+    },
+    {
+      "id": "if-02",
+      "category": "ifwhat",
+      "text": "Si tuvieras un robot ayudante, ¿qué haría por ti?"
+    },
+    {
+      "id": "if-03",
+      "category": "ifwhat",
+      "text": "Si toda la vida pudieras comer un solo plato, ¿cuál sería?"
+    },
+    {
+      "id": "if-04",
+      "category": "ifwhat",
+      "text": "Si pudieras hablar con cualquier animal, ¿con cuál y de qué?"
+    },
+    {
+      "id": "if-05",
+      "category": "ifwhat",
+      "text": "Si pudieras ser invisible durante una hora, ¿qué sería lo más divertido?"
+    },
+    {
+      "id": "if-06",
+      "category": "ifwhat",
+      "text": "Si te dieran un millón, pero solo pudieras gastarlo en los demás, ¿cuáles serían los primeros regalos?"
+    },
+    {
+      "id": "if-07",
+      "category": "ifwhat",
+      "text": "Si nuestra familia fuera un equipo de superhéroes, ¿qué superpoder tendría cada quien?"
+    },
+    {
+      "id": "if-08",
+      "category": "ifwhat",
+      "text": "Si pudieras prohibir una palabra para siempre, ¿cuál desaparecería primero?"
+    },
+    {
+      "id": "if-09",
+      "category": "ifwhat",
+      "text": "Si mañana pudieras despertarte en cualquier país, ¿en cuál?"
+    },
+    {
+      "id": "if-10",
+      "category": "ifwhat",
+      "text": "Si escribieran un libro sobre ti, ¿cómo se llamaría?"
+    },
+    {
+      "id": "if-11",
+      "category": "ifwhat",
+      "answerer": "any",
+      "text": "Si pudieras tener cualquier superpoder, ¿cuál?"
+    },
+    {
+      "id": "if-12",
+      "category": "ifwhat",
+      "audience": "kids",
+      "text": "Si los juguetes cobraran vida por la noche, ¿cuál de los tuyos sería el más gracioso?"
+    },
+    {
+      "id": "if-13",
+      "category": "ifwhat",
+      "text": "Inventa una fiesta nueva: ¿cómo se llama y qué se hace en ella?"
+    },
+    {
+      "id": "if-14",
+      "category": "ifwhat",
+      "text": "Si pudieras intercambiar el papel con alguien de aquí durante un día, ¿con quién?"
+    },
+    {
+      "id": "if-15",
+      "category": "ifwhat",
+      "text": "¿Qué color te queda mejor y por qué?"
+    },
+    {
+      "id": "if-16",
+      "category": "ifwhat",
+      "text": "Si nuestra casa tuviera una habitación secreta, ¿qué habría dentro?"
+    },
+    {
+      "id": "if-17",
+      "category": "ifwhat",
+      "text": "Si los animales fueran a la escuela, ¿qué asignatura sería la más difícil para un gato?"
+    },
+    {
+      "id": "if-18",
+      "category": "ifwhat",
+      "text": "Si tuvieras tu propia cafetería, ¿qué habría en el menú?"
+    },
+    {
+      "id": "if-19",
+      "category": "ifwhat",
+      "text": "Si durante un día pudieras ser del tamaño de una hormiga, ¿adónde irías?"
+    },
+    {
+      "id": "if-20",
+      "category": "ifwhat",
+      "text": "Si pudieras tener cualquier animal, incluso uno inventado, ¿cuál sería?"
+    },
+    {
+      "id": "if-21",
+      "category": "ifwhat",
+      "text": "Si tu varita mágica mandara sobre el tiempo, ¿cómo haría mañana?"
+    },
+    {
+      "id": "if-22",
+      "category": "ifwhat",
+      "text": "Si pudieras hablar contigo cuando tenías cinco años, ¿qué te dirías?"
+    },
+    {
+      "id": "if-23",
+      "category": "ifwhat",
+      "text": "Si toda la familia despegara en un cohete, ¿a qué planeta irían y por qué?"
+    },
+    {
+      "id": "if-24",
+      "category": "ifwhat",
+      "text": "¿Qué invento le hace más falta a nuestra casa?"
+    },
+    {
+      "id": "if-25",
+      "category": "ifwhat",
+      "audience": "kids",
+      "text": "Si tu juguete supiera hablar, ¿qué contaría de ti?"
+    },
+    {
+      "id": "if-26",
+      "category": "ifwhat",
+      "text": "¿Qué animal te gustaría ser durante un día y por qué?"
+    },
+    {
+      "id": "if-27",
+      "category": "ifwhat",
+      "text": "Si los animales supieran hablar, ¿cuál sería el más charlatán?"
+    },
+    {
+      "id": "if-28",
+      "category": "ifwhat",
+      "text": "Si nuestra casa supiera caminar, ¿adónde iría?"
+    },
+    {
+      "id": "if-29",
+      "category": "ifwhat",
+      "text": "Si mañana toda la gente se volviera diminuta como las hormigas, ¿qué cambiaría en nuestra casa?"
+    },
+    {
+      "id": "if-30",
+      "category": "ifwhat",
+      "text": "Si en la escuela se pudiera añadir una asignatura nueva, ¿cuál sería?"
+    },
+    {
+      "id": "if-31",
+      "category": "ifwhat",
+      "text": "Si una máquina del tiempo funcionara solo una vez, ¿a qué época viajarías?"
+    },
+    {
+      "id": "if-32",
+      "category": "ifwhat",
+      "text": "Si pudieras cambiarte de lugar con alguien de la familia durante un día, ¿con quién y para qué?"
+    },
+    {
+      "id": "sh-01",
+      "category": "show",
+      "type": "activity",
+      "text": "Representa sin palabras tu animal favorito. Los demás adivinan."
+    },
+    {
+      "id": "sh-02",
+      "category": "show",
+      "type": "activity",
+      "about": "any",
+      "text": "Muestra cómo se pone esta persona cuando tiene hambre. ¡Con cariño!"
+    },
+    {
+      "id": "sh-03",
+      "category": "show",
+      "type": "activity",
+      "text": "Baila tu mejor baile durante 10 segundos."
+    },
+    {
+      "id": "sh-04",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra qué cara tienes un lunes por la mañana."
+    },
+    {
+      "id": "sh-05",
+      "category": "show",
+      "type": "activity",
+      "text": "Representa con gestos tu comida favorita. Los demás adivinan."
+    },
+    {
+      "id": "sh-06",
+      "category": "show",
+      "type": "activity",
+      "text": "Cruza la habitación como un superhéroe que se acaba de despertar."
+    },
+    {
+      "id": "sh-07",
+      "category": "show",
+      "type": "activity",
+      "about": "any",
+      "text": "Muestra sin palabras cómo busca esta persona algo que ha perdido.",
+      "tip": "Pónganse de acuerdo antes: se imita con cariño, sin ofender a nadie."
+    },
+    {
+      "id": "sh-08",
+      "category": "show",
+      "type": "activity",
+      "text": "Canta una frase de tu canción favorita con voz de robot."
+    },
+    {
+      "id": "sh-09",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra cómo reacciona un gato al ver un pepino detrás de él."
+    },
+    {
+      "id": "sh-10",
+      "category": "show",
+      "type": "activity",
+      "text": "Dile «te quiero» con tres voces distintas a alguien del grupo."
+    },
+    {
+      "id": "sh-11",
+      "category": "show",
+      "type": "activity",
+      "audience": "kids",
+      "text": "Pon la cara que pones cuando te dicen que es hora de dormir."
+    },
+    {
+      "id": "sh-12",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra cómo llevas una taza de té muy caliente."
+    },
+    {
+      "id": "sh-13",
+      "category": "show",
+      "type": "activity",
+      "text": "Imita a un pingüino que llega tarde al autobús."
+    },
+    {
+      "id": "sh-14",
+      "category": "show",
+      "type": "activity",
+      "text": "Representa sin palabras tus dibujos animados favoritos. Los demás adivinan."
+    },
+    {
+      "id": "sh-15",
+      "category": "show",
+      "type": "activity",
+      "text": "Di tres veces rápido: «Tres tristes tigres tragaban trigo en un trigal»."
+    },
+    {
+      "id": "sh-16",
+      "category": "show",
+      "type": "activity",
+      "about": "any",
+      "text": "Esta persona se mueve y tú copias todo como un espejo durante 10 segundos."
+    },
+    {
+      "id": "sh-17",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra tu alegría cuando oyes que mañana no hay clase ni trabajo."
+    },
+    {
+      "id": "sh-18",
+      "category": "show",
+      "type": "activity",
+      "text": "Sonríe como se sonríe en las fotos de carné."
+    },
+    {
+      "id": "sh-19",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra sin palabras cómo te lavas los dientes, pero muy despacio."
+    },
+    {
+      "id": "sh-20",
+      "category": "show",
+      "type": "activity",
+      "text": "Cuenta hasta diez con la voz de un personaje de dibujos animados. Los demás adivinan cuál."
+    },
+    {
+      "id": "sh-21",
+      "category": "show",
+      "type": "activity",
+      "text": "Dibuja con el dedo en el aire algo de tu habitación. Los demás adivinan."
+    },
+    {
+      "id": "sh-22",
+      "category": "show",
+      "type": "activity",
+      "audience": "kids",
+      "text": "Salta como un canguro hasta la pared y vuelve."
+    },
+    {
+      "id": "sh-23",
+      "category": "show",
+      "type": "activity",
+      "about": "any",
+      "text": "Esta persona te dice un animal al oído y tú lo imitas."
+    },
+    {
+      "id": "sh-24",
+      "category": "show",
+      "type": "activity",
+      "text": "Pon la cara que pones cuando algo rico acaba de salir del horno."
+    },
+    {
+      "id": "sh-25",
+      "category": "show",
+      "type": "activity",
+      "text": "No te rías durante 15 segundos mientras el grupo intenta hacerte reír. ¡Sin cosquillas!"
+    },
+    {
+      "id": "sh-26",
+      "category": "show",
+      "type": "activity",
+      "text": "Muestra sin palabras cómo buscas un calcetín que ha desaparecido."
+    },
+    {
+      "id": "sh-27",
+      "category": "show",
+      "type": "activity",
+      "text": "Imita a un elefante aprendiendo a patinar sobre hielo."
+    },
+    {
+      "id": "sh-28",
+      "category": "show",
+      "type": "activity",
+      "text": "Haz una tormenta con sonidos: lluvia, viento y truenos."
+    },
+    {
+      "id": "sh-29",
+      "category": "show",
+      "type": "activity",
+      "about": "any",
+      "text": "Muestra cómo se alegra esta persona con una buena noticia. ¡Con cariño!"
+    },
+    {
+      "id": "sh-30",
+      "category": "show",
+      "type": "activity",
+      "text": "Cruza la habitación como un gato que se acerca a escondidas a su cuenco."
+    },
+    {
+      "id": "sh-31",
+      "category": "show",
+      "type": "activity",
+      "text": "Canta cualquier canción como una estrella de la ópera."
+    },
+    {
+      "id": "fc-01",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿De verdad el avestruz esconde la cabeza en la arena cuando tiene miedo?",
+      "answer": "No, es un mito. El avestruz se tumba y pega la cabeza al suelo para que no lo vean, y además da la vuelta a los huevos con el pico en su nido, que es un hoyo. De lejos parece que tiene la cabeza en la arena."
+    },
+    {
+      "id": "fc-02",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿De qué color es la liebre de montaña en invierno?",
+      "answer": "Blanca, solo con las puntas de las orejas negras. En verano es de color pardo grisáceo, y en otoño muda el pelaje para esconderse en la nieve."
+    },
+    {
+      "id": "fc-03",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántas patas tiene una araña?",
+      "answer": "Ocho. Por eso la araña no es un insecto: los insectos tienen seis patas."
+    },
+    {
+      "id": "fc-04",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Es verdad que un pez de colores solo recuerda las cosas tres segundos?",
+      "answer": "No, es un mito. Los peces de colores recuerdan durante meses, e incluso se les pueden enseñar trucos sencillos."
+    },
+    {
+      "id": "fc-05",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es el animal más grande de la Tierra?",
+      "answer": "La ballena azul: mide hasta 30 metros. Es el animal más grande que conoce la ciencia, más incluso que los dinosaurios."
+    },
+    {
+      "id": "fc-06",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Los murciélagos son ciegos?",
+      "answer": "No, los murciélagos ven. Y en la oscuridad además «ven con las orejas»: lanzan gritos y escuchan el eco. Se llama ecolocalización."
+    },
+    {
+      "id": "fc-07",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos corazones tiene un pulpo?",
+      "answer": "¡Tres! Y su sangre es azul."
+    },
+    {
+      "id": "fc-08",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué planeta está más cerca del Sol?",
+      "answer": "Mercurio. Allí un año dura solo 88 días terrestres."
+    },
+    {
+      "id": "fc-09",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Se ve la Gran Muralla China desde el espacio a simple vista?",
+      "answer": "No, es un mito. La muralla es muy larga, pero estrecha, y su color se confunde con el del suelo."
+    },
+    {
+      "id": "fc-10",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es la montaña más alta del mundo?",
+      "answer": "El Everest: 8849 metros sobre el nivel del mar."
+    },
+    {
+      "id": "fc-11",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Puede caer un rayo dos veces en el mismo sitio?",
+      "answer": "Sí, y bastante a menudo. Al Empire State Building de Nueva York le caen unos 20 rayos al año."
+    },
+    {
+      "id": "fc-12",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Por qué el cielo es azul?",
+      "answer": "La luz del sol tiene todos los colores, y el aire dispersa sobre todo la azul. Por eso la luz azul se «derrama» por todo el cielo."
+    },
+    {
+      "id": "fc-13",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Pueden los caballos dormir de pie?",
+      "answer": "Sí, pueden dormitar de pie: sus patas se «bloquean» y no se caen. Pero para dormir profundamente se tumban."
+    },
+    {
+      "id": "fc-14",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos huesos tiene el cuerpo de una persona adulta?",
+      "answer": "206. Un bebé tiene unos 300: al crecer, algunos huesos se unen."
+    },
+    {
+      "id": "fc-15",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es el océano más grande?",
+      "answer": "El Pacífico. Es más grande que toda la tierra firme del planeta junta."
+    },
+    {
+      "id": "fc-16",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué guarda el camello en la joroba?",
+      "answer": "No es agua, sino grasa: una reserva de comida para un viaje largo. Y un camello puede beber más de 100 litros de agua en unos minutos."
+    },
+    {
+      "id": "fc-17",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué pesa más: un kilo de plumas o un kilo de hierro?",
+      "answer": "Lo mismo: ¡es un kilo en los dos casos! Las plumas solo ocupan mucho más espacio."
+    },
+    {
+      "id": "fc-18",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué animal corre más rápido?",
+      "answer": "El guepardo: en distancias cortas, más de 100 kilómetros por hora, como un coche en la autopista."
+    },
+    {
+      "id": "fc-19",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿De verdad el color rojo enfada al toro?",
+      "answer": "No. Los toros apenas distinguen el rojo. Lo que los altera es el movimiento de la capa, no su color."
+    },
+    {
+      "id": "fc-20",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿De qué se hace el vidrio?",
+      "answer": "Sobre todo de arena. Se funde a una temperatura altísima: unos 1500 grados."
+    },
+    {
+      "id": "fc-21",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos días tiene un año bisiesto?",
+      "answer": "366: febrero tiene un día 29. Un año bisiesto llega cada cuatro años."
+    },
+    {
+      "id": "fc-22",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿La Luna brilla por sí misma?",
+      "answer": "No, la Luna solo refleja la luz del Sol, como un espejo."
+    },
+    {
+      "id": "fc-23",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Con qué hacen la miel las abejas?",
+      "answer": "Con el néctar de las flores. Las abejas lo llevan a la colmena, y allí poco a poco se espesa y se convierte en miel."
+    },
+    {
+      "id": "fc-24",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Se puede estornudar con los ojos abiertos?",
+      "answer": "Se puede, aunque los ojos casi siempre se cierran solos. Y que los ojos puedan «salirse» es un mito."
+    },
+    {
+      "id": "fc-25",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué color sale si mezclas pintura azul y amarilla?",
+      "answer": "Verde."
+    },
+    {
+      "id": "fc-26",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos continentes hay?",
+      "answer": "Depende de cómo se cuenten. En muchos países de habla hispana se enseñan seis: América, Europa, Asia, África, Oceanía y la Antártida. En otros se cuentan siete, con América del Norte y del Sur por separado."
+    },
+    {
+      "id": "fc-27",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es el río más largo de América del Sur?",
+      "answer": "El Amazonas: unos 6400 kilómetros. Además, es el río que lleva más agua del mundo."
+    },
+    {
+      "id": "fc-28",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es la montaña más alta de América?",
+      "answer": "El Aconcagua, en Argentina: 6961 metros. Es la montaña más alta fuera de Asia."
+    },
+    {
+      "id": "fc-29",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Un gato siempre cae de pie?",
+      "answer": "A menudo sí: en el aire, el gato sabe girarse. Pero no siempre: los gatos también se hacen daño, ¡así que no hay que comprobarlo!"
+    },
+    {
+      "id": "fc-30",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántas horas al día duerme un koala?",
+      "answer": "¡Hasta 20 horas! Las hojas de eucalipto dan poca energía, así que el koala ahorra fuerzas."
+    },
+    {
+      "id": "fc-31",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Es verdad que una lombriz cortada por la mitad se convierte en dos lombrices?",
+      "answer": "No, es un mito. Normalmente solo puede sobrevivir la parte de delante, y no siempre."
+    },
+    {
+      "id": "fc-32",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos colores tiene el arcoíris, tal como se cuentan normalmente?",
+      "answer": "Siete: rojo, naranja, amarillo, verde, azul, añil y violeta."
+    },
+    {
+      "id": "fc-33",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántas vértebras tiene el cuello de una jirafa?",
+      "answer": "Siete, ¡igual que el de una persona! Solo que cada vértebra de la jirafa es muy larga."
+    },
+    {
+      "id": "fc-34",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Para qué tiene rayas la cebra?",
+      "answer": "La ciencia cree que lo más probable es que sirvan para ahuyentar a las moscas que pican: se posan mucho menos en una piel con rayas."
+    },
+    {
+      "id": "fc-35",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántas patas tiene un ciempiés?",
+      "answer": "¡No cien! Puede tener de 30 a más de 300, pero nunca exactamente cien: el número de pares de patas del ciempiés siempre es impar."
+    },
+    {
+      "id": "fc-36",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es el árbol más alto del mundo?",
+      "answer": "Una secuoya de California: la más alta mide más de 115 metros, como un edificio de 40 pisos."
+    },
+    {
+      "id": "fc-37",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Es verdad que la zanahoria ayuda a ver en la oscuridad?",
+      "answer": "No exactamente. La zanahoria es buena para los ojos, pero no da supervista. Esa historia se difundió durante la guerra para ocultar que los pilotos tenían radar."
+    },
+    {
+      "id": "fc-38",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿La ballena es un pez?",
+      "answer": "No, la ballena es un mamífero. Respira aire, por eso sube a la superficie, y alimenta a sus crías con leche."
+    },
+    {
+      "id": "fc-39",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué es más rápido: la luz o el sonido?",
+      "answer": "La luz, y con mucha diferencia. Por eso en una tormenta primero vemos el relámpago y después oímos el trueno."
+    },
+    {
+      "id": "fc-40",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuál es el pájaro más pequeño del mundo?",
+      "answer": "El colibrí zunzuncito de Cuba: mide unos 5 centímetros y pesa menos de 2 gramos."
+    },
+    {
+      "id": "fc-41",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántos dientes tiene una persona adulta?",
+      "answer": "32, contando las muelas del juicio. Los dientes de leche de la infancia son 20."
+    },
+    {
+      "id": "fc-42",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿A qué temperatura hierve el agua?",
+      "answer": "A 100 grados, al nivel del mar. En lo alto de las montañas el agua hierve antes, a menos temperatura."
+    },
+    {
+      "id": "fc-43",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuánto dura un año en Marte?",
+      "answer": "Casi dos años terrestres: 687 días."
+    },
+    {
+      "id": "fc-44",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Sudan los perros?",
+      "answer": "Casi nada: solo les sudan las almohadillas de las patas. Los perros se refrescan sacando la lengua y jadeando."
+    },
+    {
+      "id": "fc-45",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿De verdad las serpientes son sordas?",
+      "answer": "No. Las serpientes no tienen orejas como las nuestras, pero notan las vibraciones del suelo y oyen los sonidos graves."
+    },
+    {
+      "id": "fc-46",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué ave no sabe volar, pero bajo el agua nada como si volara?",
+      "answer": "El pingüino. Sus alas funcionan como aletas."
+    },
+    {
+      "id": "fc-47",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Cuántas veces por minuto late en reposo el corazón de una persona adulta?",
+      "answer": "Normalmente entre 60 y 100 veces. El de la infancia late más rápido."
+    },
+    {
+      "id": "fc-48",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué animal puede vivir varios siglos?",
+      "answer": "El tiburón de Groenlandia: según los cálculos de la ciencia, puede vivir más de 250 años."
+    },
+    {
+      "id": "fc-49",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿Qué es más grande: el Sol o la Tierra?",
+      "answer": "El Sol es enorme: dentro cabrían más de un millón de planetas como la Tierra."
+    },
+    {
+      "id": "fc-50",
+      "category": "facts",
+      "type": "quiz",
+      "text": "¿A qué animal llaman el «barco del desierto»?",
+      "answer": "Al camello: camina mucho tiempo por la arena sin agua y se balancea al andar, como un barco sobre las olas."
+    }
+  ]
+}

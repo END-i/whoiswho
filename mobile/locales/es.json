@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Quién es quién",
+    "NSCameraUsageDescription": "Para hacer una foto de quien juega. La foto se queda solo en este teléfono.",
+    "NSPhotoLibraryUsageDescription": "Para elegir una foto de quien juega. La foto se queda solo en este teléfono."
+  },
+  "android": {
+    "app_name": "Quién es quién"
+  }
+}

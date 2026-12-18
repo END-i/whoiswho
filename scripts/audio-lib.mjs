@@ -233,6 +233,7 @@ export const GEMINI_STYLES = {
   uk: GEMINI_STYLE,
   ru: 'тепло и весело, как ведущий семейной игры для детей, чётко и не спеша',
   en: 'warm and cheerful, like the host of a family game for kids, clear and unhurried',
+  es: 'cálido y alegre, como quien presenta un juego familiar para peques, claro y sin prisas',
 };
 export const GEMINI_MODEL = 'gemini-3.8-flash-tts';
 export const GEMINI_VOICE = 'Achird'; // вибір 11.11: чоловічий, привітний

@@ -3,10 +3,10 @@
 // Без Svelte — тестується в Node; реактивна мова — у lang.svelte.js.
 import { plural } from './plural.js';
 
-export const LANGS = ['uk', 'ru', 'en'];
-export const LANG_NAMES = { uk: 'Українська', ru: 'Русский', en: 'English' };
+export const LANGS = ['uk', 'ru', 'en', 'es'];
+export const LANG_NAMES = { uk: 'Українська', ru: 'Русский', en: 'English', es: 'Español' };
 /** Мовний код для голосу й дат. */
-export const LOCALES = { uk: 'uk-UA', ru: 'ru-RU', en: 'en-US' };
+export const LOCALES = { uk: 'uk-UA', ru: 'ru-RU', en: 'en-US', es: 'es-ES' };
 
 /** Рядок за ключем з підставленими параметрами. Немає ключа — сам ключ (видно в інтерфейсі й у тестах). */
 export function translate(dict, key, params = {}) {

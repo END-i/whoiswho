@@ -1,0 +1,1215 @@
+{
+  "meta": {
+    "pack": {
+      "id": "adults",
+      "emoji": "🔥",
+      "title": "18+",
+      "description": "Picante: citas, coqueteo, confesiones. Solo para mayores de edad",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "adults": true
+    },
+    "title": "Quién es quién: 18+",
+    "rules": [
+      "Solo para mayores de edad. Pásense el teléfono por turnos y respondan las cartas."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "aconfess",
+      "adate",
+      "aflirt",
+      "awho",
+      "aguess",
+      "adesire",
+      "abold"
+    ]
+  },
+  "categories": [
+    {
+      "id": "aconfess",
+      "emoji": "🤫",
+      "title": "Confesiones",
+      "description": "Con sinceridad sobre el amor y las relaciones",
+      "brave": true
+    },
+    {
+      "id": "adate",
+      "emoji": "🍷",
+      "title": "Citas",
+      "description": "Primeras citas, perfectas y desastrosas"
+    },
+    {
+      "id": "aflirt",
+      "emoji": "😉",
+      "title": "Coqueteo",
+      "description": "Cumplidos, miradas y un poco de juego",
+      "brave": true
+    },
+    {
+      "id": "awho",
+      "emoji": "👆",
+      "title": "¿Quién?",
+      "description": "A la de tres, todo el grupo señala con el dedo"
+    },
+    {
+      "id": "aguess",
+      "emoji": "🔮",
+      "title": "Adivina",
+      "description": "Qué piensa otra persona sobre el amor"
+    },
+    {
+      "id": "adesire",
+      "emoji": "🔥",
+      "title": "Deseos",
+      "description": "Sueños, romance e intimidad",
+      "brave": true
+    },
+    {
+      "id": "abold",
+      "emoji": "🎲",
+      "title": "Sin miedo",
+      "description": "Para quienes más se atreven",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "ac-01",
+      "category": "aconfess",
+      "text": "¿Cuál ha sido tu cita más incómoda?"
+    },
+    {
+      "id": "ac-02",
+      "category": "aconfess",
+      "text": "¿Te ha pasado enamorarte de una amistad?"
+    },
+    {
+      "id": "ac-03",
+      "category": "aconfess",
+      "text": "¿Qué es lo que más te atrae de alguien a primera vista?"
+    },
+    {
+      "id": "ac-04",
+      "category": "aconfess",
+      "text": "¿Cuál es tu amor platónico más raro por una persona famosa?"
+    },
+    {
+      "id": "ac-05",
+      "category": "aconfess",
+      "text": "¿Cuándo fue la última vez que alguien coqueteó contigo y cómo fue?"
+    },
+    {
+      "id": "ac-06",
+      "category": "aconfess",
+      "text": "¿Qué frase para ligar funcionaría contigo?"
+    },
+    {
+      "id": "ac-07",
+      "category": "aconfess",
+      "text": "¿Qué es un «no» rotundo para ti en una relación?"
+    },
+    {
+      "id": "ac-08",
+      "category": "aconfess",
+      "text": "¿Qué mensaje enviado todavía te da vergüenza recordar?"
+    },
+    {
+      "id": "ac-09",
+      "category": "aconfess",
+      "text": "¿Crees en el amor a primera vista? ¿Por qué?"
+    },
+    {
+      "id": "ac-10",
+      "category": "aconfess",
+      "text": "¿Cuál es tu sueño más romántico?"
+    },
+    {
+      "id": "ac-11",
+      "category": "aconfess",
+      "text": "¿Qué te echa para atrás enseguida en una primera cita?"
+    },
+    {
+      "id": "ac-12",
+      "category": "aconfess",
+      "text": "¿Cuál ha sido tu mayor decepción amorosa? ¡Sin nombres!"
+    },
+    {
+      "id": "ac-13",
+      "category": "aconfess",
+      "text": "¿Qué haces para gustarle a alguien?"
+    },
+    {
+      "id": "ac-14",
+      "category": "aconfess",
+      "text": "¿De qué no hablas nunca en una primera cita?"
+    },
+    {
+      "id": "ac-15",
+      "category": "aconfess",
+      "text": "¿Te ha pasado sentir celos sin motivo?"
+    },
+    {
+      "id": "ac-16",
+      "category": "aconfess",
+      "text": "¿Qué es lo que más te atrae de una persona, aparte del físico?"
+    },
+    {
+      "id": "ac-17",
+      "category": "aconfess",
+      "text": "¿Qué historia de amor te parece la mejor?"
+    },
+    {
+      "id": "ac-18",
+      "category": "aconfess",
+      "text": "¿Cuál es la mentira más grande que has oído en una cita?"
+    },
+    {
+      "id": "ac-19",
+      "category": "aconfess",
+      "text": "¿Cuánto tiempo necesitas para darte cuenta de que alguien te gusta?"
+    },
+    {
+      "id": "ac-20",
+      "category": "aconfess",
+      "text": "¿Qué canción asocias con tu primer amor?"
+    },
+    {
+      "id": "ac-21",
+      "category": "aconfess",
+      "text": "¿Qué costumbre de una pareja te costaría más soportar?"
+    },
+    {
+      "id": "ac-22",
+      "category": "aconfess",
+      "text": "¿Qué es mejor en una relación: pasión o calma?"
+    },
+    {
+      "id": "ac-23",
+      "category": "aconfess",
+      "text": "¿Se puede perdonar una infidelidad? ¿Por qué?"
+    },
+    {
+      "id": "ac-24",
+      "category": "aconfess",
+      "text": "¿Cuál te parece el gesto más romántico?"
+    },
+    {
+      "id": "ac-25",
+      "category": "aconfess",
+      "text": "¿Qué confesión te gustaría oír?"
+    },
+    {
+      "id": "ac-26",
+      "category": "aconfess",
+      "text": "¿Cómo fue tu primer beso? ¡En pocas palabras!"
+    },
+    {
+      "id": "ac-27",
+      "category": "aconfess",
+      "text": "¿Qué es lo que más echas de menos en una relación ahora, o qué echabas de menos antes?"
+    },
+    {
+      "id": "ac-28",
+      "category": "aconfess",
+      "text": "¿Qué es lo más loco que harías por amor?"
+    },
+    {
+      "id": "ad-01",
+      "category": "adate",
+      "text": "¿Cómo debería ser la primera cita perfecta?"
+    },
+    {
+      "id": "ad-02",
+      "category": "adate",
+      "text": "¿Qué cita no olvidarás nunca, para bien o para mal?"
+    },
+    {
+      "id": "ad-03",
+      "category": "adate",
+      "text": "¿Quién debería pagar en una primera cita?"
+    },
+    {
+      "id": "ad-04",
+      "category": "adate",
+      "text": "Restaurante, cine o paseo: ¿qué es lo mejor para una cita?"
+    },
+    {
+      "id": "ad-05",
+      "category": "adate",
+      "text": "¿Cuál es el sitio más raro para una cita que te puedes imaginar?"
+    },
+    {
+      "id": "ad-06",
+      "category": "adate",
+      "text": "¿Qué te pones cuando quieres causar buena impresión?"
+    },
+    {
+      "id": "ad-07",
+      "category": "adate",
+      "text": "¿Cuántas citas debería haber antes del primer beso?"
+    },
+    {
+      "id": "ad-08",
+      "category": "adate",
+      "text": "¿Qué es lo que más nervios te da antes de una cita?"
+    },
+    {
+      "id": "ad-09",
+      "category": "adate",
+      "text": "¿Cuál es el mejor sitio para una cita en tu ciudad?"
+    },
+    {
+      "id": "ad-10",
+      "category": "adate",
+      "text": "¿Qué es lo peor que se puede decir en una cita?"
+    },
+    {
+      "id": "ad-11",
+      "category": "adate",
+      "text": "Las apps de citas: ¿a favor o en contra?"
+    },
+    {
+      "id": "ad-12",
+      "category": "adate",
+      "text": "¿Qué escribes en el primer mensaje?"
+    },
+    {
+      "id": "ad-13",
+      "category": "adate",
+      "text": "¿Qué cita prepararías para la persona de tus sueños?"
+    },
+    {
+      "id": "ad-14",
+      "category": "adate",
+      "text": "¿Qué importa más en una cita: la conversación o el ambiente?"
+    },
+    {
+      "id": "ad-15",
+      "category": "adate",
+      "text": "¿Se puede tener una cita con una expareja?"
+    },
+    {
+      "id": "ad-16",
+      "category": "adate",
+      "text": "¿Cuál fue la cita más larga de tu vida?"
+    },
+    {
+      "id": "ad-17",
+      "category": "adate",
+      "text": "¿Quién suele proponer la cita primero: tú o la otra persona?"
+    },
+    {
+      "id": "ad-18",
+      "category": "adate",
+      "text": "¿Cómo sabes que una cita ha salido bien?"
+    },
+    {
+      "id": "ad-19",
+      "category": "adate",
+      "text": "¿Cuál es tu línea roja en una primera cita?"
+    },
+    {
+      "id": "ad-20",
+      "category": "adate",
+      "text": "¿Qué haces si en una cita te aburres?"
+    },
+    {
+      "id": "ad-21",
+      "category": "adate",
+      "text": "¿Qué lugar te parece el más romántico del mundo?"
+    },
+    {
+      "id": "ad-22",
+      "category": "adate",
+      "text": "¿Qué es mejor: una cita sorpresa o una planeada al minuto?"
+    },
+    {
+      "id": "ad-23",
+      "category": "adate",
+      "text": "¿Cuánto hay que esperar después de una cita para escribir?"
+    },
+    {
+      "id": "ad-24",
+      "category": "adate",
+      "text": "¿Qué cita te gustaría repetir?"
+    },
+    {
+      "id": "ad-25",
+      "category": "adate",
+      "text": "¿Se puede hablar de exparejas en una primera cita?"
+    },
+    {
+      "id": "ad-26",
+      "category": "adate",
+      "text": "Bailar en una cita: ¿sí o no?"
+    },
+    {
+      "id": "ad-27",
+      "category": "adate",
+      "text": "¿Qué pedir en una primera cita para no pasar vergüenza?"
+    },
+    {
+      "id": "ad-28",
+      "category": "adate",
+      "text": "¿Una cita en casa o en un sitio público: qué es más romántico?"
+    },
+    {
+      "id": "ad-29",
+      "category": "adate",
+      "text": "¿Cómo sabes que quieres una segunda cita?"
+    },
+    {
+      "id": "af-01",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Dile un cumplido sincero a esta persona."
+    },
+    {
+      "id": "af-02",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Di una frase para ligar que seguro que no funcionaría."
+    },
+    {
+      "id": "af-03",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Muestra tu mirada más irresistible."
+    },
+    {
+      "id": "af-04",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Guíñale el ojo a alguien de modo que solo esa persona lo note."
+    },
+    {
+      "id": "af-05",
+      "category": "aflirt",
+      "text": "Describe el beso perfecto con tres palabras."
+    },
+    {
+      "id": "af-06",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Lee el pronóstico del tiempo con tu voz más seductora."
+    },
+    {
+      "id": "af-07",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Dile un cumplido a cada jugador que empiece por «Tienes los mejores…»"
+    },
+    {
+      "id": "af-08",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Muestra cómo coqueteas cuando alguien te gusta."
+    },
+    {
+      "id": "af-09",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Inventa el saludo más romántico para esta persona."
+    },
+    {
+      "id": "af-10",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Dile algo bonito a esta persona mirándola a los ojos durante 10 segundos."
+    },
+    {
+      "id": "af-11",
+      "category": "aflirt",
+      "text": "Descríbete como la cita perfecta en tres frases."
+    },
+    {
+      "id": "af-12",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Representen esta persona y tú una escena de conocerse en un bar. ¡Con humor!"
+    },
+    {
+      "id": "af-13",
+      "category": "aflirt",
+      "text": "¿Qué es lo que más te atrae del aspecto de la gente?"
+    },
+    {
+      "id": "af-14",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Baila una lenta con una pareja imaginaria durante 15 segundos."
+    },
+    {
+      "id": "af-15",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Inventa un mensaje de confesión de esos que se escriben a las dos de la madrugada y léelo en voz alta."
+    },
+    {
+      "id": "af-16",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Di «buenas noches» de modo que a todo el grupo se le suban los colores."
+    },
+    {
+      "id": "af-17",
+      "category": "aflirt",
+      "text": "¿Qué es lo más atractivo de ti: algo que tienes o un rasgo de tu carácter?"
+    },
+    {
+      "id": "af-18",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Haz tu mejor pose «seductora» para una foto. ¡Con humor!"
+    },
+    {
+      "id": "af-19",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Describe a esta persona como protagonista de una novela romántica. ¡Solo cumplidos!"
+    },
+    {
+      "id": "af-20",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Dile un cumplido a alguien con la voz de un locutor de radio nocturna."
+    },
+    {
+      "id": "af-21",
+      "category": "aflirt",
+      "text": "¿Cuál es tu arma más poderosa para coquetear?"
+    },
+    {
+      "id": "af-22",
+      "category": "aflirt",
+      "about": "any",
+      "type": "activity",
+      "text": "Si a esta persona no le importa, susúrrale un cumplido al oído."
+    },
+    {
+      "id": "af-23",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "¿Cómo declarar tus sentimientos con comida? ¡Muéstralo!"
+    },
+    {
+      "id": "af-24",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Tararea la canción que mejor va para coquetear."
+    },
+    {
+      "id": "af-25",
+      "category": "aflirt",
+      "type": "activity",
+      "about": "any",
+      "text": "Explica por qué a esta persona le queda mejor el rojo."
+    },
+    {
+      "id": "af-26",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Muestra cómo reaccionas cuando alguien que te gusta te escribe primero."
+    },
+    {
+      "id": "af-27",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Lanza el mejor beso volado de la noche."
+    },
+    {
+      "id": "af-28",
+      "category": "aflirt",
+      "text": "¿Cómo debería ser el primer mensaje perfecto de alguien que te gusta?"
+    },
+    {
+      "id": "af-29",
+      "category": "aflirt",
+      "type": "activity",
+      "text": "Muestra sin palabras cómo se ve una persona enamorada."
+    },
+    {
+      "id": "aw-01",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién coquetea mejor?"
+    },
+    {
+      "id": "aw-02",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de enamorarse en vacaciones?"
+    },
+    {
+      "id": "aw-03",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más alma romántica?"
+    },
+    {
+      "id": "aw-04",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién duda más tiempo antes de escribir primero?"
+    },
+    {
+      "id": "aw-05",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de casarse primero?"
+    },
+    {
+      "id": "aw-06",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién besa mejor, según la mayoría?"
+    },
+    {
+      "id": "aw-07",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién se enamora más a menudo?"
+    },
+    {
+      "id": "aw-08",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de ir a una cita a ciegas?"
+    },
+    {
+      "id": "aw-09",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién hace mejores cumplidos?"
+    },
+    {
+      "id": "aw-10",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién siente más celos?"
+    },
+    {
+      "id": "aw-11",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de tatuarse el nombre de su amor?"
+    },
+    {
+      "id": "aw-12",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién baila de forma más seductora?"
+    },
+    {
+      "id": "aw-13",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de escribirle a su ex a las tres de la madrugada?"
+    },
+    {
+      "id": "aw-14",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién siente más timidez en el amor?"
+    },
+    {
+      "id": "aw-15",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién se viste mejor para una cita?"
+    },
+    {
+      "id": "aw-16",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de declararse en público?"
+    },
+    {
+      "id": "aw-17",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién sabe más de relaciones?"
+    },
+    {
+      "id": "aw-18",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién da consejos amorosos más a menudo?"
+    },
+    {
+      "id": "aw-19",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de tener un amor secreto ahora mismo?"
+    },
+    {
+      "id": "aw-20",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién oculta mejor sus sentimientos?"
+    },
+    {
+      "id": "aw-21",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más pasión?"
+    },
+    {
+      "id": "aw-22",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de preparar una sorpresa romántica?"
+    },
+    {
+      "id": "aw-23",
+      "category": "awho",
+      "type": "who",
+      "text": "¿A quién se le suben los colores más rápido?"
+    },
+    {
+      "id": "aw-24",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de conocer al amor de su vida por internet?"
+    },
+    {
+      "id": "aw-25",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién nota mejor que a alguien le gusta alguien?"
+    },
+    {
+      "id": "aw-26",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de enamorarse de alguien del trabajo?"
+    },
+    {
+      "id": "aw-27",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más misterio en las relaciones?"
+    },
+    {
+      "id": "aw-28",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién escribe los mensajes más románticos?"
+    },
+    {
+      "id": "aw-29",
+      "category": "awho",
+      "type": "who",
+      "text": "¿Quién tiene más probabilidades de casarse en Las Vegas?"
+    },
+    {
+      "id": "ag-01",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué tipo de persona le gusta a esta persona?"
+    },
+    {
+      "id": "ag-02",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué le parece lo más romántico a esta persona?"
+    },
+    {
+      "id": "ag-03",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuántas citas necesita esta persona antes del primer beso?"
+    },
+    {
+      "id": "ag-04",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuál es la cita ideal de esta persona?"
+    },
+    {
+      "id": "ag-05",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué es lo que más le atrae a esta persona de los demás?"
+    },
+    {
+      "id": "ag-06",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué se pondrá esta persona para una cita importante?"
+    },
+    {
+      "id": "ag-07",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuál es la canción romántica favorita de esta persona?"
+    },
+    {
+      "id": "ag-08",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cree esta persona en el amor a primera vista?"
+    },
+    {
+      "id": "ag-09",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué no perdonaría nunca esta persona en una relación?"
+    },
+    {
+      "id": "ag-10",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué persona famosa es el amor platónico secreto de esta persona?"
+    },
+    {
+      "id": "ag-11",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué cumplido le haría más ilusión a esta persona?"
+    },
+    {
+      "id": "ag-12",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuántos celos siente esta persona, del 1 al 10?"
+    },
+    {
+      "id": "ag-13",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué elegirá esta persona: una cena romántica o una aventura?"
+    },
+    {
+      "id": "ag-14",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué frase para ligar le parece la peor a esta persona?"
+    },
+    {
+      "id": "ag-15",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué hace esta persona cuando alguien le gusta?"
+    },
+    {
+      "id": "ag-16",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuál es el mejor sitio para un beso, según esta persona?"
+    },
+    {
+      "id": "ag-17",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué regalo de San Valentín le parece el mejor a esta persona?"
+    },
+    {
+      "id": "ag-18",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cuántas veces se ha enamorado de verdad esta persona?"
+    },
+    {
+      "id": "ag-19",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué le echaría para atrás más rápido a esta persona en una cita?"
+    },
+    {
+      "id": "ag-20",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué palabra describe mejor a esta persona en una relación?"
+    },
+    {
+      "id": "ag-21",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Aceptaría esta persona una cita a ciegas?"
+    },
+    {
+      "id": "ag-22",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué película de amor vuelve a ver esta persona una y otra vez?"
+    },
+    {
+      "id": "ag-23",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué le parece lo más atractivo de los demás a esta persona?"
+    },
+    {
+      "id": "ag-24",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Quién debe dar el primer paso, según esta persona?"
+    },
+    {
+      "id": "ag-25",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué haría esta persona en una primera cita para causar buena impresión?"
+    },
+    {
+      "id": "ag-26",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué valora esta persona por encima de todo en una relación?"
+    },
+    {
+      "id": "ag-27",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Cómo reacciona esta persona a los cumplidos?"
+    },
+    {
+      "id": "ag-28",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Ha escrito alguna vez esta persona poemas para alguien a quien amaba?"
+    },
+    {
+      "id": "ag-29",
+      "category": "aguess",
+      "type": "guess",
+      "about": "any",
+      "text": "¿Qué cita le parecería un fracaso total a esta persona?"
+    },
+    {
+      "id": "ae-01",
+      "category": "adesire",
+      "text": "¿Qué deseo romántico tuyo todavía espera cumplirse?"
+    },
+    {
+      "id": "ae-02",
+      "category": "adesire",
+      "text": "¿Dónde te gustaría estar ahora mismo con la persona que amas?"
+    },
+    {
+      "id": "ae-03",
+      "category": "adesire",
+      "text": "¿Cuál es la noche más romántica que te puedes imaginar?"
+    },
+    {
+      "id": "ae-04",
+      "category": "adesire",
+      "text": "Si pudieras pasar un fin de semana con cualquier persona famosa, ¿con quién?"
+    },
+    {
+      "id": "ae-05",
+      "category": "adesire",
+      "text": "¿Qué te atrae más de una pareja: el carácter, la voz o la mirada?"
+    },
+    {
+      "id": "ae-06",
+      "category": "adesire",
+      "text": "¿Cuál es tu fantasía más atrevida sobre una escapada para dos?"
+    },
+    {
+      "id": "ae-07",
+      "category": "adesire",
+      "text": "¿Qué significa para ti la intimidad perfecta?"
+    },
+    {
+      "id": "ae-08",
+      "category": "adesire",
+      "text": "¿Qué aroma en una persona te gusta más?"
+    },
+    {
+      "id": "ae-09",
+      "category": "adesire",
+      "text": "¿Qué te gustaría oír más a menudo de la persona que amas?"
+    },
+    {
+      "id": "ae-10",
+      "category": "adesire",
+      "text": "¿Cuál es el mejor lugar del mundo para una luna de miel?"
+    },
+    {
+      "id": "ae-11",
+      "category": "adesire",
+      "text": "Si pudieras revivir un momento romántico, ¿cuál sería?"
+    },
+    {
+      "id": "ae-12",
+      "category": "adesire",
+      "text": "¿Qué te afecta más: las palabras o las caricias?"
+    },
+    {
+      "id": "ae-13",
+      "category": "adesire",
+      "text": "Si pudieras pasar una noche en cualquier ciudad del mundo con la persona que amas, ¿dónde sería?"
+    },
+    {
+      "id": "ae-14",
+      "category": "adesire",
+      "text": "¿Cuál es la mejor canción para bailar lento?"
+    },
+    {
+      "id": "ae-15",
+      "category": "adesire",
+      "text": "¿Qué sueñas con hacer al menos una vez con la persona que amas?"
+    },
+    {
+      "id": "ae-16",
+      "category": "adesire",
+      "text": "¿Qué detalle de una pareja puede derretirte al instante?"
+    },
+    {
+      "id": "ae-17",
+      "category": "adesire",
+      "text": "¿Qué abrazos son los mejores: los de la mañana, los de la noche o los inesperados?"
+    },
+    {
+      "id": "ae-18",
+      "category": "adesire",
+      "text": "¿Qué es más importante para ti en una relación: la pasión, la ternura o la risa?"
+    },
+    {
+      "id": "ae-19",
+      "category": "adesire",
+      "text": "¿Cuál es tu deseo secreto de cumpleaños?"
+    },
+    {
+      "id": "ae-20",
+      "category": "adesire",
+      "text": "¿Cómo debería ser la mañana perfecta después de una noche romántica?"
+    },
+    {
+      "id": "ae-21",
+      "category": "adesire",
+      "text": "Si pudieras recibir un regalo romántico, ¿cuál sería?"
+    },
+    {
+      "id": "ae-22",
+      "category": "adesire",
+      "text": "¿Qué te gustaría probar en una relación, pero todavía no te atreves?"
+    },
+    {
+      "id": "ae-23",
+      "category": "adesire",
+      "text": "¿Qué apodo de la persona que amas te gusta más?"
+    },
+    {
+      "id": "ae-24",
+      "category": "adesire",
+      "text": "¿Qué película de amor refleja mejor tus sueños?"
+    },
+    {
+      "id": "ae-25",
+      "category": "adesire",
+      "text": "¿Qué hace que un beso sea inolvidable?"
+    },
+    {
+      "id": "ae-26",
+      "category": "adesire",
+      "text": "¿Qué tradición romántica te gustaría tener en una relación?"
+    },
+    {
+      "id": "ae-27",
+      "category": "adesire",
+      "text": "Si durante un día fueras la persona más atractiva del mundo, ¿qué harías?"
+    },
+    {
+      "id": "ae-28",
+      "category": "adesire",
+      "text": "¿Qué te atrae más: el misterio o la sinceridad?"
+    },
+    {
+      "id": "ab-01",
+      "category": "abold",
+      "text": "Cuenta tu beso más incómodo."
+    },
+    {
+      "id": "ab-02",
+      "category": "abold",
+      "type": "activity",
+      "text": "Muestra en la palma de tu mano cómo era un beso a los dieciséis."
+    },
+    {
+      "id": "ab-03",
+      "category": "abold",
+      "text": "Repite el último cumplido que te hicieron."
+    },
+    {
+      "id": "ab-04",
+      "category": "abold",
+      "text": "¿La sonrisa de quién de este grupo te gusta más?"
+    },
+    {
+      "id": "ab-05",
+      "category": "abold",
+      "text": "Confiesa: ¿alguna vez te ha gustado alguien de este grupo?"
+    },
+    {
+      "id": "ab-06",
+      "category": "abold",
+      "about": "any",
+      "type": "activity",
+      "text": "Dile a esta persona un cumplido que le haga sonrojarse."
+    },
+    {
+      "id": "ab-07",
+      "category": "abold",
+      "type": "activity",
+      "text": "Baila durante 15 segundos tu baile más apasionado."
+    },
+    {
+      "id": "ab-08",
+      "category": "abold",
+      "text": "Cuenta la historia más picante que se pueda contar en este grupo."
+    },
+    {
+      "id": "ab-09",
+      "category": "abold",
+      "type": "activity",
+      "text": "Muestra tu mejor mirada de «ven aquí»."
+    },
+    {
+      "id": "ab-10",
+      "category": "abold",
+      "text": "¿Qué es lo más loco que te han escrito en una app de citas?"
+    },
+    {
+      "id": "ab-11",
+      "category": "abold",
+      "text": "Describe tu tipo con tres palabras, sin dudar."
+    },
+    {
+      "id": "ab-12",
+      "category": "abold",
+      "about": "any",
+      "text": "¿Qué fue lo primero en lo que te fijaste de esta persona cuando se conocieron?"
+    },
+    {
+      "id": "ab-13",
+      "category": "abold",
+      "type": "activity",
+      "text": "Representa la declaración de amor más romántica en 20 segundos."
+    },
+    {
+      "id": "ab-14",
+      "category": "abold",
+      "about": "any",
+      "type": "activity",
+      "text": "Si a esta persona no le importa, susúrrale tu mejor frase para ligar."
+    },
+    {
+      "id": "ab-15",
+      "category": "abold",
+      "text": "¿Cuál ha sido tu decisión romántica más atrevida?"
+    },
+    {
+      "id": "ab-16",
+      "category": "abold",
+      "type": "activity",
+      "text": "Dale un masaje de hombros de 30 segundos a quien del grupo acepte."
+    },
+    {
+      "id": "ab-17",
+      "category": "abold",
+      "text": "Cuenta una cita de la que querías escapar."
+    },
+    {
+      "id": "ab-18",
+      "category": "abold",
+      "text": "¿Cuántas citas necesitas para enamorarte?"
+    },
+    {
+      "id": "ab-19",
+      "category": "abold",
+      "type": "activity",
+      "text": "Muestra cómo declaras tu amor cuando te da muchísima vergüenza."
+    },
+    {
+      "id": "ab-20",
+      "category": "abold",
+      "text": "Nombra tres cosas que te atraen, rápido y sin pensar."
+    },
+    {
+      "id": "ab-21",
+      "category": "abold",
+      "text": "¿Cómo te comportas cuando sientes celos?"
+    },
+    {
+      "id": "ab-22",
+      "category": "abold",
+      "type": "activity",
+      "about": "any",
+      "text": "En broma, planea la cita perfecta para ti y esta persona."
+    },
+    {
+      "id": "ab-23",
+      "category": "abold",
+      "text": "¿Qué es lo más atrevido que harías por una apuesta?"
+    },
+    {
+      "id": "ab-24",
+      "category": "abold",
+      "type": "activity",
+      "text": "Di «me gustas» de cinco maneras distintas."
+    },
+    {
+      "id": "ab-25",
+      "category": "abold",
+      "text": "¿Por qué persona famosa sentiste el mayor flechazo?"
+    },
+    {
+      "id": "ab-26",
+      "category": "abold",
+      "type": "activity",
+      "text": "Muestra cómo te arreglas el pelo cuando alguien te gusta."
+    },
+    {
+      "id": "ab-27",
+      "category": "abold",
+      "text": "Cuenta la historia más romántica que hayas presenciado."
+    },
+    {
+      "id": "ab-28",
+      "category": "abold",
+      "type": "activity",
+      "text": "Haz un brindis por el amor: corto y con chispa."
+    }
+  ]
+}

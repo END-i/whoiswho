@@ -635,6 +635,7 @@ test('--lang: українська за замовчуванням, російс
   assert.match(GEMINI_STYLES.ru, /весело/);
   assert.ok(!/[іїєґ]/.test(GEMINI_STYLES.ru), 'стиль для російської — російською');
   assert.ok(!/[а-яіїєґ]/i.test(GEMINI_STYLES.en), 'стиль для англійської — англійською');
+  assert.match(GEMINI_STYLES.es, /alegre/, 'стиль для іспанської — іспанською');
 });
 
 test('geminiBatch: великий список — кількома пакетами по chunk; відповідь, що не прочиталася, — помилка, а не тиша', async () => {
