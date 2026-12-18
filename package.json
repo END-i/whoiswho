@@ -12,7 +12,7 @@
     "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/lib/**\" --test-coverage-include=\"scripts/audio-lib.mjs\" --test-coverage-include=\"scripts/vite-audio-plugin.mjs\" --test-coverage-include=\"scripts/app-build.mjs\" --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 \"tests/**/*.test.js\"",
     "test:e2e": "playwright test",
     "test:e2e:app": "playwright test --config playwright.app.config.js",
-    "store:shots": "node scripts/store-shots.mjs",
+    "store:shots": "npm run build:app && node scripts/store-shots.mjs",
     "test:all": "npm run test:coverage && npm run test:e2e",
     "audio": "node scripts/generate-audio.mjs",
     "icons": "node scripts/make-icons.mjs",

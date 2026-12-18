@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
 import { TARGETS, BANNER, SHOTS, frameHtml, bannerHtml } from '../scripts/store-shots.mjs';
+import { EXCLUDED_PACKS } from '../scripts/app-build.mjs';
 
 test('скриншоти магазинів: iPhone 6,9″ — рівно 1320 × 2868, як просить App Store', () => {
   const iphone = TARGETS.find((t) => t.id === 'iphone');
@@ -44,4 +46,14 @@ test('рамка й банер: підпис рядками, картинки н
   const banner = bannerHtml(['a.png', 'b.png', 'c.png']);
   assert.equal(banner.match(/<img /g).length, 3);
   assert.match(banner, /width: 1024px; height: 500px/);
+});
+
+test('підпис «Понад N питань» — правда для застосунку (без наборів, яких у ньому немає)', () => {
+  const dir = new URL('../src/data/packs/', import.meta.url);
+  const inApp = readdirSync(dir).filter((f) => f.endsWith('.json') && !EXCLUDED_PACKS.includes(f.replace('.json', '')))
+    .reduce((n, f) => n + JSON.parse(readFileSync(new URL(f, dir))).questions.length, 0);
+  const claims = SHOTS.map((s) => s.caption.match(/Понад (\d+) питань/)).filter(Boolean);
+  assert.equal(claims.length, 1);
+  assert.ok(+claims[0][1] <= inApp, `${claims[0][1]} > ${inApp}`);
+  assert.ok(+claims[0][1] > inApp - 100, 'число давно застаріло'); // 904 питання з 18+ дали б «понад 900»
 });

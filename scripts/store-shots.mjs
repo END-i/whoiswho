@@ -1,12 +1,14 @@
 // Скриншоти для Google Play та App Store: гра зі збірки застосунку (mobile/www), зіграна по-справжньому,
-// у рамці з підписом. Спершу npm run build:app, потім npm run store:shots → store-shots/ (не в репозиторії).
-import { mkdirSync, writeFileSync } from 'node:fs';
+// у рамці з підписом. npm run store:shots (сам збирає застосунок) → store-shots/ (не в репозиторії):
+// у теці лише те, що завантажувати в магазини; кадри гри без рамки — у store-shots/raw/.
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = new URL('../', import.meta.url);
 const GAME = new URL('mobile/www/index.html', ROOT).href;
 const FONTS = new URL('public/fonts/', ROOT).href;
 const OUT = fileURLToPath(new URL('store-shots/', ROOT));
+const RAW = `${OUT}raw/`;
 
 /**
  * Куди й якого розміру. iPhone 6,9″ — 1320 × 2868 (App Store приймає його для всіх iPhone);
@@ -24,10 +26,10 @@ export const BANNER = { width: 1024, height: 500 };
 /** Що на кожному скриншоті; підпис — до двох коротких рядків (\n — де ламати). */
 export const SHOTS = [
   { id: '1-start', caption: 'Гра, щоб дізнатися\nодне про одного більше' },
-  { id: '2-categories', caption: 'Понад 700 питань\nдля родини, пар і друзів' },
+  { id: '2-categories', caption: 'Понад 700 питань\nдля родини, пар і друзів' }, // число звіряє тест із наборами застосунку
   { id: '3-card', caption: 'Тягни картку\nй передавай телефон' },
   { id: '4-photo', caption: 'Фото гравців\nз короною чи вусами' },
-  { id: '5-summary', caption: 'Бали, п\'єдестал\nта історія ігор' },
+  { id: '5-summary', caption: 'Бали й п\'єдестал\nпісля кожної гри' },
 ];
 
 const PLAYERS = [['Оля', 'Корона'], ['Тарас', 'Вуса'], ['Мама', 'Котик'], ['Тато', 'Пірат']];
@@ -78,7 +80,11 @@ async function playAndShoot(browserType, target) {
   });
   const page = await context.newPage();
   const shots = {};
-  const shoot = async (id) => { await page.waitForTimeout(400); shots[id] = await page.screenshot(); };
+  const shoot = async (id) => {
+    await page.evaluate(() => document.fonts.ready); // інакше підписи кнопок системним шрифтом
+    await page.waitForTimeout(400);
+    shots[id] = await page.screenshot();
+  };
   await page.goto(GAME);
   await page.getByRole('heading', { name: 'Хто є хто' }).waitFor();
 
@@ -126,30 +132,32 @@ async function playAndShoot(browserType, target) {
 
 async function main() {
   const pw = await import('@playwright/test');
-  mkdirSync(OUT, { recursive: true });
+  // старі файли геть: інакше, коли скриншотів стане менше, зайвий з минулого разу потрапить у магазин
+  rmSync(OUT, { recursive: true, force: true });
+  mkdirSync(RAW, { recursive: true });
   const raw = {};
   for (const target of TARGETS) {
     raw[target.id] = await playAndShoot(pw[target.browser], target);
     for (const shot of SHOTS) {
-      writeFileSync(`${OUT}raw-${target.id}-${shot.id}.png`, raw[target.id][shot.id]);
+      writeFileSync(`${RAW}${target.id}-${shot.id}.png`, raw[target.id][shot.id]);
     }
   }
   const browser = await pw.chromium.launch();
   const page = await browser.newPage();
-  const url = (file) => pathToFileURL(OUT + file).href;
+  const url = (file) => pathToFileURL(RAW + file).href;
   for (const target of TARGETS) {
     await page.setViewportSize(target.size);
     for (const [k, shot] of SHOTS.entries()) {
-      const html = `${OUT}frame.html`;
-      writeFileSync(html, frameHtml({ caption: shot.caption, image: url(`raw-${target.id}-${shot.id}.png`), size: target.size }));
+      const html = `${RAW}frame.html`;
+      writeFileSync(html, frameHtml({ caption: shot.caption, image: url(`${target.id}-${shot.id}.png`), size: target.size }));
       await page.goto(pathToFileURL(html).href);
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({ path: `${OUT}${target.id}-${k + 1}.png` });
     }
   }
   await page.setViewportSize(BANNER);
-  writeFileSync(`${OUT}frame.html`, bannerHtml(['raw-android-3-card.png', 'raw-android-2-categories.png', 'raw-android-5-summary.png'].map(url)));
-  await page.goto(pathToFileURL(`${OUT}frame.html`).href);
+  writeFileSync(`${RAW}frame.html`, bannerHtml(['android-3-card.png', 'android-2-categories.png', 'android-5-summary.png'].map(url)));
+  await page.goto(pathToFileURL(`${RAW}frame.html`).href);
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: `${OUT}google-banner.png` });
   await browser.close();
