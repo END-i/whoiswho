@@ -47,7 +47,11 @@ appId: com.endi.whoiswho
 - extendedWaitUntil:
     visible: "Вгадано"
     timeout: 120000
-- tapOn: "Вгадано"
+# картка ще виїжджає: без цього дотик ішов за місцем кнопки до кінця руху й влучав у текст питання (iPhone, 18.12)
+- waitForAnimationToEnd
+- tapOn:
+    text: "Вгадано"
+    retryTapIfNoChange: true
 - assertVisible: "Вибери категорію"
 # «Назад» (лише Android): закриває меню, а не застосунок
 - runFlow:
