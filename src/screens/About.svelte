@@ -1,13 +1,14 @@
 <script>
   import { t, i18n } from '../lib/lang.svelte.js';
   import { formatVersion, parseChangelog } from '../lib/version.js';
-  import changelog from '../../CHANGELOG.md?raw';
-  import changelogRu from '../../CHANGELOG.ru.md?raw';
+  // «Що нового» мовою гри: CHANGELOG.md — українською, CHANGELOG.<мова>.md — іншими мовами
+  const CHANGELOGS = Object.fromEntries(Object.entries(import.meta.glob('../../CHANGELOG*.md', { query: '?raw', import: 'default', eager: true }))
+    .map(([f, text]) => [f.match(/CHANGELOG\.(\w+)\.md$/)?.[1] || 'uk', text]));
 
   // inApp — у застосунку: оновлення приходять з магазину, звітів про помилки немає
   let { inApp = false, onback } = $props();
   const version = formatVersion({ version: __APP_VERSION__, date: __BUILD_DATE__, commit: __COMMIT__ });
-  const news = $derived(parseChangelog(i18n.lang === 'ru' ? changelogRu : changelog).slice(0, 2));
+  const news = $derived(parseChangelog(CHANGELOGS[i18n.lang] || CHANGELOGS.uk).slice(0, 2));
   let checking = $state(false);
   let checked = $state('');
   async function check() {

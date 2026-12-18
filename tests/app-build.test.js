@@ -5,16 +5,16 @@ import { excludePacks, eagerPacks, excludedAudio, fileHtml, inlineFonts } from '
 
 const src = (f) => readFileSync(new URL(`../src/${f}`, import.meta.url), 'utf8');
 
-test('18+ не потрапляє в застосунок: набір вилучено з обох мов; якщо код підключення змінився — збірка падає', () => {
+test('18+ не потрапляє в застосунок: набір вилучено з усіх мов; якщо код підключення змінився — збірка падає', () => {
   assert.match(excludePacks(src('App.svelte'), './data/packs'), /\['\.\/data\/packs\/\*\.json', '!\.\/data\/packs\/adults\.json'\]/);
-  assert.match(excludePacks(src('ru-packs.js'), './data/packs/ru'), /'!\.\/data\/packs\/ru\/adults\.json'/);
+  assert.match(excludePacks(src('lang-packs.js'), './data/packs/*'), /'!\.\/data\/packs\/\*\/adults\.json'/);
   assert.throws(() => excludePacks('import x', './data/packs'), /не знайдено/);
   assert.deepEqual([...excludedAudio([{ questions: [{ id: 'ac-01' }] }])], ['ac-01', 'ac-01-answer']);
 });
 
-test('російські набори в застосунку — без import()', () => {
-  assert.match(eagerPacks(src('ru-packs.js')), /eager: true/);
-  assert.throws(() => eagerPacks('const x = 1'), /ru-packs/);
+test('набори інших мов у застосунку — без import()', () => {
+  assert.match(eagerPacks(src('lang-packs.js')), /eager: true/);
+  assert.throws(() => eagerPacks('const x = 1'), /lang-packs/);
 });
 
 test('index.html для file://: звичайний скрипт, без crossorigin і preload', () => {

@@ -26,9 +26,9 @@
   import { createAudioLoader } from './lib/audioloader.js';
   import { playSfx } from './lib/sfx.js';
   import { t, setLang } from './lib/lang.svelte.js';
-  import { cleanLang } from './lib/i18n.js';
+  import { cleanLang, LANGS } from './lib/i18n.js';
   import { cleanDesign } from './lib/designs.js';
-  import { loadRuFiles } from './ru-packs.js';
+  import { loadLangFiles } from './lang-packs.js';
   import { createShell, backAction } from './lib/shell.js';
 
   const shell = createShell(); // у застосунку — міст до нативної оболонки, на сайті null
@@ -36,16 +36,16 @@
   const ask = async (text) => (shell ? shell.confirm(text, { yes: t('common.yes'), no: t('common.cancel') }) : confirm(text));
 
   // Набори питань читаються один раз під час старту: кожен файл у src/data/packs — окремий набір,
-  // у src/data/packs/ru — той самий набір російською (ті самі id); немає перекладу — українською.
+  // у src/data/packs/<мова> — той самий набір іншою мовою (ті самі id); немає перекладу — українською.
   const byName = (files) => Object.fromEntries(Object.entries(files).map(([f, d]) => [f.split('/').pop(), d]));
   const ukFiles = byName(import.meta.glob('./data/packs/*.json', { eager: true, import: 'default' }));
-  // російські — окремим шматком (src/ru-packs.js): main.js підвантажує їх до старту, якщо мова вже російська
-  let { preloadedRu = null } = $props();
-  // svelte-ignore state_referenced_locally — потрібне саме початкове значення, далі ruFiles живе своїм життям
-  let ruFiles = $state.raw(preloadedRu);
+  // інші мови — окремими шматками (src/lang-packs.js): main.js підвантажує мову гри до старту ({ lang, files })
+  let { preloaded = null } = $props();
+  // svelte-ignore state_referenced_locally — потрібне саме початкове значення, далі langFiles живе своїм життям
+  let langFiles = $state.raw(preloaded ? { [preloaded.lang]: preloaded.files } : {}); // мова → файли наборів
   const LOADED = { uk: loadPacks(ukFiles) };
-  const ruLoaded = $derived(ruFiles ? loadPacks({ ...ukFiles, ...ruFiles }) : null);
-  const errors = $derived([...new Set([...LOADED.uk.errors, ...(ruLoaded?.errors || [])])]);
+  const langLoaded = $derived(Object.fromEntries(Object.entries(langFiles).map(([l, f]) => [l, loadPacks({ ...ukFiles, ...f })])));
+  const errors = $derived([...new Set([...LOADED.uk.errors, ...Object.values(langLoaded).flatMap((l) => l.errors)])]);
   const packOrder = LOADED.uk.order;
   const packOf = (id) => (LOADED.uk.packs[id] ? id : 'family');
 
@@ -80,9 +80,15 @@
   setLang(cleanLang(saved.settings?.lang));
   $effect(() => setLang(settings.lang));
   // набори мовою інтерфейсу; id і порядок однакові для всіх мов
-  // поки російські вантажаться (мить після перемикання) — українські
-  const packs = $derived((settings.lang === 'ru' && ruLoaded ? ruLoaded : LOADED.uk).packs);
-  $effect(() => { if (settings.lang === 'ru' && !ruFiles) loadRuFiles().then((f) => (ruFiles = f)); });
+  // поки інша мова вантажиться (мить після перемикання) — українські
+  const packs = $derived((langLoaded[settings.lang] || LOADED.uk).packs);
+  const loading = new Set(); // мови, що вже вантажаться: не просимо двічі
+  $effect(() => {
+    const lang = settings.lang;
+    if (lang === 'uk' || langFiles[lang] || loading.has(lang)) return;
+    loading.add(lang);
+    loadLangFiles(lang).then((f) => (langFiles = { ...langFiles, [lang]: f }), () => {}).finally(() => loading.delete(lang));
+  });
   let rulesSeen = $state(saved.rulesSeen === true ? ['family'] : Array.isArray(saved.rulesSeen) ? saved.rulesSeen : []);
   let lastDeck = $state(saved.lastDeck || null); // колода минулої гри — щоб номери не повторювались
   let names = $state(saved.names || {});          // id → ім'я всіх, хто будь-коли грав
@@ -125,7 +131,7 @@
 
   // ---------- озвучка ----------
   // id питань із записаною озвучкою — окремо для кожної мови
-  const audioByLang = { uk: new Set(audioList.uk || []), ru: new Set(audioList.ru || []) };
+  const audioByLang = Object.fromEntries(LANGS.map((l) => [l, new Set(audioList[l] || [])]));
   const audioIds = $derived(audioByLang[settings.lang]);
   const synth = globalThis.speechSynthesis;
   let voices = $state.raw([]);

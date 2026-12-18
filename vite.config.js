@@ -3,12 +3,16 @@ import { svelte } from '@sveltejs/vite-plugin-svelte';
 import { VitePWA } from 'vite-plugin-pwa';
 import { audioIdsPlugin } from './scripts/vite-audio-plugin.mjs';
 import { versionInfo } from './scripts/version-info.mjs';
+import { LANGS } from './src/lib/i18n.js';
+
+// e2e підміняє список озвучки: E2E_AUDIO_IDS — українська, E2E_AUDIO_IDS_RU — російська тощо
+const fakeAudio = Object.fromEntries(LANGS.map((l) => [l, process.env[l === 'uk' ? 'E2E_AUDIO_IDS' : `E2E_AUDIO_IDS_${l.toUpperCase()}`]]));
 
 export default defineConfig({
   define: versionInfo(),
   plugins: [
     svelte(),
-    audioIdsPlugin(new URL('./public/audio', import.meta.url).pathname, undefined, { uk: process.env.E2E_AUDIO_IDS, ru: process.env.E2E_AUDIO_IDS_RU }),
+    audioIdsPlugin(new URL('./public/audio', import.meta.url).pathname, undefined, fakeAudio),
     VitePWA({
       registerType: 'prompt', // нова версія — повідомлення «Оновити»; збережена гра в localStorage не губиться
       injectRegister: false,      // реєструємо самі в main.js

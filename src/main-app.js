@@ -2,10 +2,11 @@
 // без звітів про помилки — застосунок нічого не надсилає в інтернет.
 import { mount } from 'svelte';
 import App from './App.svelte';
-import { loadRuFiles } from './ru-packs.js';
+import { loadLangFiles } from './lang-packs.js';
+import { cleanLang } from './lib/i18n.js';
 
-const start = (preloadedRu = null) => mount(App, { target: document.getElementById('app'), props: { preloadedRu } });
-let ru = false;
-try { ru = JSON.parse(localStorage.getItem('whoiswho.v2'))?.settings?.lang === 'ru'; } catch { /* без збереження — українська */ }
-if (ru) loadRuFiles().then(start, () => start());
+const start = (preloaded = null) => mount(App, { target: document.getElementById('app'), props: { preloaded } });
+let lang = 'uk';
+try { lang = cleanLang(JSON.parse(localStorage.getItem('whoiswho.v2'))?.settings?.lang); } catch { /* без збереження — українська */ }
+if (lang !== 'uk') loadLangFiles(lang).then((files) => start({ lang, files }), () => start());
 else start();

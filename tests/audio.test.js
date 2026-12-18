@@ -657,3 +657,11 @@ test('geminiBatch: великий список — кількома пакета
     : { ok: true, status: 200, json: async () => { throw new RangeError('Invalid string length'); } });
   await assert.rejects(geminiBatch([{ id: 'a', text: 'x' }], { key: 'K', fetch: broken, writeFile() {}, outFile: (id) => id, sleep: async () => {} }), /не прочиталася/);
 });
+
+test('vite-плагін: кожна мова — своя тека public/audio/<мова>', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'audio-'));
+  mkdirSync(join(dir, 'en')); wf(join(dir, 'en', 'gs-01.mp3'), 'ab');
+  const p = audioIdsPlugin(dir, undefined, {}, ['uk', 'en']);
+  assert.equal(p.load(p.resolveId(VIRTUAL_ID)), 'export default {"uk":[],"en":["gs-01"],"start":{"uk":{},"en":{}},"size":{"uk":{},"en":{"gs-01":2}}};');
+  rmSync(dir, { recursive: true });
+});

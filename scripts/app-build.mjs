@@ -11,10 +11,10 @@ export function excludePacks(code, dir, excluded = EXCLUDED_PACKS) {
   return code.replace(all, `[${[all, ...excluded.map((p) => `'!${dir}/${p}.json'`)].join(', ')}]`);
 }
 
-/** Російські набори — одразу в збірці, а не динамічним import(): у звичайному (не модульному) скрипті його немає. */
+/** Набори інших мов — одразу в збірці, а не динамічним import(): у звичайному (не модульному) скрипті його немає. */
 export function eagerPacks(code) {
   const out = code.replace("{ import: 'default' }", "{ import: 'default', eager: true }").replace('await load()', 'load');
-  if (!out.includes('eager: true') || out.includes('load()')) throw new Error('app-build: ru-packs.js змінився — онови eagerPacks');
+  if (!out.includes('eager: true') || out.includes('load()')) throw new Error('app-build: lang-packs.js змінився — онови eagerPacks');
   return out;
 }
 

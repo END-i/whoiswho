@@ -3,17 +3,19 @@ import assert from 'node:assert/strict';
 import { translate, paramsOf, cleanLang, LANGS, LANG_NAMES, LOCALES } from '../src/lib/i18n.js';
 import { TYPES, ROLES } from '../src/lib/questions.js';
 import { TEMPLATES } from '../src/lib/templates.js';
-import uk from '../src/i18n/uk.js';
-import ru from '../src/i18n/ru.js';
+import { DICTS } from './dicts.js';
+import { langFiles } from './packs.js';
 
-const DICTS = { uk, ru };
+const { uk } = DICTS;
+// множина: українська й російська — три форми (1, 2–4, 5+), решта — дві (1, інше)
+const FORMS = { uk: 3, ru: 3 };
 
-test('словники: однакові ключі, однакові параметри, множина — три форми, порожніх немає', () => {
-  assert.deepEqual(Object.keys(ru).sort(), Object.keys(uk).sort());
+test('словники: однакові ключі, однакові параметри, множина — три чи дві форми, порожніх немає', () => {
   for (const [lang, d] of Object.entries(DICTS)) {
+    assert.deepEqual(Object.keys(d).sort(), Object.keys(uk).sort(), `${lang}: ключі як в uk`);
     for (const [k, v] of Object.entries(d)) {
       if (Array.isArray(v)) {
-        assert.equal(v.length, 3, `${lang} ${k}: три форми множини`);
+        assert.equal(v.length, FORMS[lang] || 2, `${lang} ${k}: форми множини`);
         assert.equal(Array.isArray(uk[k]), true, `${k}: множина в обох мовах`);
       } else assert.equal(typeof v, 'string', `${lang} ${k}`);
       assert.ok((Array.isArray(v) ? v : [v]).every((x) => x.trim()), `${lang} ${k}: порожньо`);
@@ -50,14 +52,13 @@ test('cleanLang: лише відомі мови, інакше українськ
 
 // Власник 23.11: гра не знає роду гравця й не відмінює імена — тексти мають читатися з будь-яким ім'ям.
 test('словники й правила наборів: без роду й відмінків для імені гравця', async () => {
-  const { readFileSync } = await import('node:fs');
-  const packRules = (lang) => ['family', 'friends', 'couples', 'adults']
-    .flatMap((p) => JSON.parse(readFileSync(new URL(`../src/data/packs/${lang === 'ru' ? 'ru/' : ''}${p}.json`, import.meta.url))).meta.rules);
+  const packRules = (lang) => Object.values(langFiles[lang] || {}).flatMap((p) => p.meta.rules);
   const RULES = {
     uk: { prep: /(для|про|від|до|у|в|з|біля|Прогноз|Прибрати) \{(name|who)\}/, pron: /(^|[^а-яіїєґ'])(його|її|йому|їй|нього|неї)([^а-яіїєґ']|$)/i, past: /(^|[^а-яіїєґ'])(Вгадав|Вгадала|Відповів|Відповіла)([^а-яіїєґ']|$)/ }, // \b не бачить кирилиці
     ru: { prep: /(для|о|от|до|у|с|Прогноз|Убрать) \{(name|who)\}/, pron: /(^|[^а-яё])(его|её|ее|ему|ей)([^а-яё]|$)/i, past: /(^|[^а-яё])(Угадал|Угадала|Ответил|Ответила)([^а-яё]|$)/ },
   };
   for (const [lang, d] of Object.entries(DICTS)) {
+    assert.ok(RULES[lang] && GENDERED[lang], `${lang}: опиши, як у цій мові виглядає рід і відмінок (RULES, GENDERED)`);
     const texts = [...Object.entries(d).flatMap(([k, v]) => (Array.isArray(v) ? v : [v]).map((x) => [k, x])), ...packRules(lang).map((x) => ['rules', x])];
     for (const [k, v] of texts) {
       assert.doesNotMatch(v, RULES[lang].prep, `${lang} ${k}: ім'я після прийменника треба відмінювати`);
@@ -81,10 +82,9 @@ const PLAYER = {
 };
 
 test('описи наборів і категорій: без роду гравця', async () => {
-  const { readFileSync } = await import('node:fs');
-  for (const lang of ['uk', 'ru']) {
-    for (const p of ['family', 'friends', 'couples', 'adults']) {
-      const d = JSON.parse(readFileSync(new URL(`../src/data/packs/${lang === 'ru' ? 'ru/' : ''}${p}.json`, import.meta.url)));
+  for (const lang of Object.keys(DICTS)) {
+    assert.ok(PLAYER[lang], `${lang}: опиши PLAYER`);
+    for (const [p, d] of Object.entries(langFiles[lang])) {
       const texts = [['pack', d.meta.pack.description], ...d.meta.rules.map((r) => ['rules', r]), ...d.categories.map((c) => [c.id, c.description])];
       assert.ok(texts.length > 2 && texts.every(([, v]) => typeof v === 'string' && v), `${lang} ${p}: є тексти`);
       for (const [k, v] of texts) {

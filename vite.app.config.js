@@ -5,6 +5,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte';
 import { audioIdsPlugin } from './scripts/vite-audio-plugin.mjs';
 import { EXCLUDED_PACKS, eagerPacks, excludePacks, excludedAudio, fileHtml, inlineFonts } from './scripts/app-build.mjs';
 import { versionInfo } from './scripts/version-info.mjs';
+import { LANGS } from './src/lib/i18n.js';
 
 const at = (p) => new URL(p, import.meta.url);
 const OUT = at('./mobile/www/').pathname;
@@ -14,7 +15,7 @@ const appPlugin = () => ({
   enforce: 'pre',
   transform(code, id) {
     if (id.endsWith('/src/App.svelte')) return excludePacks(code, './data/packs');
-    if (id.endsWith('/src/ru-packs.js')) return eagerPacks(excludePacks(code, './data/packs/ru'));
+    if (id.endsWith('/src/lang-packs.js')) return eagerPacks(excludePacks(code, './data/packs/*'));
   },
   transformIndexHtml: { order: 'pre', handler: (html) => html.replace('/src/main.js', '/src/main-app.js') },
   closeBundle() {
@@ -29,7 +30,7 @@ const appPlugin = () => ({
     cpSync(at('./public/icons/icon-192.png'), `${OUT}icons/icon-192.png`);
     // уся озвучка — в застосунку, крім наборів, яких тут немає
     const skip = excludedAudio(EXCLUDED_PACKS.map((p) => JSON.parse(readFileSync(at(`./src/data/packs/${p}.json`), 'utf8'))));
-    for (const lang of ['', 'ru/']) {
+    for (const lang of LANGS.map((l) => (l === 'uk' ? '' : `${l}/`))) {
       const from = at(`./public/audio/${lang}`);
       if (!existsSync(from)) continue;
       mkdirSync(`${OUT}audio/${lang}`, { recursive: true });
