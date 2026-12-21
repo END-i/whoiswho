@@ -1,5 +1,9 @@
 # Was ist neu
 
+## 1.19.0 — 21.12.2026
+
+- Das Spiel auf Portugiesisch (Brasilien): die Oberfläche, alle Fragen und die Regeln. Eine portugiesische Stimme gibt es noch nicht.
+
 ## 1.18.0 — 21.12.2026
 
 - Das Spiel auf Französisch: die Oberfläche, alle Fragen und die Regeln. Eine französische Stimme gibt es noch nicht.

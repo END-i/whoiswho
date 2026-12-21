@@ -1,5 +1,9 @@
 # Novedades
 
+## 1.19.0 — 21.12.2026
+
+- El juego en portugués (Brasil): la interfaz, todas las preguntas y las reglas. Todavía no hay voz en portugués.
+
 ## 1.18.0 — 21.12.2026
 
 - El juego en francés: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en francés.

@@ -233,6 +233,7 @@ export const GEMINI_STYLES = {
   uk: GEMINI_STYLE,
   ru: 'тепло и весело, как ведущий семейной игры для детей, чётко и не спеша',
   en: 'warm and cheerful, like the host of a family game for kids, clear and unhurried',
+  pt: 'caloroso e alegre, como quem apresenta um jogo em família para crianças, claro e sem pressa',
   fr: 'chaleureux et joyeux, comme pour un jeu en famille avec des enfants, clair et sans se presser',
   de: 'warm und fröhlich, wie bei einem Familienspiel für Kinder, deutlich und ohne Eile',
   bg: 'топло и весело, като водещ на семейна игра за деца, ясно и без бързане',

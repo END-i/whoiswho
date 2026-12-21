@@ -64,6 +64,8 @@ test('словники й правила наборів: без роду й ві
     de: { prep: null, past: null, pron: /(?<!\p{L})(er|ihn|ihm|sein|seine|seinen|seinem|seiner)(?!\p{L})/iu },
     // французька: імена не відмінюються; рід мають займенники, а прикметники й дієприкметники — у GENDERED
     fr: { prep: null, past: null, pron: /(?<!\p{L})(il|elle|lui)(?!\p{L})/iu },
+    // португальська (Бразилія): імена не відмінюються, минулий час роду не має; рід мають займенники, прикметники — у GENDERED
+    pt: { prep: null, past: null, pron: /(?<!\p{L})(ele|ela|dele|dela|nele|nela)(?!\p{L})/iu },
     // болгарська без відмінків, але минулий час і займенники мають рід
     bg: { prep: null, past: /(?<!\p{L})(позна|отговори|направи)(л|ла)(?!\p{L})/iu, pron: /(?<!\p{L})(той|тя|него|нея|му|ѝ|негов|нейн)(?!\p{L})/iu },
   };
@@ -86,6 +88,7 @@ const GENDERED = {
   en: /\b(he|she|him|her|his|hers|himself|herself)\b/i,
   de: /(?<!\p{L})(Spielerin|der Spieler|die Spielerin|Gewinnerin|Partnerin|der Partner)(?!\p{L})/iu,
   fr: /(?<!\p{L})(prêt|prête|seul|seule|content|contente|fier|fière|heureux|heureuse|amoureux|amoureuse|le joueur|la joueuse|gagnant|gagnante)(?!\p{L})/iu,
+  pt: /(?<!\p{L})(obrigad[oa]|sozinh[oa]|pront[oa]|cansad[oa]|orgulhos[oa]|junt[oa]s|apaixonad[oa]|vencedora?|o jogador|a jogadora|o participante|a participante)(?!\p{L})/iu,
   bg: /(?<!\p{L})(сам|сама|готов|готова|излезе от играта като|съсед|съседка|истинския теб|истинската теб)(?!\p{L})/iu,
   es: /(?<!\p{L})(orgullos[oa]s?|cansad[oa]s?|nosotr[oa]s|ganadora?|el jugador|la jugadora)(?!\p{L})/iu,
 };
@@ -97,6 +100,7 @@ const PLAYER = {
   en: /\b(he|she|him|his|player|friend)\b/i,
   de: /(?<!\p{L})(er|sie|ihn|ihm|Spieler|Spielerin|Freund|Freundin)(?!\p{L})/iu,
   fr: /(?<!\p{L})(il|elle|lui|joueur|joueuse|ami|amie)(?!\p{L})/iu,
+  pt: /(?<!\p{L})(ele|ela|dele|dela|jogador|jogadora|amigo|amiga)(?!\p{L})/iu,
   bg: /(?<!\p{L})(той|тя|него|нея|играч|играча|приятел|приятелка)(?!\p{L})/iu,
   es: /(?<!\p{L})(él|ella|jugador|jugadora|amigo|amiga)(?!\p{L})/iu,
 };
@@ -126,6 +130,8 @@ test('startLang: перший запуск — перша знайома мов�
   assert.equal(startLang(null, ['en-GB', 'uk']), 'en');
   assert.equal(startLang(null, ['ja-JP', 'zh', 'BG-bg']), 'bg');
   assert.equal(startLang(null, ['es_MX']), 'es');
+  assert.equal(startLang(null, ['pt-BR']), 'pt');
+  assert.equal(startLang(null, ['pt-PT']), 'pt'); // європейська португальська теж зрозуміє бразильську
   assert.equal(startLang(null, ['es-419']), 'es');
   assert.equal(startLang(null, ['ru']), 'ru');
   assert.equal(startLang(null, ['ja', 'zh']), 'uk', 'жодної знайомої — українська');

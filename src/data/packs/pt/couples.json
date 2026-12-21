@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "Casal",
+      "description": "Só para o casal: lembranças, sonhos, “adivinhe o que eu penso”",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "sua cara-metade"
+      }
+    },
+    "title": "Quem é quem: casal",
+    "rules": [
+      "A dois: passem o celular de um lado para o outro e respondam às cartas."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Adivinhe o que eu penso",
+      "description": "Adivinhe o que a sua cara-metade responderia"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "Nossa história",
+      "description": "Lembranças que vale a pena contar de novo"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Sonhos e planos",
+      "description": "O futuro que vocês constroem a dois"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Carinho",
+      "description": "O que vale a pena dizer com mais frequência",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "Quem de nós?",
+      "description": "No três, cada pessoa aponta para a outra"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Desafio a dois",
+      "description": "Pequenas missões que rendem boas risadas",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: que prato a sua cara-metade vai pedir num restaurante novo?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: que música está grudada na cabeça da sua cara-metade agora?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual é a primeiríssima coisa que a sua cara-metade faz de manhã?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: para onde a sua cara-metade iria agora, se tudo fosse possível?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que a sua cara-metade escolheria: uma noite debaixo do cobertor ou uma festa com a turma?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe o filme favorito da sua cara-metade."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Que palavra a sua cara-metade mais usa?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que melhora o humor da sua cara-metade mais rápido?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: do que a sua cara-metade tem mais medo: aranha, altura ou ligação de número desconhecido?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Que superpoder a sua cara-metade gostaria de ter?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: quanto tempo a sua cara-metade leva para se arrumar para sair?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Que presente a sua cara-metade não queria ganhar de jeito nenhum?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que a sua cara-metade faz quando bate o nervosismo?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: o que a sua cara-metade bebe de manhã, café ou chá, e com quê?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quem era a pessoa mais próxima da sua cara-metade na infância?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: de que estação do ano a sua cara-metade mais gosta, e por quê?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que a sua cara-metade nunca come, por mais que você tente?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "De que tarefa de casa a sua cara-metade menos gosta?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: o que a sua cara-metade sonhava ser na infância?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual é o lugar favorito da sua cara-metade na cidade?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: o que a sua cara-metade faria primeiro depois de ganhar um milhão?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual é, para a sua cara-metade, a melhor qualidade que ela tem?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: como a sua cara-metade passaria um dia de folga perfeito sem companhia?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Que bichinho de estimação a sua cara-metade gostaria de ter?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: que livro ou série mudou alguma coisa na sua cara-metade?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que mais irrita a sua cara-metade? Com sinceridade!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: a show de quem a sua cara-metade iria agora mesmo?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que a sua cara-metade faria com um dia livre e nenhum plano?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: qual era o brinquedo favorito da sua cara-metade na infância?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que a sua cara-metade sabe fazer que você não sabe?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: que sabor de sorvete a sua cara-metade vai escolher?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que é mais difícil de perdoar para a sua cara-metade?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Adivinhe: com que celebridade a sua cara-metade gostaria de jantar?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Como a sua cara-metade mais gosta de receber carinho: palavras, abraços, presentes, ajuda ou tempo a dois?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "Qual foi a sua primeira impressão da sua cara-metade?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "Qual é a sua foto favorita do casal, e por quê?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Lembre de uma vez em que vocês riram tanto que não conseguiam parar."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "Como foi o primeiro encontro de vocês? Do que você mais lembra?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Lembre da melhor viagem que vocês fizeram a dois."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "Quando você percebeu pela primeira vez que era sério?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Lembre de um presente da sua cara-metade que aquece o seu coração até hoje."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "Qual é a música de vocês, e de onde ela veio?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Lembre de um dia em que nada saiu como planejado, mas acabou sendo ótimo."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "De qual tradição de vocês você mais gosta?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Lembre do jantar mais gostoso que vocês tiveram a dois."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "Quando a sua cara-metade fez a maior surpresa para você?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Lembre da primeira briga de vocês. Foi por quê, e como fizeram as pazes?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "Que conquista em comum é o seu maior orgulho?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Lembre de como vocês passaram a dois por um momento difícil."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "De qual feriado a dois você mais se lembra?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Lembre do momento mais romântico da história de vocês."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "Do que você se lembra das primeiras mensagens ou da primeira ligação?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Lembre de uma vez em que a sua cara-metade deu força para você bem na hora em que você mais precisava."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "Que maluquice vocês fizeram a dois que ainda faz vocês rirem?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Lembre de um lugar para onde você adoraria voltar, só vocês."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "Que filme ou série vocês viram a dois que virou “de vocês”?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Lembre da conversa mais longa de vocês. Era sobre o quê?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "O que mudou em você desde o começo da relação?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Lembre de quando a sua cara-metade conheceu a sua família ou a sua turma."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "Que piada interna só vocês entendem, e de onde ela veio?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Lembre da surpresa mais inesperada que vocês já fizeram na relação."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "Que clima, cheiro ou música faz você pensar na hora no casal?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Lembre de uma manhã perfeita."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "Quando foi a última vez que vocês fizeram a dois algo pela primeira vez?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Lembre de um momento em que a sua cara-metade foi motivo de orgulho para você."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "Que aventura a dois vocês poderiam contar para os netos?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Lembre de uma vez em que vocês cozinharam a dois, e de como ficou."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "Que dia da história de vocês você gostaria de viver de novo?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "Onde você vê o casal daqui a dez anos?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "Que viagem vocês precisam fazer a dois de qualquer jeito?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "Se vocês pudessem morar em qualquer país, para onde iriam?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "Que sonho em comum vocês ainda não disseram em voz alta?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "O que vocês poderiam aprender a dois este ano?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "Como seria a casa ideal de vocês?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "Se vocês tivessem um ano de férias, como passariam?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "Que tradição nova vocês gostariam de começar a dois?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "O que você gostaria de fazer mais vezes com a sua cara-metade?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "Que negócio vocês poderiam abrir a dois?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "Como vocês vão comemorar o próximo aniversário de namoro ou casamento?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "O que vocês gostariam de experimentar a dois pelo menos uma vez na vida?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "Se vocês escrevessem um livro sobre a história de vocês, qual seria o título?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "Que hobby vocês poderiam dividir?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "O que significa para você a felicidade a dois daqui a vinte anos?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "Que aventura vocês vão planejar para as próximas férias?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "Se vocês pudessem parar o tempo por um dia, como passariam esse dia?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "O que deveria mudar na rotina de vocês para sobrar mais tempo a dois?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "Que hábito saudável vocês gostariam de criar a dois?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "Se vocês ganhassem uma viagem de uma semana para qualquer lugar, para onde iriam?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "Como deveria ser uma noite perfeita a dois na semana que vem?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "Que meta você quer alcançar este ano, e como a sua cara-metade pode ajudar?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "Se vocês tivessem uma música só de vocês, sobre o que ela seria?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "O que na relação de vocês você gostaria de guardar para sempre?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "O que cada pessoa do casal pode ensinar para a outra?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "Se vocês vivessem num conto de fadas, qual seria a história de vocês?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "O que vocês vão fazer quando finalmente tiverem muito tempo livre?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "Que prato vocês querem aprender a cozinhar a dois?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "Para onde vocês vão quando chegarem aos oitenta anos?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "Que pequeno desejo da sua cara-metade você pode realizar este mês?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "O que vocês fariam se não precisassem trabalhar por um mês inteiro?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "Que foto do casal vocês querem tirar no futuro?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "Como você quer que a turma fale de vocês daqui a muitos anos?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "Que qualidade sua você gostaria de passar para filhos?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga para a sua cara-metade pelo que você agradece hoje."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que encantou você logo de cara na sua cara-metade?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga três coisas que você ama na sua cara-metade."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Faça para a sua cara-metade um elogio que ela nunca ouviu."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que qualidade da sua cara-metade deixa a sua vida melhor?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que a sua cara-metade faz como ninguém?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga o que na sua cara-metade enche você de orgulho."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que pequeno gesto da sua cara-metade sempre alegra você?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Descreva a sua cara-metade em três palavras carinhosas."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Em que momento a sua cara-metade fica mais radiante, na sua opinião?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Conte para a sua cara-metade o que ela fez por você esta semana e você não esquece."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Como a sua cara-metade inspira você?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que apelido carinhoso combina mais com a sua cara-metade?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que você gostaria de dizer para a sua cara-metade que você normalmente não diz?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que você ama na sua cara-metade até num momento de raiva?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que mania da sua cara-metade toca o seu coração?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga para a sua cara-metade onde está a maior força dela."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Do que você mais gosta na voz ou na risada da sua cara-metade?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que você mais valoriza na relação de vocês?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que a sua cara-metade ensinou para você?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Agradeça a sua cara-metade por algo que ela faz todo dia sem ninguém notar."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que superpoder a sua cara-metade tem?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga para a sua cara-metade qual momento com ela foi o mais feliz para você."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que na sua cara-metade não mudou desde o primeiro dia, no bom sentido?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Como a sua cara-metade deixa um dia comum especial?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Descreva a sua cara-metade como personagem de conto de fadas."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "O que a sua cara-metade faz melhor por você?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que palavra descreve melhor a relação de vocês?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Como a sua cara-metade ainda consegue surpreender você?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga para a sua cara-metade por que você escolhe essa pessoa de novo e de novo."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que música fala da sua cara-metade?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Que qualidade da sua cara-metade você gostaria de pegar para você?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Diga para a sua cara-metade o que está no seu coração agora."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós se atrasa mais?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós dá “boa noite” primeiro?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós cozinha melhor?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós fica de cara amarrada por mais tempo?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ama mais surpresas?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós dá o primeiro passo para fazer as pazes?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ronca mais alto?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós gasta mais com coisinhas?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós se localiza melhor numa cidade nova?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós perde mais as chaves?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós tem a alma mais romântica?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós pega no sono primeiro à noite?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós demora mais para se arrumar?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós lembra melhor as datas importantes?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós disse “eu te amo” primeiro?"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós sente mais medo em filme de terror?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós pega mais vezes o último pedaço?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ama mais dormir até tarde no fim de semana?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós mantém mais a calma no volante?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós solta a voz no chuveiro com mais frequência?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós chora mais rápido vendo filme?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós tem mais paixão por doce?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós diz mais “eu te avisei”?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós dança melhor?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós acorda primeiro?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ocupa mais espaço na cama?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ama mais planejar tudo?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós perde a paciência mais rápido numa fila?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós tira mais foto de tudo?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós dá os melhores conselhos?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós ama mais abraço?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós aguentaria mais tempo numa ilha deserta?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "Quem de nós escolhe mais vezes o que assistir à noite?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Troquem olhares por 30 segundos sem rir."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Faça três elogios para a sua cara-metade em dez segundos."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dancem a dois a primeira música que tocar."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Desenhe a sua cara-metade em um minuto sem olhar para o papel."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Abracem-se e fiquem assim por 20 segundos."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mostre sem palavras como a sua cara-metade é de manhã."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Faça uma declaração de amor com voz de narrador de futebol."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventem a dois um nome e um lema para a equipe de vocês."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Contem como vocês se conheceram como num conto de fadas: “Era uma vez…”"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Imite o gesto ou a frase que a sua cara-metade mais usa."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Cada pessoa escreve um bilhetinho, e vocês trocam."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tirem uma selfie a dois com as caretas mais esquisitas."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Cante para a sua cara-metade um trecho de qualquer música de amor."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Faça uma massagem nos ombros da sua cara-metade por um minuto."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mostre como seria uma declaração de amor aos dezessete anos."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Planejem a dois um encontro em 30 segundos."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Brinquem de espelho: uma pessoa se mexe, a outra copia, por 30 segundos."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Cochiche algo carinhoso no ouvido da sua cara-metade."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Faça a sua cara-metade rir em 30 segundos, sem cócegas."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Descreva o primeiro encontro de vocês com três emojis e explique."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Façam um coração com as mãos, a dois, e tirem uma foto."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Apresente a sua cara-metade como num leilão: só coisas boas!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "De mãos dadas, digam um de cada vez cinco lugares que vocês querem conhecer."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Converse com a sua cara-metade por um minuto só com perguntas."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Encenem uma cena do filme favorito de vocês."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Diga “eu te amo” com cinco vozes diferentes."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "No três, digam ao mesmo tempo a comida favorita da outra pessoa."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Deem uma volta de valsa pela sala."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Faça mímica da história mais engraçada de vocês, e a sua cara-metade adivinha."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventem um cumprimento só de vocês: um aperto de mão com três movimentos."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dê para a sua cara-metade um “vale” de um desejo e diga para que serve."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Diga para a sua cara-metade o que ela tem de melhor, mas em versos."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Beijem-se como no primeiro encontro."
+    }
+  ]
+}
