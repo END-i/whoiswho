@@ -69,6 +69,8 @@ test('словники й правила наборів: без роду й ві
     pt: { prep: null, past: null, pron: /(?<!\p{L})(ele|ela|dele|dela|nele|nela)(?!\p{L})/iu },
     // польська: ім'я після прийменника треба відмінювати, тож прийменників перед {name} немає; минулий час і займенники мають рід
     pl: { prep: /(dla|od|do|u|z|o|za|przez|przy|na) \{(name|who)\}/i, past: /(?<!\p{L})\p{L}+(łeś|łaś)(?!\p{L})|\{(name|who)\} \p{L}+ła?(?!\p{L})/u, pron: /(?<!\p{L})(on|ona|jego|jej|niego|niej|mu|go)(?!\p{L})/iu },
+    // італійська: імена не відмінюються; рід мають займенники, прикметники й дієприкметники з «essere» — у GENDERED
+    it: { prep: null, past: null, pron: /(?<!\p{L})(lui|lei|gli|suo|sua)(?!\p{L})/iu },
     // болгарська без відмінків, але минулий час і займенники мають рід
     bg: { prep: null, past: /(?<!\p{L})(позна|отговори|направи)(л|ла)(?!\p{L})/iu, pron: /(?<!\p{L})(той|тя|него|нея|му|ѝ|негов|нейн)(?!\p{L})/iu },
   };
@@ -93,6 +95,7 @@ const GENDERED = {
   fr: /(?<!\p{L})(prêt|prête|seul|seule|content|contente|fier|fière|heureux|heureuse|amoureux|amoureuse|le joueur|la joueuse|gagnant|gagnante)(?!\p{L})/iu,
   pt: /(?<!\p{L})(obrigad[oa]|sozinh[oa]|pront[oa]|cansad[oa]|orgulhos[oa]|junt[oa]s|apaixonad[oa]|vencedora?|o jogador|a jogadora|o participante|a participante)(?!\p{L})/iu,
   pl: /(?<!\p{L})(\p{L}+łeś|\p{L}+łaś|\p{L}+łbyś|\p{L}+łabyś|gotowy|gotowa|sam|sama|dumny|dumna|zmęczony|zmęczona|szczęśliwy|szczęśliwa|gracz|graczka|zwycięzca|zwyciężczyni)(?!\p{L})/iu,
+  it: /(?<!\p{L})(pront[oa]|stanc[oa]|content[oa]|orgoglios[oa]|fier[oa]|innamorat[oa]|da sol[oa]|sei stat[oa]|il giocatore|la giocatrice|vincitore|vincitrice|tutti)(?!\p{L})/iu,
   bg: /(?<!\p{L})(сам|сама|готов|готова|излезе от играта като|съсед|съседка|истинския теб|истинската теб)(?!\p{L})/iu,
   es: /(?<!\p{L})(orgullos[oa]s?|cansad[oa]s?|nosotr[oa]s|ganadora?|el jugador|la jugadora)(?!\p{L})/iu,
 };
@@ -106,6 +109,7 @@ const PLAYER = {
   fr: /(?<!\p{L})(il|elle|lui|joueur|joueuse|ami|amie)(?!\p{L})/iu,
   pt: /(?<!\p{L})(ele|ela|dele|dela|jogador|jogadora|amigo|amiga)(?!\p{L})/iu,
   pl: /(?<!\p{L})(on|ona|jego|jej|gracz|gracza|graczka|przyjaciel|przyjaciółka)(?!\p{L})/iu,
+  it: /(?<!\p{L})(lui|lei|giocatore|giocatrice|amico|amica|amici)(?!\p{L})/iu,
   bg: /(?<!\p{L})(той|тя|него|нея|играч|играча|приятел|приятелка)(?!\p{L})/iu,
   es: /(?<!\p{L})(él|ella|jugador|jugadora|amigo|amiga)(?!\p{L})/iu,
 };
@@ -137,6 +141,7 @@ test('startLang: перший запуск — перша знайома мов�
   assert.equal(startLang(null, ['es_MX']), 'es');
   assert.equal(startLang(null, ['pt-BR']), 'pt');
   assert.equal(startLang(null, ['pl-PL']), 'pl');
+  assert.equal(startLang(null, ['it-IT']), 'it');
   assert.equal(startLang(null, ['pt-PT']), 'pt'); // європейська португальська теж зрозуміє бразильську
   assert.equal(startLang(null, ['es-419']), 'es');
   assert.equal(startLang(null, ['ru']), 'ru');

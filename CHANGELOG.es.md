@@ -1,5 +1,9 @@
 # Novedades
 
+## 1.21.0 — 21.12.2026
+
+- El juego en italiano: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en italiano.
+
 ## 1.20.0 — 21.12.2026
 
 - El juego en polaco: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en polaco.

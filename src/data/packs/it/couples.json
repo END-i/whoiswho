@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "Coppia",
+      "description": "Solo per voi due: ricordi, sogni, «indovina cosa penso»",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "la tua dolce metà"
+      }
+    },
+    "title": "Chi è chi: coppia",
+    "rules": [
+      "In due: passatevi il telefono e rispondete alle carte."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Indovina cosa penso",
+      "description": "Indovina che cosa risponderebbe la tua dolce metà"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "La nostra storia",
+      "description": "Ricordi da raccontare ancora"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Sogni e progetti",
+      "description": "Il futuro che costruite insieme"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Tenerezza",
+      "description": "Quello che vale la pena dirsi più spesso",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "Chi di noi due?",
+      "description": "Al tre, indicatevi a vicenda"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Sfida a due",
+      "description": "Piccole missioni che fanno ridere",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quale piatto ordinerà la tua dolce metà in un ristorante nuovo?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quale canzone gira in testa alla tua dolce metà in questo momento?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual è la prima cosa che fa la mattina la tua dolce metà?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: dove andrebbe adesso la tua dolce metà, se potesse andare ovunque?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa sceglierebbe la tua dolce metà: una serata sotto la coperta o una festa in compagnia?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina il film preferito della tua dolce metà."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale parola usa più spesso la tua dolce metà?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa mette di buon umore la tua dolce metà più in fretta?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: che cosa fa più paura alla tua dolce metà — i ragni, l'altezza o le chiamate da numeri sconosciuti?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale superpotere vorrebbe avere la tua dolce metà?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quanto tempo serve alla tua dolce metà per prepararsi a uscire?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale regalo di sicuro la tua dolce metà non vorrebbe ricevere?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa fa la tua dolce metà quando è in ansia?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: che cosa beve la mattina la tua dolce metà, caffè o tè, e con che cosa?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Con chi aveva l'amicizia più stretta la tua dolce metà nell'infanzia?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quale stagione preferisce la tua dolce metà, e perché?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa non mangia mai la tua dolce metà, per quanto tu ci provi?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale faccenda di casa piace meno alla tua dolce metà?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: che cosa sognava di fare da grande la tua dolce metà?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual è il posto in città preferito dalla tua dolce metà?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: che cosa farebbe per prima cosa la tua dolce metà dopo aver vinto un milione?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale considera la sua qualità migliore la tua dolce metà?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: come passerebbe la tua dolce metà un giorno libero perfetto in solitudine?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Quale animale domestico vorrebbe prendere la tua dolce metà?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quale libro o serie ha cambiato qualcosa nella tua dolce metà?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa dà più fastidio alla tua dolce metà? Sinceramente!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: al concerto di chi andrebbe adesso la tua dolce metà?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa farebbe la tua dolce metà con un giorno libero e nessun programma?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: qual era il giocattolo preferito della tua dolce metà nell'infanzia?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa sa fare la tua dolce metà che tu non sai fare?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: quale gusto di gelato sceglierà la tua dolce metà?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Che cosa fa più fatica a perdonare la tua dolce metà?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Indovina: con quale celebrità vorrebbe cenare la tua dolce metà?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Come preferisce ricevere attenzioni la tua dolce metà: parole, abbracci, regali, aiuto o tempo insieme?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "Che impressione ti ha fatto la tua dolce metà all'inizio?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "Qual è la vostra foto insieme che preferisci, e perché?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Ricorda una volta in cui le risate non finivano più."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "Com'è andato il vostro primo appuntamento? Che cosa ricordi meglio?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Ricorda il vostro viaggio insieme più bello."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "Quando hai capito per la prima volta che era una cosa seria?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Ricorda un regalo della tua dolce metà che ti scalda ancora il cuore."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "Qual è la vostra canzone, e da dove viene?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Ricorda un giorno in cui niente è andato come previsto, ma è finito benissimo."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "Quale vostra tradizione di coppia ami di più?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Ricorda la cena più buona fatta insieme."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "Quando ti ha fatto la sorpresa più grande la tua dolce metà?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Ricorda il vostro primo litigio. Su che cosa era, e come avete fatto pace?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "Quale traguardo raggiunto insieme vi riempie di più d'orgoglio?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Ricorda come avete superato insieme un momento difficile."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "Quale festa passata insieme ricordi meglio?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Ricorda il momento più romantico della vostra storia."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "Che cosa ricordi dei vostri primi messaggi o della prima telefonata?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Ricorda una volta in cui la tua dolce metà ti ha dato sostegno proprio quando ne avevi più bisogno."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "Quale sciocchezza fatta insieme vi fa ridere ancora oggi?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Ricorda un posto dove vorresti tornare, solo voi due."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "Quale film o serie visti insieme sono diventati «vostri»?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Ricorda la vostra conversazione più lunga. Di che cosa parlava?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "Che cosa è cambiato in te dall'inizio della vostra storia?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Ricorda quando la tua dolce metà ha conosciuto la tua famiglia o le tue amicizie per la prima volta."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "Quale battuta capite solo voi due, e da dove nasce?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Ricorda la sorpresa più inaspettata nella vostra storia."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "Quale tempo, profumo o canzone ti fa pensare subito a voi due?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Ricorda una mattina perfetta."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "Quand'è l'ultima volta che avete fatto qualcosa insieme per la prima volta?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Ricorda un momento in cui la tua dolce metà ti ha riempito d'orgoglio."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "Quale avventura vissuta insieme potreste raccontare ai nipoti?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Ricorda una volta in cui avete cucinato qualcosa insieme, e com'è venuto."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "Quale giorno della vostra storia vorresti rivivere?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "Dove vedi voi due tra dieci anni?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "Quale viaggio dovete assolutamente fare insieme?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "Se poteste vivere in qualsiasi paese, dove vi trasferireste?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "Quale sogno in comune non avete ancora detto ad alta voce?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "Che cosa potreste imparare insieme quest'anno?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "Come sarebbe la vostra casa perfetta?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "Se aveste un anno di vacanza, come lo passereste?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "Quale nuova tradizione vorresti iniziare insieme?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "Che cosa vorresti fare insieme più spesso?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "Quale attività potreste avviare voi due?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "Come festeggerete il prossimo anniversario?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "Che cosa vorresti provare insieme almeno una volta nella vita?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "Se scriveste un libro sulla vostra storia, che titolo avrebbe?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "Quale hobby potreste condividere?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "Che cosa significa per te «la felicità di coppia» tra vent'anni?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "Quale avventura organizzerete per le prossime vacanze?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "Se poteste fermare il tempo per un giorno, come lo passereste?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "Che cosa dovrebbe cambiare nella vostra routine per avere più tempo per voi?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "Quale abitudine sana vorresti costruire insieme?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "Se vinceste una settimana di viaggio ovunque, dove andreste?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "Come dovrebbe essere una serata perfetta per voi due la prossima settimana?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "Quale obiettivo ti dai quest'anno, e come può aiutarti la tua dolce metà?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "Se aveste una canzone tutta vostra, di che cosa parlerebbe?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "Che cosa della vostra storia vorresti conservare per sempre?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "Che cosa potete insegnarvi a vicenda?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "Se viveste in una fiaba, quale sarebbe la vostra storia?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "Che cosa farete quando finalmente avrete tanto tempo libero?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "Quale piatto volete imparare a cucinare insieme?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "Dove andrete quando avrete ottant'anni?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "Quale piccolo desiderio della tua dolce metà puoi realizzare questo mese?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "Che cosa fareste se per un mese intero non doveste andare al lavoro?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "Quale foto di voi due vuoi scattare in futuro?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "Come vuoi che le persone care parlino di voi tra tanti anni?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "Quale tua qualità vorresti trasmettere un giorno a chi verrà dopo di te?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà per che cosa la ringrazi oggi."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Qual è stata la primissima cosa della tua dolce metà a conquistarti?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Nomina tre cose che ami della tua dolce metà."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Fai alla tua dolce metà un complimento che non ha mai sentito."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale qualità della tua dolce metà rende migliore la tua vita?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa fa la tua dolce metà come nessun altro?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' che cosa ti riempie d'orgoglio nella tua dolce metà."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale piccolo gesto della tua dolce metà ti rende sempre felice?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Descrivi la tua dolce metà con tre parole affettuose."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Secondo te, in quali momenti la tua dolce metà ha più fascino?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà che cosa ha fatto per te questa settimana che ricorderai."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "In che modo la tua dolce metà ti ispira?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale nomignolo si addice di più alla tua dolce metà?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa vorresti dire alla tua dolce metà che di solito non dici?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa ami della tua dolce metà anche quando si arrabbia?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale abitudine della tua dolce metà ti tocca il cuore?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà dove sta la sua forza più grande."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa ti piace di più della voce o della risata della tua dolce metà?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa apprezzi di più della vostra storia?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa ti ha insegnato la tua dolce metà?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Ringrazia la tua dolce metà per una cosa che fa ogni giorno senza che nessuno se ne accorga."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale superpotere ha la tua dolce metà?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà quale momento insieme è stato il più felice per te."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa della tua dolce metà non è cambiato dal primo giorno, in senso buono?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Come fa la tua dolce metà a rendere speciale un giorno qualunque?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Descrivi la tua dolce metà come il personaggio di una fiaba."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Che cosa fa per te la tua dolce metà meglio di tutto?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale parola descrive meglio la vostra storia?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Come riesce ancora a sorprenderti la tua dolce metà?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà perché la scegli ancora e ancora."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale canzone parla della tua dolce metà?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Quale qualità della tua dolce metà vorresti fare tua?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Di' alla tua dolce metà che cosa hai nel cuore in questo momento."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due arriva in ritardo più spesso?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due di solito dà la buonanotte?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due cucina meglio?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due tiene il broncio più a lungo?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ama di più le sorprese?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due fa il primo passo per fare pace?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due russa più forte?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due spende di più per le piccole cose?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due si orienta meglio in una città nuova?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due perde le chiavi più spesso?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ha più romanticismo?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due prende sonno prima la sera?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ci mette di più a prepararsi?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ricorda meglio le date importanti?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ha detto «ti amo» prima?"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ha più paura dei film horror?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due si prende l'ultimo boccone più spesso?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ama di più dormire fino a tardi nel fine settimana?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due mantiene più la calma al volante?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due dà concerti sotto la doccia più spesso?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due si commuove prima davanti a un film?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ha più voglia di dolci?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due dice più spesso «te l'avevo detto»?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due balla meglio?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due si sveglia prima?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due occupa più spazio nel letto?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ama di più pianificare tutto?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due perde la pazienza in coda più in fretta?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due fotografa tutto più spesso?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due dà i consigli migliori?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due ama di più gli abbracci?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due resisterebbe più a lungo su un'isola deserta?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "Chi di noi due sceglie più spesso cosa guardare la sera?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Guardatevi negli occhi per 30 secondi senza ridere."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fai tre complimenti alla tua dolce metà in dieci secondi."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Ballate insieme la prima canzone che parte."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Disegna il ritratto della tua dolce metà in un minuto senza guardare il foglio."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Abbracciatevi e restate così per 20 secondi."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mima senza parole com'è la tua dolce metà la mattina."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Dichiara il tuo amore con la voce di un telecronista sportivo."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventate insieme un nome e un motto per la vostra squadra."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Racconta il vostro primo incontro come una fiaba: «C'era una volta…»"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Imita il gesto o la frase che la tua dolce metà usa più spesso."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Scrivetevi un bigliettino a vicenda e scambiatelo."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fatevi un selfie insieme con le facce più strane."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Canta alla tua dolce metà una strofa di una canzone d'amore qualsiasi."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fai alla tua dolce metà un massaggio alle spalle di un minuto."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fai vedere come sarebbe stata una dichiarazione d'amore a diciassette anni."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Organizzate insieme un appuntamento in 30 secondi."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Giocate allo «specchio»: una persona si muove, l'altra copia, per 30 secondi."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sussurra qualcosa di dolce all'orecchio della tua dolce metà."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fai ridere la tua dolce metà in 30 secondi, senza solletico."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Descrivi il vostro primo incontro con tre emoji e spiega."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fate insieme un cuore con le mani e scattate una foto."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Descrivi la tua dolce metà come in un'asta: solo i lati migliori!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tenetevi per mano e a turno nominate cinque posti che volete visitare."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Parla con la tua dolce metà per un minuto usando solo domande."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Recitate una scena del vostro film preferito."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Di' «ti amo» con cinque voci diverse."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Al tre, dite insieme il cibo preferito dell'altra persona."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Fate un giro di valzer per la stanza."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mima la vostra storia più buffa, e la tua dolce metà indovina."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Inventate un saluto tutto vostro: una stretta di mano in tre mosse."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Regala alla tua dolce metà un «buono» per un desiderio, e di' per che cosa."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Di' alla tua dolce metà che cosa ha di più bello, ma in rima."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Baciatevi come al vostro primo appuntamento."
+    }
+  ]
+}

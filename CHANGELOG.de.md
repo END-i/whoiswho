@@ -1,5 +1,9 @@
 # Was ist neu
 
+## 1.21.0 — 21.12.2026
+
+- Das Spiel auf Italienisch: die Oberfläche, alle Fragen und die Regeln. Eine italienische Stimme gibt es noch nicht.
+
 ## 1.20.0 — 21.12.2026
 
 - Das Spiel auf Polnisch: die Oberfläche, alle Fragen und die Regeln. Eine polnische Stimme gibt es noch nicht.

@@ -269,6 +269,24 @@ test('гра польською без озвучки: інтерфейс і п�
   await expect(card.getByRole('button', { name: /Posłuchaj pytania|Zatrzymaj głos/ })).toHaveCount(0);
 });
 
+test('гра італійською без озвучки: інтерфейс і питання італійською, кнопки 🔊 немає', async ({ page }) => {
+  await fresh(page);
+  await openSettings(page);
+  await lang(page, 'Italiano').click();
+  await expect(page.getByRole('heading', { name: 'Chi è chi' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'it');
+  await expect(page.getByRole('switch', { name: 'Leggi le domande ad alta voce' })).toHaveCount(0);
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Inizia la partita/ }).click();
+  await expect(page.getByText('Passatevi il telefono a turno e rispondete alle carte.')).toBeVisible();
+  await page.getByRole('button', { name: /Giochiamo/ }).click();
+  await page.locator('.cat', { hasText: 'Indovina' }).first().click();
+  await page.getByRole('button', { name: `Carta ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  await expect(card.getByText('Che cosa ama mangiare più di tutto questa persona?')).toBeVisible();
+  await expect(card.getByRole('button', { name: /Ascolta la domanda|Ferma la voce/ })).toHaveCount(0);
+});
+
 // Перший запуск — мова телефону (startLang). Решта тестів іде з українською мовою браузера (playwright.config.js).
 test.describe('мова телефону болгарська', () => {
   test.use({ locale: 'bg-BG' });
