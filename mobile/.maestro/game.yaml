@@ -6,7 +6,7 @@ appId: com.endi.whoiswho
     clearState: true
 # не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
-    visible: "(Ім'я.*1|Name 1|Player 1 name)"
+    visible: "(Ім'я.*1|Name 1|Player 1 name.*)"
     timeout: 120000
 - takeScreenshot: 01-start
 # «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід.
@@ -16,7 +16,7 @@ appId: com.endi.whoiswho
       notVisible: "Olya"
     times: 5
     commands:
-      - tapOn: "(Ім'я.*1|Name 1|Player 1 name)"
+      - tapOn: "(Ім'я.*1|Name 1|Player 1 name.*)"
       - eraseText: 20
       - inputText: "Olya"
 - repeat:
@@ -24,7 +24,7 @@ appId: com.endi.whoiswho
       notVisible: "Taras"
     times: 5
     commands:
-      - tapOn: "(Ім'я.*2|Name 2|Player 2 name)"
+      - tapOn: "(Ім'я.*2|Name 2|Player 2 name.*)"
       - eraseText: 20
       - inputText: "Taras"
 - assertVisible: "Olya"

@@ -4,7 +4,7 @@ appId: com.endi.whoiswho
 - launchApp:
     clearState: true
 - extendedWaitUntil:
-    visible: "(Ім'я.*1|Name 1|Player 1 name)"
+    visible: "(Ім'я.*1|Name 1|Player 1 name.*)"
     timeout: 120000
 - tapOn: "(Фото: гравець 1|Photo: player 1)"
 - extendedWaitUntil:
