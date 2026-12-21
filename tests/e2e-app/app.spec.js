@@ -19,7 +19,7 @@ async function start(page) {
 }
 
 test('у застосунку немає 18+, «Встановити», завантаження озвучки й перевірки оновлень', async ({ page }) => {
-  await expect(page.getByRole('radiogroup', { name: 'Набір питань' }).getByRole('radio')).toHaveCount(3);
+  await expect(page.getByRole('radiogroup', { name: 'Набір питань' }).getByRole('radio')).toHaveCount(5);
   await expect(page.getByText('18+')).toHaveCount(0);
   await expect(page.getByText(/Встанови гру/)).toHaveCount(0);
   await openSettings(page);
