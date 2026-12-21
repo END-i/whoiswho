@@ -3,16 +3,16 @@
 // Без Svelte — тестується в Node; реактивна мова — у lang.svelte.js.
 import { plural } from './plural.js';
 
-export const LANGS = ['uk', 'ru', 'en', 'es', 'bg', 'de', 'fr', 'pt'];
-export const LANG_NAMES = { uk: 'Українська', ru: 'Русский', en: 'English', es: 'Español', bg: 'Български', de: 'Deutsch', fr: 'Français', pt: 'Português' };
+export const LANGS = ['uk', 'ru', 'en', 'es', 'bg', 'de', 'fr', 'pt', 'pl'];
+export const LANG_NAMES = { uk: 'Українська', ru: 'Русский', en: 'English', es: 'Español', bg: 'Български', de: 'Deutsch', fr: 'Français', pt: 'Português', pl: 'Polski' };
 /** Мовний код для голосу й дат. */
-export const LOCALES = { uk: 'uk-UA', ru: 'ru-RU', en: 'en-US', es: 'es-ES', bg: 'bg-BG', de: 'de-DE', fr: 'fr-FR', pt: 'pt-BR' };
+export const LOCALES = { uk: 'uk-UA', ru: 'ru-RU', en: 'en-US', es: 'es-ES', bg: 'bg-BG', de: 'de-DE', fr: 'fr-FR', pt: 'pt-BR', pl: 'pl-PL' };
 
 /** Рядок за ключем з підставленими параметрами. Немає ключа — сам ключ (видно в інтерфейсі й у тестах). */
-export function translate(dict, key, params = {}) {
+export function translate(dict, key, params = {}, lang = 'uk') {
   let s = dict[key];
   if (s === undefined) return key;
-  if (Array.isArray(s)) s = plural(params.n ?? 0, s);
+  if (Array.isArray(s)) s = plural(params.n ?? 0, s, lang);
   return s.replace(/\{(\w+)\}/g, (m, k) => (k in params ? String(params[k]) : m));
 }
 

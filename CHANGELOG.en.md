@@ -1,5 +1,9 @@
 # What's new
 
+## 1.20.0 — 21.12.2026
+
+- The game in Polish: the interface, every question and the rules. There is no Polish voice yet.
+
 ## 1.19.0 — 21.12.2026
 
 - The game in Portuguese (Brazil): the interface, every question and the rules. There is no Portuguese voice yet.

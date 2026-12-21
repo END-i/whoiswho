@@ -7,8 +7,8 @@ import { DICTS } from './dicts.js';
 import { langFiles } from './packs.js';
 
 const { uk } = DICTS;
-// множина: українська й російська — три форми (1, 2–4, 5+), решта — дві (1, інше)
-const FORMS = { uk: 3, ru: 3 };
+// множина: українська, російська й польська — три форми (1, 2–4, 5+), решта — дві (1, інше)
+const FORMS = { uk: 3, ru: 3, pl: 3 };
 
 test('словники: однакові ключі, однакові параметри, множина — три чи дві форми, порожніх немає', () => {
   for (const [lang, d] of Object.entries(DICTS)) {
@@ -38,6 +38,7 @@ test('translate: параметри, множина за n, невідомий �
   assert.equal(translate(d, 'hi', { name: 'Оля' }), 'Привіт, Оля!');
   assert.deepEqual([1, 3, 5, 11, 21].map((n) => translate(d, 'cards', { n })), ['1 картка', '3 картки', '5 карток', '11 карток', '21 картка']);
   assert.equal(translate(d, 'cards'), '{n} карток', 'без n — форма як для нуля, параметр не підставлено');
+  assert.equal(translate({ pts: ['{n} punkt', '{n} punkty', '{n} punktów'] }, 'pts', { n: 21 }, 'pl'), '21 punktów', 'мова гри передається в множину');
   assert.equal(translate(d, 'raw'), 'a {x} b');
   assert.equal(translate(d, 'nope'), 'nope');
   assert.deepEqual(paramsOf('{a} і {b}, знову {a}'), ['{a}', '{b}']);
@@ -66,6 +67,8 @@ test('словники й правила наборів: без роду й ві
     fr: { prep: null, past: null, pron: /(?<!\p{L})(il|elle|lui)(?!\p{L})/iu },
     // португальська (Бразилія): імена не відмінюються, минулий час роду не має; рід мають займенники, прикметники — у GENDERED
     pt: { prep: null, past: null, pron: /(?<!\p{L})(ele|ela|dele|dela|nele|nela)(?!\p{L})/iu },
+    // польська: ім'я після прийменника треба відмінювати, тож прийменників перед {name} немає; минулий час і займенники мають рід
+    pl: { prep: /(dla|od|do|u|z|o|za|przez|przy|na) \{(name|who)\}/i, past: /(?<!\p{L})\p{L}+(łeś|łaś)(?!\p{L})|\{(name|who)\} \p{L}+ła?(?!\p{L})/u, pron: /(?<!\p{L})(on|ona|jego|jej|niego|niej|mu|go)(?!\p{L})/iu },
     // болгарська без відмінків, але минулий час і займенники мають рід
     bg: { prep: null, past: /(?<!\p{L})(позна|отговори|направи)(л|ла)(?!\p{L})/iu, pron: /(?<!\p{L})(той|тя|него|нея|му|ѝ|негов|нейн)(?!\p{L})/iu },
   };
@@ -89,6 +92,7 @@ const GENDERED = {
   de: /(?<!\p{L})(Spielerin|der Spieler|die Spielerin|Gewinnerin|Partnerin|der Partner)(?!\p{L})/iu,
   fr: /(?<!\p{L})(prêt|prête|seul|seule|content|contente|fier|fière|heureux|heureuse|amoureux|amoureuse|le joueur|la joueuse|gagnant|gagnante)(?!\p{L})/iu,
   pt: /(?<!\p{L})(obrigad[oa]|sozinh[oa]|pront[oa]|cansad[oa]|orgulhos[oa]|junt[oa]s|apaixonad[oa]|vencedora?|o jogador|a jogadora|o participante|a participante)(?!\p{L})/iu,
+  pl: /(?<!\p{L})(\p{L}+łeś|\p{L}+łaś|\p{L}+łbyś|\p{L}+łabyś|gotowy|gotowa|sam|sama|dumny|dumna|zmęczony|zmęczona|szczęśliwy|szczęśliwa|gracz|graczka|zwycięzca|zwyciężczyni)(?!\p{L})/iu,
   bg: /(?<!\p{L})(сам|сама|готов|готова|излезе от играта като|съсед|съседка|истинския теб|истинската теб)(?!\p{L})/iu,
   es: /(?<!\p{L})(orgullos[oa]s?|cansad[oa]s?|nosotr[oa]s|ganadora?|el jugador|la jugadora)(?!\p{L})/iu,
 };
@@ -101,6 +105,7 @@ const PLAYER = {
   de: /(?<!\p{L})(er|sie|ihn|ihm|Spieler|Spielerin|Freund|Freundin)(?!\p{L})/iu,
   fr: /(?<!\p{L})(il|elle|lui|joueur|joueuse|ami|amie)(?!\p{L})/iu,
   pt: /(?<!\p{L})(ele|ela|dele|dela|jogador|jogadora|amigo|amiga)(?!\p{L})/iu,
+  pl: /(?<!\p{L})(on|ona|jego|jej|gracz|gracza|graczka|przyjaciel|przyjaciółka)(?!\p{L})/iu,
   bg: /(?<!\p{L})(той|тя|него|нея|играч|играча|приятел|приятелка)(?!\p{L})/iu,
   es: /(?<!\p{L})(él|ella|jugador|jugadora|amigo|amiga)(?!\p{L})/iu,
 };
@@ -131,6 +136,7 @@ test('startLang: перший запуск — перша знайома мов�
   assert.equal(startLang(null, ['ja-JP', 'zh', 'BG-bg']), 'bg');
   assert.equal(startLang(null, ['es_MX']), 'es');
   assert.equal(startLang(null, ['pt-BR']), 'pt');
+  assert.equal(startLang(null, ['pl-PL']), 'pl');
   assert.equal(startLang(null, ['pt-PT']), 'pt'); // європейська португальська теж зрозуміє бразильську
   assert.equal(startLang(null, ['es-419']), 'es');
   assert.equal(startLang(null, ['ru']), 'ru');

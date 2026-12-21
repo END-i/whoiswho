@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "Para",
+      "description": "Tylko dla was: wspomnienia, marzenia, „zgadnij mnie”",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "twoja druga połówka"
+      }
+    },
+    "title": "Kto jest kim: para",
+    "rules": [
+      "We dwójkę: podawajcie sobie telefon i odpowiadajcie na karty."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Zgadnij mnie",
+      "description": "Zgadnij, co odpowiedziałaby twoja druga połówka"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "Nasza historia",
+      "description": "Wspomnienia warte opowiedzenia jeszcze raz"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Marzenia i plany",
+      "description": "O przyszłości, którą budujecie razem"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Czułość",
+      "description": "To, co warto mówić sobie częściej",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "Kto z nas?",
+      "description": "Na trzy pokażcie na siebie nawzajem"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Wyzwanie we dwójkę",
+      "description": "Małe zadania, przy których jest dużo śmiechu",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jakie danie twoja druga połówka zamówi w nowej restauracji?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jaka piosenka chodzi teraz po głowie twojej drugiej połówce?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co twoja druga połówka robi rano najpierw?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: dokąd twoja druga połówka wyruszyłaby teraz, gdyby wszystko było możliwe?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybrałaby twoja druga połówka: wieczór pod kocem czy imprezę ze znajomymi?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij ulubiony film twojej drugiej połówki."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakiego słowa twoja druga połówka używa najczęściej?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co najszybciej poprawia humor twojej drugiej połówce?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: czego twoja druga połówka boi się najbardziej — pająków, wysokości czy telefonów z nieznanych numerów?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką supermoc chciałaby mieć twoja druga połówka?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: ile czasu twoja druga połówka potrzebuje, żeby przygotować się do wyjścia?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakiego prezentu twoja druga połówka na pewno nie chce dostać?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co robi twoja druga połówka, kiedy się denerwuje?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: co twoja druga połówka pije rano, kawę czy herbatę, i z czym?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Z kim twoja druga połówka najbardziej się przyjaźniła w dzieciństwie?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: którą porę roku twoja druga połówka lubi najbardziej i dlaczego?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Czego twoja druga połówka nigdy nie je, choćby nie wiem co?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Którego domowego obowiązku twoja druga połówka nie lubi najbardziej?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: kim twoja druga połówka marzyła zostać w dzieciństwie?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakie jest ulubione miejsce twojej drugiej połówki w mieście?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: co twoja druga połówka zrobiłaby najpierw po wygraniu miliona?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co twoja druga połówka uważa za swoją najlepszą cechę?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jak twoja druga połówka spędziłaby idealny wolny dzień w samotności?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakie zwierzę domowe twoja druga połówka chciałaby mieć?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jaka książka albo serial coś zmieniły w twojej drugiej połówce?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co najbardziej irytuje twoją drugą połówkę? Szczerze!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: na czyj koncert twoja druga połówka poszłaby teraz?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co twoja druga połówka robiłaby w wolny dzień bez żadnych planów?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jaka była ulubiona zabawka twojej drugiej połówki w dzieciństwie?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co umie twoja druga połówka, czego ty nie umiesz?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: jaki smak lodów wybierze twoja druga połówka?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co twojej drugiej połówce najtrudniej wybaczyć?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Zgadnij: z jaką sławną osobą twoja druga połówka chciałaby zjeść kolację?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jak twoja druga połówka najbardziej lubi doświadczać troski: słowa, przytulenie, prezenty, pomoc czy wspólny czas?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "Jakie wrażenie zrobiła na tobie druga połówka na samym początku?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "Jakie jest twoje ulubione wspólne zdjęcie i dlaczego?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Przypomnij sobie chwilę, kiedy śmiech nie chciał się skończyć."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "Jaka była wasza pierwsza randka? Co pamiętasz najlepiej?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Przypomnij sobie waszą najlepszą wspólną podróż."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "Kiedy pierwszy raz stało się dla ciebie jasne, że to coś poważnego?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Przypomnij sobie prezent od drugiej połówki, który do dziś grzeje serce."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "Jaka jest wasza piosenka i skąd się wzięła?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Przypomnij sobie dzień, w którym nic nie poszło zgodnie z planem, a i tak było świetnie."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "Którą waszą wspólną tradycję kochasz najbardziej?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Przypomnij sobie najsmaczniejszą wspólną kolację."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "Kiedy druga połówka zaskoczyła cię najbardziej?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Przypomnij sobie waszą pierwszą kłótnię. O co poszło i jak doszło do zgody?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "Które wspólne osiągnięcie napawa was największą dumą?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Przypomnij sobie, jak udało wam się razem przejść przez coś trudnego."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "Które wspólne święto pamiętasz najlepiej?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Przypomnij sobie najbardziej romantyczną chwilę waszego związku."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "Co pamiętasz z waszych pierwszych wiadomości albo rozmowy przez telefon?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Przypomnij sobie, jak druga połówka wsparła cię dokładnie wtedy, kiedy było to najbardziej potrzebne."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "Jaka wspólna głupota do dziś was śmieszy?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Przypomnij sobie miejsce, do którego chcesz wrócić tylko we dwójkę."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "Jaki film albo serial oglądany razem stał się „waszym”?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Przypomnij sobie waszą najdłuższą rozmowę. O czym była?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "Co zmieniło się w tobie od początku waszego związku?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Przypomnij sobie, jak druga połówka pierwszy raz poznała twoją rodzinę albo znajomych."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "Jaki wewnętrzny żart rozumiecie tylko wy i skąd się wziął?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Przypomnij sobie najbardziej niespodziewaną niespodziankę w waszym związku."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "Jaka pogoda, zapach albo piosenka od razu przypomina ci was?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Przypomnij sobie poranek, który był idealny."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "Kiedy ostatnio przytrafiło się wam razem coś pierwszy raz w życiu?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Przypomnij sobie chwilę, kiedy druga połówka napełniła cię dumą."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "Jaką wspólną przygodę można by opowiedzieć wnukom?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Przypomnij sobie wspólne gotowanie i to, co z niego wyszło."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "Który dzień waszego związku chcesz przeżyć jeszcze raz?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "Gdzie widzisz was za dziesięć lat?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "W jaką podróż koniecznie musicie wybrać się razem?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "Gdyby można było zamieszkać w dowolnym kraju, dokąd się przeprowadzacie?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "Jakie wspólne marzenie wciąż czeka, żeby powiedzieć je na głos?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "Czego można by razem nauczyć się w tym roku?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "Jak wyglądałby wasz idealny dom?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "Gdyby urlop trwał cały rok, jak go spędzacie?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "Jaką nową wspólną tradycję chcesz zacząć?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "Co chcesz częściej robić razem?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "Jaki wspólny biznes jest w waszym zasięgu?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "Jak będziecie świętować następną rocznicę?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "Czego chcesz razem spróbować choć raz w życiu?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "Gdyby powstała książka o waszym związku, jaki miałaby tytuł?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "Jakie hobby mogłoby być wspólne?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "Co dla ciebie znaczy „szczęście we dwójkę” za dwadzieścia lat?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "Jaką przygodę planujecie na następne wakacje?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "Gdyby można było zatrzymać czas na jeden dzień, jak go spędzacie?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "Co powinno się zmienić w waszej codzienności, żeby było więcej czasu dla siebie nawzajem?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "Jaki zdrowy nawyk chcesz razem wyrobić?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "Gdyby wygrana dała wam tydzień podróży w dowolne miejsce, dokąd jedziecie?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "Jak powinien wyglądać idealny wieczór we dwójkę w przyszłym tygodniu?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "Jaki cel stawiasz sobie w tym roku i jak druga połówka może pomóc?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "Gdyby była wasza własna piosenka, o czym by była?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "Co w waszym związku chcesz zachować na zawsze?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "Czego możecie nauczyć się nawzajem?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "Gdyby wasze życie było baśnią, jaka byłaby wasza historia?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "Co będziecie robić, kiedy wreszcie będzie dużo wolnego czasu?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "Jakie danie chcecie nauczyć się gotować razem?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "Dokąd pojedziecie, kiedy będziecie mieć po osiemdziesiąt lat?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "Które małe życzenie drugiej połówki możesz spełnić w tym miesiącu?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "Co robicie, jeśli przez cały miesiąc nie trzeba chodzić do pracy?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "Jakie wspólne zdjęcie chcesz zrobić w przyszłości?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "Jak znajomi mają mówić o was za wiele lat?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "Którą swoją cechę chcesz przekazać dzieciom?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, za co dziś dziękujesz."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co jako pierwsze oczarowało cię w drugiej połówce?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Wymień trzy rzeczy, które kochasz w drugiej połówce."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce komplement, którego jeszcze nigdy nie słyszała."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Która cecha drugiej połówki sprawia, że twoje życie jest lepsze?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co druga połówka robi jak nikt inny?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz, co w drugiej połówce napełnia cię dumą."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Jaki drobiazg od drugiej połówki zawsze cię cieszy?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Opisz drugą połówkę trzema ciepłymi słowami."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Kiedy, twoim zdaniem, druga połówka wygląda najpiękniej?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, co dla ciebie zrobiła w tym tygodniu i co zapamiętasz."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Jak druga połówka cię inspiruje?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Które czułe słówko najbardziej pasuje do drugiej połówki?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co chcesz powiedzieć drugiej połówce, czego zwykle nie mówisz?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co kochasz w drugiej połówce nawet wtedy, kiedy się złości?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Który nawyk drugiej połówki chwyta cię za serce?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, w czym tkwi jej największa siła."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co najbardziej lubisz w głosie albo śmiechu drugiej połówki?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co najbardziej cenisz w waszym związku?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Czego nauczyła cię druga połówka?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Podziękuj drugiej połówce za coś, co robi codziennie, choć nikt tego nie zauważa."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Jaką supermoc ma druga połówka?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, która chwila z nią była dla ciebie najszczęśliwsza."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co w drugiej połówce nie zmieniło się od pierwszego dnia, w dobrym sensie?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Jak druga połówka sprawia, że zwykły dzień staje się wyjątkowy?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Opisz drugą połówkę jak postać z baśni."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Co druga połówka robi dla ciebie najlepiej?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Jakie słowo najlepiej opisuje wasz związek?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Czym druga połówka wciąż cię zaskakuje?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, dlaczego wybierasz ją znowu i znowu."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Która piosenka jest o twojej drugiej połówce?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Którą cechę drugiej połówki chcesz przejąć?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Powiedz drugiej połówce, co masz teraz na sercu."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej się spóźnia?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "U kogo z nas „dobranoc” zwykle pada wcześniej?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas lepiej gotuje?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas dłużej się gniewa?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej kocha niespodzianki?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas szybciej wyciąga rękę na zgodę?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas głośniej chrapie?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas wydaje więcej na drobiazgi?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas lepiej odnajduje się w nowym mieście?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej gubi klucze?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas ma w sobie więcej romantyzmu?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas szybciej zasypia wieczorem?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas dłużej się szykuje?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas lepiej pamięta ważne daty?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "U kogo z nas „kocham cię” padło wcześniej? Bez sporów!"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej boi się horrorów?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej zjada ostatni kęs?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej lubi pospać dłużej w weekend?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas zachowuje więcej spokoju za kierownicą?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej koncertuje pod prysznicem?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas szybciej płacze na filmach?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej lubi słodycze?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej przypomina: „Było mówione!”?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas lepiej tańczy?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas wcześniej się budzi?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas zajmuje więcej miejsca w łóżku?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej lubi wszystko planować?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas szybciej traci cierpliwość w kolejce?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej fotografuje wszystko dookoła?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas daje lepsze rady?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas bardziej lubi się przytulać?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas dłużej da radę na bezludnej wyspie?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "Kto z nas częściej wybiera, co oglądamy wieczorem?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Patrzcie sobie w oczy przez 30 sekund bez śmiechu."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Powiedz drugiej połówce trzy komplementy w dziesięć sekund."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zatańczcie razem do pierwszej piosenki, która się włączy."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Narysuj portret drugiej połówki w minutę, nie patrząc na kartkę."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Przytulcie się i trwajcie tak przez 20 sekund."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Pokaż bez słów, jaka jest rano twoja druga połówka."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Wyznaj miłość głosem komentatora sportowego."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Wymyślcie razem nazwę i motto waszej drużyny."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Opowiedz historię waszego poznania jak baśń: „Dawno, dawno temu…”"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Powtórz gest albo zdanie, które druga połówka powtarza najczęściej."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Napiszcie do siebie krótkie liściki i zamieńcie się nimi."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zróbcie wspólne selfie z najdziwniejszymi minami."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zaśpiewaj drugiej połówce zwrotkę dowolnej piosenki o miłości."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zrób drugiej połówce minutowy masaż ramion."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Pokaż, jak wyglądałoby wyznanie miłości w wieku siedemnastu lat."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zaplanujcie razem randkę w 30 sekund."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zagrajcie w „lustro”: jedna osoba się rusza, druga powtarza, przez 30 sekund."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Szepnij drugiej połówce do ucha coś słodkiego."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Rozśmiesz drugą połówkę w 30 sekund, bez łaskotania."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Opisz wasze pierwsze spotkanie trzema emoji i wyjaśnij."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Złóżcie razem dłonie w serce i zróbcie zdjęcie."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Opisz drugą połówkę, jakby to była licytacja na aukcji: same zalety!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Trzymajcie się za ręce i na zmianę wymieńcie pięć miejsc, które chcecie zobaczyć."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Rozmawiaj z drugą połówką przez minutę samymi pytaniami."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Odegrajcie scenę z waszego ulubionego filmu."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Powiedz „kocham cię” pięcioma różnymi głosami."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Na trzy powiedzcie naraz ulubione jedzenie drugiej strony."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Przetańczcie walca dookoła pokoju."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Pokaż bez słów waszą najzabawniejszą wspólną historię, a druga połówka zgaduje."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Wymyślcie własne powitanie: uścisk dłoni w trzech ruchach."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Daj drugiej połówce „kupon” na jedno życzenie i powiedz, za co."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Powiedz drugiej połówce, co jest w niej najlepsze, ale wierszem."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Pocałujcie się tak jak na pierwszej randce."
+    }
+  ]
+}

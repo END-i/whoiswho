@@ -1,0 +1,1229 @@
+{
+  "meta": {
+    "pack": {
+      "id": "friends",
+      "emoji": "🎉",
+      "title": "Paczka",
+      "description": "Dla paczki przyjaciół: „kto z nas”, historie, wyzwania",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Kto jest kim: paczka",
+    "rules": [
+      "Podawajcie sobie telefon po kolei i odpowiadajcie na karty."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "fwho",
+      "fguess",
+      "fstory",
+      "fdare",
+      "fifwhat",
+      "fhonest",
+      "flaugh"
+    ]
+  },
+  "categories": [
+    {
+      "id": "fwho",
+      "emoji": "👆",
+      "title": "Kto z nas?",
+      "description": "Na trzy wszyscy pokazują palcem"
+    },
+    {
+      "id": "fguess",
+      "emoji": "🔮",
+      "title": "Zgadnij",
+      "description": "Zgadnij coś o kimś z paczki, a potem sprawdź, czy to prawda"
+    },
+    {
+      "id": "fstory",
+      "emoji": "📸",
+      "title": "Historie",
+      "description": "Przygody warte opowiedzenia"
+    },
+    {
+      "id": "fdare",
+      "emoji": "🎯",
+      "title": "Wyzwanie",
+      "description": "Małe zadania dla odważnych dusz",
+      "brave": true
+    },
+    {
+      "id": "fifwhat",
+      "emoji": "🌈",
+      "title": "A gdyby…",
+      "description": "Wymyślone sytuacje i szalone plany"
+    },
+    {
+      "id": "fhonest",
+      "emoji": "💬",
+      "title": "Szczerze mówiąc",
+      "description": "Szczerze, ale bez przesady",
+      "brave": true
+    },
+    {
+      "id": "flaugh",
+      "emoji": "😂",
+      "title": "Śmiech",
+      "description": "Zabawne historie i scenki"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fw-01",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę zaspać na własny ślub?"
+    },
+    {
+      "id": "fw-02",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najszybciej wskoczy na parkiet na imprezie?"
+    },
+    {
+      "id": "fw-03",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę zdobyć sławę?"
+    },
+    {
+      "id": "fw-04",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najdłużej odpisuje na wiadomości?"
+    },
+    {
+      "id": "fw-05",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej się targuje na bazarze?"
+    },
+    {
+      "id": "fw-06",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę przeprowadzić się za granicę?"
+    },
+    {
+      "id": "fw-07",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas zagada do każdego w kolejce?"
+    },
+    {
+      "id": "fw-08",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę zgubić się z GPS-em w ręku?"
+    },
+    {
+      "id": "fw-09",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najszybciej dowiaduje się o wszystkich nowinach paczki?"
+    },
+    {
+      "id": "fw-10",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas robi najwięcej zdjęć jedzenia?"
+    },
+    {
+      "id": "fw-11",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas da radę przetrwać apokalipsę zombie?"
+    },
+    {
+      "id": "fw-12",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najczęściej odwołuje plany w ostatniej chwili?"
+    },
+    {
+      "id": "fw-13",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę napisać książkę?"
+    },
+    {
+      "id": "fw-14",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej śpiewa na karaoke?"
+    },
+    {
+      "id": "fw-15",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę zasnąć w kinie?"
+    },
+    {
+      "id": "fw-16",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najczęściej mówi „jeszcze pięć minut”?"
+    },
+    {
+      "id": "fw-17",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej opowiada dowcipy?"
+    },
+    {
+      "id": "fw-18",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę wygrać w lotto i nikomu nie powiedzieć?"
+    },
+    {
+      "id": "fw-19",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najszybciej wyda całą wypłatę?"
+    },
+    {
+      "id": "fw-20",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę skończyć z dziesięcioma kotami?"
+    },
+    {
+      "id": "fw-21",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej poprowadzi wesele?"
+    },
+    {
+      "id": "fw-22",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę wyruszyć w góry i wrócić po godzinie?"
+    },
+    {
+      "id": "fw-23",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas zawsze ma ładowarkę dla wszystkich?"
+    },
+    {
+      "id": "fw-24",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej pamięta, kto komu ile jest winien?"
+    },
+    {
+      "id": "fw-25",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę zdobyć w sieci milion obserwujących?"
+    },
+    {
+      "id": "fw-26",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas najdłużej wybiera, co zamówić w restauracji?"
+    },
+    {
+      "id": "fw-27",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę rozpłakać się na weselu kogoś z paczki?"
+    },
+    {
+      "id": "fw-28",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas zje najostrzejszą papryczkę bez mrugnięcia okiem?"
+    },
+    {
+      "id": "fw-29",
+      "category": "fwho",
+      "type": "who",
+      "text": "Kto z nas ma największą szansę wymyślić szalony biznesplan?"
+    },
+    {
+      "id": "fg-01",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co ta osoba zamówi najpierw w barze?"
+    },
+    {
+      "id": "fg-02",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką piosenkę ta osoba wybierze na karaoke?"
+    },
+    {
+      "id": "fg-03",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki zawód ta osoba wybrałaby, gdyby mogła zacząć od nowa?"
+    },
+    {
+      "id": "fg-04",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Ile nieprzeczytanych wiadomości jest teraz w telefonie tej osoby?"
+    },
+    {
+      "id": "fg-05",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Który serial ta osoba oglądała najwięcej razy?"
+    },
+    {
+      "id": "fg-06",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Dokąd ta osoba pojechałaby jutro na urlop?"
+    },
+    {
+      "id": "fg-07",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki jest najdziwniejszy nawyk tej osoby?"
+    },
+    {
+      "id": "fg-08",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Czego ta osoba nigdy nie je?"
+    },
+    {
+      "id": "fg-09",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Kim ta osoba marzyła zostać w dzieciństwie?"
+    },
+    {
+      "id": "fg-10",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką jedną rzecz ta osoba zabrałaby na bezludną wyspę?"
+    },
+    {
+      "id": "fg-11",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O której ta osoba zwykle kładzie się spać?"
+    },
+    {
+      "id": "fg-12",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakiego słowa-wypełniacza ta osoba używa najczęściej?"
+    },
+    {
+      "id": "fg-13",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką aplikację ta osoba otwiera najczęściej?"
+    },
+    {
+      "id": "fg-14",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybierze ta osoba: góry czy plażę?"
+    },
+    {
+      "id": "fg-15",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką sławną osobę ta osoba chciałaby poznać?"
+    },
+    {
+      "id": "fg-16",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Ile filiżanek kawy ta osoba pije dziennie?"
+    },
+    {
+      "id": "fg-17",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakie jest popisowe danie tej osoby?"
+    },
+    {
+      "id": "fg-18",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co najbardziej irytuje tę osobę w innych ludziach?"
+    },
+    {
+      "id": "fg-19",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki był pierwszy koncert w życiu tej osoby?"
+    },
+    {
+      "id": "fg-20",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki gatunek filmów ta osoba lubi najbardziej?"
+    },
+    {
+      "id": "fg-21",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Czego ta osoba się boi, ale nie przyzna się do tego?"
+    },
+    {
+      "id": "fg-22",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakie zwierzę najbardziej przypomina ta osoba?"
+    },
+    {
+      "id": "fg-23",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Na co ta osoba wydałaby milion w pierwszej kolejności?"
+    },
+    {
+      "id": "fg-24",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Które hobby tej osoby zaskoczyłoby wszystkich?"
+    },
+    {
+      "id": "fg-25",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakiego napoju ta osoba nigdy by nie zamówiła?"
+    },
+    {
+      "id": "fg-26",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "W jakim mieście ta osoba chciałaby mieszkać?"
+    },
+    {
+      "id": "fg-27",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jak ta osoba spędza idealną niedzielę?"
+    },
+    {
+      "id": "fg-28",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaka książka albo film najbardziej wpłynęły na tę osobę?"
+    },
+    {
+      "id": "fg-29",
+      "category": "fguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jak miało na imię pierwsze zwierzę domowe tej osoby, jeśli jakieś było?"
+    },
+    {
+      "id": "fs-01",
+      "category": "fstory",
+      "text": "Przypomnij sobie poznanie jednej z najbliższych ci osób z paczki. Kto co powiedział najpierw?"
+    },
+    {
+      "id": "fs-02",
+      "category": "fstory",
+      "text": "Przypomnij sobie najzabawniejszą historię z kimś z paczki."
+    },
+    {
+      "id": "fs-03",
+      "category": "fstory",
+      "text": "Którą podróż z paczką pamiętasz najlepiej?"
+    },
+    {
+      "id": "fs-04",
+      "category": "fstory",
+      "text": "Opowiedz o najbardziej niezręcznej sytuacji, jaka spotkała cię publicznie."
+    },
+    {
+      "id": "fs-05",
+      "category": "fstory",
+      "text": "Przypomnij sobie, jak ktoś z paczki przyszedł ci na ratunek."
+    },
+    {
+      "id": "fs-06",
+      "category": "fstory",
+      "text": "Jaka była najlepsza impreza w twoim życiu?"
+    },
+    {
+      "id": "fs-07",
+      "category": "fstory",
+      "text": "Opowiedz o swoim pierwszym ekstremalnym przeżyciu."
+    },
+    {
+      "id": "fs-08",
+      "category": "fstory",
+      "text": "Do jakiej najgłupszej rzeczy namówiła cię paczka?"
+    },
+    {
+      "id": "fs-09",
+      "category": "fstory",
+      "text": "Przypomnij sobie pierwszą przygodę z jedną z najbliższych ci osób."
+    },
+    {
+      "id": "fs-10",
+      "category": "fstory",
+      "text": "Opowiedz swój najdziwniejszy sen."
+    },
+    {
+      "id": "fs-11",
+      "category": "fstory",
+      "text": "Jaka historia o tobie krąży w paczce? I czy jest prawdziwa?"
+    },
+    {
+      "id": "fs-12",
+      "category": "fstory",
+      "text": "Opowiedz o najgorszej randce, o jakiej wiesz."
+    },
+    {
+      "id": "fs-13",
+      "category": "fstory",
+      "text": "Przypomnij sobie swoją najzabawniejszą wpadkę w pracy albo w szkole."
+    },
+    {
+      "id": "fs-14",
+      "category": "fstory",
+      "text": "Która podróż zupełnie nie poszła zgodnie z planem?"
+    },
+    {
+      "id": "fs-15",
+      "category": "fstory",
+      "about": "any",
+      "text": "Jakie wrażenie zrobiła na tobie ta osoba na samym początku?"
+    },
+    {
+      "id": "fs-16",
+      "category": "fstory",
+      "text": "Opowiedz o chwili, która wtedy była naprawdę krępująca, a dziś jest zabawna."
+    },
+    {
+      "id": "fs-17",
+      "category": "fstory",
+      "text": "Jakie jest najdziwniejsze miejsce, w którym zdarzyło ci się nocować?"
+    },
+    {
+      "id": "fs-18",
+      "category": "fstory",
+      "text": "Jaki jest najlepszy prezent od paczki w twoim życiu?"
+    },
+    {
+      "id": "fs-19",
+      "category": "fstory",
+      "text": "Opowiedz historię, którą opowiadasz na każdej imprezie."
+    },
+    {
+      "id": "fs-20",
+      "category": "fstory",
+      "text": "Przypomnij sobie, jak ktoś z paczki mile cię zaskoczył."
+    },
+    {
+      "id": "fs-21",
+      "category": "fstory",
+      "text": "Jaka jest twoja najbardziej szalona przygoda?"
+    },
+    {
+      "id": "fs-22",
+      "category": "fstory",
+      "text": "Przypomnij sobie dzień, w którym wszystko szło nie tak, ale skończył się dobrze."
+    },
+    {
+      "id": "fs-23",
+      "category": "fstory",
+      "text": "Opowiedz o swojej pierwszej pracy."
+    },
+    {
+      "id": "fs-24",
+      "category": "fstory",
+      "text": "Jakiej piosenki nie da się słuchać bez wspomnień? Jakich?"
+    },
+    {
+      "id": "fs-25",
+      "category": "fstory",
+      "text": "Komu z paczki chcesz podziękować? Za co?"
+    },
+    {
+      "id": "fs-26",
+      "category": "fstory",
+      "text": "Jakie było twoje najzabawniejsze nieporozumienie?"
+    },
+    {
+      "id": "fs-27",
+      "category": "fstory",
+      "text": "Którą imprezę ze szkoły albo ze studiów pamiętasz najlepiej?"
+    },
+    {
+      "id": "fs-28",
+      "category": "fstory",
+      "text": "Opowiedz o chwili, kiedy wszystko rozstrzygnęło się w kilka minut."
+    },
+    {
+      "id": "fs-29",
+      "category": "fstory",
+      "text": "Jaka jest najodważniejsza rzecz, jaką przyszło ci zrobić?"
+    },
+    {
+      "id": "fs-30",
+      "category": "fstory",
+      "text": "Jaka decyzja zmieniła twoje życie?"
+    },
+    {
+      "id": "fs-31",
+      "category": "fstory",
+      "text": "Co pamiętasz o sobie z czasów, kiedy miało się dziesięć lat?"
+    },
+    {
+      "id": "fx-01",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Powiedz każdej osobie w grze komplement w 30 sekund."
+    },
+    {
+      "id": "fx-02",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż, jak tańczysz, kiedy nikt nie patrzy."
+    },
+    {
+      "id": "fx-03",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Mów z akcentem aż do następnej kolejki."
+    },
+    {
+      "id": "fx-04",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż bez słów słynną postać, a reszta zgaduje."
+    },
+    {
+      "id": "fx-05",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Opowiedz dowcip tak, żeby choć jedna osoba się zaśmiała."
+    },
+    {
+      "id": "fx-06",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Przejdź przez pokój najlepszym krokiem z wybiegu."
+    },
+    {
+      "id": "fx-07",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zaśpiewaj refren dowolnej piosenki, zamieniając każde słowo na „miau”."
+    },
+    {
+      "id": "fx-08",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Opowiedz o swoim dniu jak w wiadomościach telewizyjnych."
+    },
+    {
+      "id": "fx-09",
+      "category": "fdare",
+      "about": "any",
+      "type": "activity",
+      "text": "Nie mrugaj, kiedy ta osoba liczy do 15."
+    },
+    {
+      "id": "fx-10",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zrób 10 przysiadów, recytując wiersz."
+    },
+    {
+      "id": "fx-11",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż emocję, a reszta zgaduje: radość, zazdrość, nudę czy zachwyt."
+    },
+    {
+      "id": "fx-12",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Wznieś toast za wszystkich tutaj w 20 sekund."
+    },
+    {
+      "id": "fx-13",
+      "category": "fdare",
+      "about": "any",
+      "type": "activity",
+      "text": "Narysuj tę osobę w 30 sekund z zamkniętymi oczami."
+    },
+    {
+      "id": "fx-14",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zareklamuj wszystko, co masz w kieszeniach albo w torbie."
+    },
+    {
+      "id": "fx-15",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Udawaj budzik, a reszta ocenia, czy brzmi podobnie."
+    },
+    {
+      "id": "fx-16",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Powiedz trzy razy bez pomyłki: „Stół z powyłamywanymi nogami”."
+    },
+    {
+      "id": "fx-17",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Do następnej kolejki odpowiadaj na wszystko tylko „tak” albo „nie”."
+    },
+    {
+      "id": "fx-18",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż, jak rano idziesz do ekspresu do kawy."
+    },
+    {
+      "id": "fx-19",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Wymyśl i pokaż nowy krok taneczny, a wszyscy go powtarzają."
+    },
+    {
+      "id": "fx-20",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Odegraj scenkę: obsługujesz stoliki w bardzo dziwnej restauracji."
+    },
+    {
+      "id": "fx-21",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Rozśmiesz dowolną osobę w grze w 30 sekund, bez łaskotania."
+    },
+    {
+      "id": "fx-22",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż swoją minę, kiedy ktoś zdradza ci zakończenie filmu."
+    },
+    {
+      "id": "fx-23",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Wymień pięć stolic w dziesięć sekund."
+    },
+    {
+      "id": "fx-24",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zachowaj kamienną twarz przez 20 sekund, kiedy wszyscy próbują cię rozśmieszyć."
+    },
+    {
+      "id": "fx-25",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Opowiedz „Trzy małe świnki” w 30 sekund jak horror."
+    },
+    {
+      "id": "fx-26",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż, jak zachowujesz się na rozmowie o pracę."
+    },
+    {
+      "id": "fx-27",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zrób najlepsze selfie całej paczki."
+    },
+    {
+      "id": "fx-28",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Zapowiedz następną kolejkę jak konferansjer na gali bokserskiej."
+    },
+    {
+      "id": "fx-29",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Opowiedz fabułę ulubionego filmu w 20 sekund."
+    },
+    {
+      "id": "fx-30",
+      "category": "fdare",
+      "type": "activity",
+      "text": "Pokaż swoją reakcję na wiadomość, że jutro nie trzeba iść do pracy."
+    },
+    {
+      "id": "fi-01",
+      "category": "fifwhat",
+      "text": "Gdyby można było przez jeden dzień żyć cudzym życiem, czyim?"
+    },
+    {
+      "id": "fi-02",
+      "category": "fifwhat",
+      "text": "Gdyby można było zniknąć wszystkim z oczu na jeden dzień, co robisz najpierw?"
+    },
+    {
+      "id": "fi-03",
+      "category": "fifwhat",
+      "text": "Do którego roku ruszasz wehikułem czasu: w przeszłość czy w przyszłość?"
+    },
+    {
+      "id": "fi-04",
+      "category": "fifwhat",
+      "text": "Gdyby jedna rzecz w tym pokoju ożyła, która by to była i co powiedziałaby o nas?"
+    },
+    {
+      "id": "fi-05",
+      "category": "fifwhat",
+      "text": "Gdyby cała paczka założyła wspólny biznes, jaki by to był?"
+    },
+    {
+      "id": "fi-06",
+      "category": "fifwhat",
+      "text": "Gdyby twoje życie było filmem, jaki miałby gatunek?"
+    },
+    {
+      "id": "fi-07",
+      "category": "fifwhat",
+      "text": "Gdyby można było wymienić jeden talent na inny, to jaki na jaki?"
+    },
+    {
+      "id": "fi-08",
+      "category": "fifwhat",
+      "text": "Gdyby jutro wszystkim odwołano pracę, co robisz?"
+    },
+    {
+      "id": "fi-09",
+      "category": "fifwhat",
+      "text": "Gdyby można było zaprosić na kolację kogokolwiek z historii, kogo?"
+    },
+    {
+      "id": "fi-10",
+      "category": "fifwhat",
+      "text": "Gdyby można było zamienić się miejscami ze sławną osobą na jeden dzień, z kim?"
+    },
+    {
+      "id": "fi-11",
+      "category": "fifwhat",
+      "text": "Gdyby nasza paczka miała własny hymn, jak by się zaczynał?"
+    },
+    {
+      "id": "fi-12",
+      "category": "fifwhat",
+      "text": "Gdyby można było nauczyć się dowolnego języka w jedną noc, którego?"
+    },
+    {
+      "id": "fi-13",
+      "category": "fifwhat",
+      "text": "Gdyby wszystkie zwierzęta nagle zaczęły mówić, które byłoby najbardziej niegrzeczne?"
+    },
+    {
+      "id": "fi-14",
+      "category": "fifwhat",
+      "text": "Gdyby można było zamieszkać w dowolnym filmie albo serialu, w którym?"
+    },
+    {
+      "id": "fi-15",
+      "category": "fifwhat",
+      "text": "Gdyby milion trafił do ciebie, ale trzeba go wydać w jeden dzień, na co idzie?"
+    },
+    {
+      "id": "fi-16",
+      "category": "fifwhat",
+      "text": "Co byłoby dla ciebie najtrudniejsze w miesiącu bez telefonu?"
+    },
+    {
+      "id": "fi-17",
+      "category": "fifwhat",
+      "text": "Gdyby supermoc działała tylko przez godzinę, jaka i po co?"
+    },
+    {
+      "id": "fi-18",
+      "category": "fifwhat",
+      "text": "Gdyby kraj był pod twoimi rządami przez jeden dzień, jakie byłoby pierwsze nowe prawo?"
+    },
+    {
+      "id": "fi-19",
+      "category": "fifwhat",
+      "text": "Gdyby nasza paczka trafiła na bezludną wyspę, kto by się tam czym zajmował?"
+    },
+    {
+      "id": "fi-20",
+      "category": "fifwhat",
+      "text": "Jaką postacią z kreskówki chcesz być?"
+    },
+    {
+      "id": "fi-21",
+      "category": "fifwhat",
+      "text": "Gdyby można było poznać odpowiedź na jedno dowolne pytanie, o co pytasz?"
+    },
+    {
+      "id": "fi-22",
+      "category": "fifwhat",
+      "text": "Gdyby jutro można było bez żadnych formalności przeprowadzić się do dowolnego kraju, dokąd?"
+    },
+    {
+      "id": "fi-23",
+      "category": "fifwhat",
+      "text": "Gdyby powstał twój własny program w telewizji, o czym by był?"
+    },
+    {
+      "id": "fi-24",
+      "category": "fifwhat",
+      "text": "Gdyby można było wymazać z pamięci jeden film, żeby obejrzeć go jeszcze raz jak pierwszy, który?"
+    },
+    {
+      "id": "fi-25",
+      "category": "fifwhat",
+      "text": "W jakiej epoce chcesz pożyć, choćby przez tydzień?"
+    },
+    {
+      "id": "fi-26",
+      "category": "fifwhat",
+      "text": "Gdyby kosmici poprosili o pokazanie najlepszej rzeczy na Ziemi, co im pokazujesz?"
+    },
+    {
+      "id": "fi-27",
+      "category": "fifwhat",
+      "text": "Gdyby każda osoba tutaj miała swoją biografię, jaki tytuł miałaby twoja?"
+    },
+    {
+      "id": "fi-28",
+      "category": "fifwhat",
+      "text": "Gdyby można było pozbyć się na zawsze jednego obowiązku, którego?"
+    },
+    {
+      "id": "fh-01",
+      "category": "fhonest",
+      "text": "Jaka jest twoja grzeszna przyjemność: piosenka, serial czy jedzenie?"
+    },
+    {
+      "id": "fh-02",
+      "category": "fhonest",
+      "text": "Co robisz, kiedy nikt nie patrzy?"
+    },
+    {
+      "id": "fh-03",
+      "category": "fhonest",
+      "text": "Jaką radę łatwo ci dawać, a trudno stosować?"
+    },
+    {
+      "id": "fh-04",
+      "category": "fhonest",
+      "text": "Czego boisz się najbardziej?"
+    },
+    {
+      "id": "fh-05",
+      "category": "fhonest",
+      "text": "Co najbardziej irytuje cię w mediach społecznościowych?"
+    },
+    {
+      "id": "fh-06",
+      "category": "fhonest",
+      "text": "Co ludzie często źle rozumieją w tobie?"
+    },
+    {
+      "id": "fh-07",
+      "category": "fhonest",
+      "text": "Którą swoją decyzję uważasz za najlepszą?"
+    },
+    {
+      "id": "fh-08",
+      "category": "fhonest",
+      "text": "O czym najczęściej marzysz przed zaśnięciem?"
+    },
+    {
+      "id": "fh-09",
+      "category": "fhonest",
+      "text": "Jakie jest twoje największe zwycięstwo w życiu?"
+    },
+    {
+      "id": "fh-10",
+      "category": "fhonest",
+      "text": "Co najtrudniej ci powiedzieć na głos?"
+    },
+    {
+      "id": "fh-11",
+      "category": "fhonest",
+      "text": "Na co tracisz najwięcej czasu?"
+    },
+    {
+      "id": "fh-12",
+      "category": "fhonest",
+      "text": "Jakiego nawyku chcesz się pozbyć, ale nie umiesz?"
+    },
+    {
+      "id": "fh-13",
+      "category": "fhonest",
+      "text": "Co najbardziej cenisz w przyjaźni?"
+    },
+    {
+      "id": "fh-14",
+      "category": "fhonest",
+      "text": "Co ostatnio rozbawiło cię do łez?"
+    },
+    {
+      "id": "fh-15",
+      "category": "fhonest",
+      "text": "Jaką piosenkę śpiewasz, kiedy nikt nie słyszy?"
+    },
+    {
+      "id": "fh-16",
+      "category": "fhonest",
+      "text": "Jakie jedzenie uwielbiasz, choć wszyscy uważają je za dziwne?"
+    },
+    {
+      "id": "fh-17",
+      "category": "fhonest",
+      "text": "Co zmieniło się w tobie przez ostatnie pięć lat?"
+    },
+    {
+      "id": "fh-18",
+      "category": "fhonest",
+      "text": "Jaką bezużyteczną rzecz trzymasz od lat?"
+    },
+    {
+      "id": "fh-19",
+      "category": "fhonest",
+      "text": "Czego chcesz spróbować, ale się boisz?"
+    },
+    {
+      "id": "fh-20",
+      "category": "fhonest",
+      "text": "Czego nigdy nie robisz w weekend, choć warto by?"
+    },
+    {
+      "id": "fh-21",
+      "category": "fhonest",
+      "text": "W jakiej sprawie zmieniło się twoje zdanie w ostatnim roku?"
+    },
+    {
+      "id": "fh-22",
+      "category": "fhonest",
+      "text": "O czym możesz słuchać godzinami?"
+    },
+    {
+      "id": "fh-23",
+      "category": "fhonest",
+      "text": "Jaka „prawda” z dzieciństwa długo była dla ciebie prawdą?"
+    },
+    {
+      "id": "fh-24",
+      "category": "fhonest",
+      "text": "Co daje ci najwięcej energii?"
+    },
+    {
+      "id": "fh-25",
+      "category": "fhonest",
+      "text": "Jaki był twój największy wydatek na zachciankę ostatnio?"
+    },
+    {
+      "id": "fh-26",
+      "category": "fhonest",
+      "text": "Z czego najtrudniej ci zrezygnować?"
+    },
+    {
+      "id": "fh-27",
+      "category": "fhonest",
+      "text": "Jaką radę warto dać piętnastoletniej wersji siebie?"
+    },
+    {
+      "id": "fh-28",
+      "category": "fhonest",
+      "text": "Co napawa cię dumą, choć rzadko o tym mówisz?"
+    },
+    {
+      "id": "fl-01",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Pokaż, jak reagujesz na niespodziewany telefon od szefostwa."
+    },
+    {
+      "id": "fl-02",
+      "category": "flaugh",
+      "text": "Jaka była najzabawniejsza autokorekta w twoich wiadomościach?"
+    },
+    {
+      "id": "fl-03",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Opowiedz najnowsze wiadomości jak bajkę na dobranoc."
+    },
+    {
+      "id": "fl-04",
+      "category": "flaugh",
+      "text": "Jakie jest najdziwniejsze wyszukiwanie w historii twojej przeglądarki?"
+    },
+    {
+      "id": "fl-05",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Powiedz „Dobry wieczór” tak, jak powiedziałby kot, pirat i robot."
+    },
+    {
+      "id": "fl-06",
+      "category": "flaugh",
+      "text": "Jakie jest najzabawniejsze słowo, które znasz i lubisz?"
+    },
+    {
+      "id": "fl-07",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Opisz swój poranek dźwiękami, bez słów."
+    },
+    {
+      "id": "fl-08",
+      "category": "flaugh",
+      "text": "Jak najzabawniej ktoś przekręcił twoje imię?"
+    },
+    {
+      "id": "fl-09",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Wymyśl reklamę zwykłej łyżki w 20 sekund."
+    },
+    {
+      "id": "fl-10",
+      "category": "flaugh",
+      "text": "Jakie było twoje najzabawniejsze przezwisko?"
+    },
+    {
+      "id": "fl-11",
+      "category": "flaugh",
+      "about": "any",
+      "type": "activity",
+      "text": "Pokaż, jak ta osoba cieszy się z wygranej w planszówkę. Życzliwie!"
+    },
+    {
+      "id": "fl-12",
+      "category": "flaugh",
+      "text": "Jaki był twój najgłupszy zakup?"
+    },
+    {
+      "id": "fl-13",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Przedstaw jutrzejszą prognozę pogody z dramatyzmem jak w telenoweli."
+    },
+    {
+      "id": "fl-14",
+      "category": "flaugh",
+      "text": "Co najzabawniejszego powiedziało ci kiedyś dziecko?"
+    },
+    {
+      "id": "fl-15",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Pokaż, jak zachowuje się kot, kiedy nikt go nie nakarmił na czas."
+    },
+    {
+      "id": "fl-16",
+      "category": "flaugh",
+      "text": "Jakie jest twoje najzabawniejsze zdjęcie i gdzie ono teraz jest?"
+    },
+    {
+      "id": "fl-17",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Zaśpiewaj menu dowolnej kawiarni jak arię operową."
+    },
+    {
+      "id": "fl-18",
+      "category": "flaugh",
+      "text": "Który mem najlepiej opisuje twój tydzień?"
+    },
+    {
+      "id": "fl-19",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Pokaż w zwolnionym tempie, jak łapiesz muchę."
+    },
+    {
+      "id": "fl-20",
+      "category": "flaugh",
+      "text": "Jakie słowo długo sprawiało ci kłopot z wymową?"
+    },
+    {
+      "id": "fl-21",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Odegraj reklamę siebie: idealna osoba do mieszkania po sąsiedzku."
+    },
+    {
+      "id": "fl-22",
+      "category": "flaugh",
+      "text": "Co najzabawniejszego wymsknęło ci się w niezręcznej chwili?"
+    },
+    {
+      "id": "fl-23",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Daj głos czajnikowi: co mówi, kiedy się gotuje?"
+    },
+    {
+      "id": "fl-24",
+      "category": "flaugh",
+      "text": "Jaki zabawny nawyk przeszedł na ciebie od bliskiej osoby?"
+    },
+    {
+      "id": "fl-25",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Powiedz trzy razy szybko: „Król Karol kupił królowej Karolinie korale koloru koralowego”."
+    },
+    {
+      "id": "fl-26",
+      "category": "flaugh",
+      "text": "Z czego w sobie najbardziej się śmiejesz?"
+    },
+    {
+      "id": "fl-27",
+      "category": "flaugh",
+      "type": "activity",
+      "text": "Pokaż, jak wszyscy wyglądamy, czekając na jedzenie w restauracji."
+    },
+    {
+      "id": "fl-28",
+      "category": "flaugh",
+      "text": "Jaka jest najzabawniejsza scena uliczna w twojej pamięci?"
+    }
+  ]
+}

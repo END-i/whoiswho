@@ -11,4 +11,4 @@ export const setLang = (lang) => {
   document.title = t('app.title');
   document.querySelector('meta[name=description]')?.setAttribute('content', t('app.description'));
 };
-export const t = (key, params) => translate(DICTS[i18n.lang], key, params);
+export const t = (key, params) => translate(DICTS[i18n.lang], key, params, i18n.lang);

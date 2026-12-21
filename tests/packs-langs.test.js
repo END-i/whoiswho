@@ -18,6 +18,7 @@ const FOREIGN = {
   de: /[а-яёіїєґñ]/i,
   fr: /[а-яёіїєґñßäö]/i,
   pt: /[а-яёіїєґñßäöèùœ]/i,
+  pl: /[а-яёіїєґñßäöüàèçãõ]/i,
 };
 
 const TEXT = new Set(['text', 'answer', 'tip']);

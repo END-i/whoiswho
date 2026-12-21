@@ -1,5 +1,9 @@
 # Was ist neu
 
+## 1.20.0 — 21.12.2026
+
+- Das Spiel auf Polnisch: die Oberfläche, alle Fragen und die Regeln. Eine polnische Stimme gibt es noch nicht.
+
 ## 1.19.0 — 21.12.2026
 
 - Das Spiel auf Portugiesisch (Brasilien): die Oberfläche, alle Fragen und die Regeln. Eine portugiesische Stimme gibt es noch nicht.
