@@ -15,6 +15,7 @@ const FOREIGN = {
   bg: /[іїєґыэёІЇЄҐЫЭЁ]/,
   en: /[а-яёіїєґ]/i,
   es: /[а-яёіїєґ]/i,
+  de: /[а-яёіїєґñ]/i,
 };
 
 const TEXT = new Set(['text', 'answer', 'tip']);

@@ -53,7 +53,7 @@ test('мови магазинів: усі, що мають опис у docs/stor
   assert.deepEqual(Object.keys(STORE_TEXTS).sort(), ['bg', 'en', 'es', 'uk']);
   assert.deepEqual(pickLangs([]), Object.keys(STORE_TEXTS));
   assert.deepEqual(pickLangs(['en', 'bg']), ['en', 'bg']);
-  assert.throws(() => pickLangs(['de']), /мовою: de/);
+  assert.throws(() => pickLangs(['ja']), /мовою: ja/);
 });
 
 test('написи кнопок — зі словника гри: з емодзі й без, саме тією мовою', () => {

@@ -1,5 +1,10 @@
 # What's new
 
+## 1.17.0 — 21.12.2026
+
+- The game in German: the interface, every question and the rules. There is no German voice yet.
+- A language without a voice shows no 🔊 button and no read-aloud switches.
+
 ## 1.16.0 — 21.12.2026
 
 - The first launch uses your phone's language if the game knows it (English, Spanish, Bulgarian, Russian), otherwise Ukrainian. If you have played before, your language stays the same; change it in “⚙️ Settings”.

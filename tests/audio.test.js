@@ -355,6 +355,11 @@ test('listenMode: файл має перевагу, голос — лише як
   assert.equal(listenMode('b', {}), null);
 });
 
+test('listenMode: мова без жодного запису — кнопки немає, навіть з увімкненим голосом телефону', () => {
+  assert.equal(listenMode('b', { ids: new Set(), voiceOn: true, voice: {} }), null);
+  assert.equal(listenMode('b', { voiceOn: true, voice: {} }), null);
+});
+
 test('playQuestion: файл — Audio з правильною адресою, стоп ставить на паузу', async () => {
   const made = [];
   let ended = 0;
@@ -630,12 +635,13 @@ test('маніфест озвучки: відбиток тексту, оновл
 
 test('--lang: українська за замовчуванням, російська зі своїм стилем читання; невідома мова — помилка', () => {
   assert.equal(parseArgs(['--engine', 'gemini', '--lang', 'ru']).lang, 'ru');
-  assert.throws(() => parseArgs(['--lang', 'de']), /Невідома мова: de/);
+  assert.throws(() => parseArgs(['--lang', 'ja']), /Невідома мова: ja/);
   assert.equal(GEMINI_STYLES.uk, GEMINI_STYLE);
   assert.match(GEMINI_STYLES.ru, /весело/);
   assert.ok(!/[іїєґ]/.test(GEMINI_STYLES.ru), 'стиль для російської — російською');
   assert.ok(!/[а-яіїєґ]/i.test(GEMINI_STYLES.en), 'стиль для англійської — англійською');
   assert.match(GEMINI_STYLES.es, /alegre/, 'стиль для іспанської — іспанською');
+  assert.match(GEMINI_STYLES.de, /fröhlich/, 'стиль для німецької — німецькою');
   assert.ok(/весело/.test(GEMINI_STYLES.bg) && !/[ыэёіїєґ]/.test(GEMINI_STYLES.bg), 'стиль для болгарської — болгарською');
 });
 

@@ -169,6 +169,8 @@
     <Info id="{uid}-sounds-tip" text={t('setup.soundsHint')} what={t('setup.soundsLabel')} />
     <input id="{uid}-sounds" type="checkbox" role="switch" bind:checked={settings.sounds} aria-label={t('setup.soundsLabel')} aria-describedby="{uid}-sounds-tip" />
   </div>
+  <!-- мова ще без озвучки (audioCount 0): читати нічого — ні автоматичного читання, ні голосу телефону -->
+  {#if audioCount}
   <div class="opt sw tipped">
     <label class="lbl" for="{uid}-read">{t('setup.autoRead')}</label>
     <Info id="{uid}-read-tip" text={t('setup.autoReadHint')} what={t('setup.autoReadLabel')} />
@@ -178,10 +180,11 @@
   {#if !audioFull}
   <label class="opt sw" class:off={!voiceAvailable}>
     <span><span class="lbl">{t('setup.voice')}</span><small>{voiceAvailable
-      ? t('setup.voiceHint') + (audioCount ? t('setup.voiceRecorded', { n: audioCount }) : '')
+      ? t('setup.voiceHint') + t('setup.voiceRecorded', { n: audioCount })
       : t('setup.voiceNone')}</small></span>
     <input type="checkbox" role="switch" bind:checked={settings.voice} disabled={!voiceAvailable} aria-label={t('setup.voiceLabel')} />
   </label>
+  {/if}
   {/if}
   {#if audio?.total}
     <div class="opt audio">

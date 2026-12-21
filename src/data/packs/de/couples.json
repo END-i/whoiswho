@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "pack": {
+      "id": "couples",
+      "emoji": "💞",
+      "title": "Für Paare",
+      "description": "Nur für euch zwei: Erinnerungen, Träume, „Errate mich“",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "roleNames": {
+        "any": "dein Schatz"
+      }
+    },
+    "title": "Wer ist wer: Paare",
+    "rules": [
+      "Zwei Personen: Gebt euch das Handy gegenseitig weiter und beantwortet die Karten."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "cguess",
+      "cstory",
+      "cdreams",
+      "cwarm",
+      "cwho",
+      "cdare"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cguess",
+      "emoji": "🔮",
+      "title": "Errate mich",
+      "description": "Errate, was dein Schatz antworten würde"
+    },
+    {
+      "id": "cstory",
+      "emoji": "📸",
+      "title": "Unsere Geschichte",
+      "description": "Erinnerungen, die man gern noch einmal erzählt"
+    },
+    {
+      "id": "cdreams",
+      "emoji": "✨",
+      "title": "Träume und Pläne",
+      "description": "Über die Zukunft, die ihr gemeinsam baut"
+    },
+    {
+      "id": "cwarm",
+      "emoji": "💞",
+      "title": "Herzenswärme",
+      "description": "Was man öfter sagen sollte",
+      "brave": true
+    },
+    {
+      "id": "cwho",
+      "emoji": "👆",
+      "title": "Wer von uns beiden?",
+      "description": "Auf drei zeigt ihr aufeinander"
+    },
+    {
+      "id": "cdare",
+      "emoji": "🎯",
+      "title": "Mutprobe zu zweit",
+      "description": "Kleine Aufgaben, bei denen ihr lachen werdet",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "cg-01",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Welches Gericht bestellt dein Schatz in einem neuen Restaurant?"
+    },
+    {
+      "id": "cg-02",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Welches Lied geht deinem Schatz gerade nicht aus dem Kopf?"
+    },
+    {
+      "id": "cg-03",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was macht dein Schatz morgens als Allererstes?"
+    },
+    {
+      "id": "cg-04",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Wohin würde dein Schatz jetzt sofort reisen, wenn alles ginge?"
+    },
+    {
+      "id": "cg-05",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was würde dein Schatz wählen: einen Abend unter der Decke oder eine Party mit Freunden?"
+    },
+    {
+      "id": "cg-06",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Errate den Lieblingsfilm deines Schatzes."
+    },
+    {
+      "id": "cg-07",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Welches Wort benutzt dein Schatz am häufigsten?"
+    },
+    {
+      "id": "cg-08",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was hebt die Laune deines Schatzes am schnellsten?"
+    },
+    {
+      "id": "cg-09",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Wovor hat dein Schatz am meisten Angst: Spinnen, Höhe oder Anrufen von unbekannten Nummern?"
+    },
+    {
+      "id": "cg-10",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Welche Superkraft hätte dein Schatz gern?"
+    },
+    {
+      "id": "cg-11",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Wie lange braucht dein Schatz, um sich zum Ausgehen fertig zu machen?"
+    },
+    {
+      "id": "cg-12",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Welches Geschenk möchte dein Schatz auf keinen Fall bekommen?"
+    },
+    {
+      "id": "cg-13",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was macht dein Schatz, wenn die Nerven flattern?"
+    },
+    {
+      "id": "cg-14",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Was trinkt dein Schatz morgens, Kaffee oder Tee, und womit?"
+    },
+    {
+      "id": "cg-15",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Mit wem war dein Schatz als Kind am besten befreundet?"
+    },
+    {
+      "id": "cg-16",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Welche Jahreszeit mag dein Schatz am liebsten, und warum?"
+    },
+    {
+      "id": "cg-17",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was isst dein Schatz nie, egal wie sehr du dich bemühst?"
+    },
+    {
+      "id": "cg-18",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Welche Hausarbeit mag dein Schatz am wenigsten?"
+    },
+    {
+      "id": "cg-19",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Was wollte dein Schatz als Kind werden?"
+    },
+    {
+      "id": "cg-20",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was ist der Lieblingsort deines Schatzes in der Stadt?"
+    },
+    {
+      "id": "cg-21",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Was würde dein Schatz nach einem Millionengewinn als Erstes tun?"
+    },
+    {
+      "id": "cg-22",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was hält dein Schatz für die eigene beste Eigenschaft?"
+    },
+    {
+      "id": "cg-23",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Wie würde dein Schatz einen perfekten freien Tag allein verbringen?"
+    },
+    {
+      "id": "cg-24",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Welches Haustier hätte dein Schatz gern?"
+    },
+    {
+      "id": "cg-25",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Welches Buch oder welche Serie hat bei deinem Schatz etwas verändert?"
+    },
+    {
+      "id": "cg-26",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was nervt deinen Schatz am meisten? Ehrlich!"
+    },
+    {
+      "id": "cg-27",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Auf wessen Konzert würde dein Schatz jetzt sofort gehen?"
+    },
+    {
+      "id": "cg-28",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was würde dein Schatz mit einem freien Tag ganz ohne Pläne machen?"
+    },
+    {
+      "id": "cg-29",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Was war das Lieblingsspielzeug deines Schatzes als Kind?"
+    },
+    {
+      "id": "cg-30",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was kann dein Schatz, was du nicht kannst?"
+    },
+    {
+      "id": "cg-31",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Welche Eissorte nimmt dein Schatz?"
+    },
+    {
+      "id": "cg-32",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Was kann dein Schatz am schwersten verzeihen?"
+    },
+    {
+      "id": "cg-33",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Rate mal: Mit welcher berühmten Person würde dein Schatz gern zu Abend essen?"
+    },
+    {
+      "id": "cg-34",
+      "category": "cguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Wie zeigt man deinem Schatz Liebe am besten: mit Worten, Umarmungen, Geschenken, Hilfe oder gemeinsamer Zeit?"
+    },
+    {
+      "id": "cs-01",
+      "category": "cstory",
+      "text": "Was war dein erster Eindruck von deinem Schatz?"
+    },
+    {
+      "id": "cs-02",
+      "category": "cstory",
+      "text": "Was ist dein Lieblingsfoto von euch beiden, und warum?"
+    },
+    {
+      "id": "cs-03",
+      "category": "cstory",
+      "text": "Erinnere dich an einen Moment, in dem ihr so gelacht habt, dass ihr nicht aufhören konntet."
+    },
+    {
+      "id": "cs-04",
+      "category": "cstory",
+      "text": "Wie war euer erstes Date? Woran erinnerst du dich am besten?"
+    },
+    {
+      "id": "cs-05",
+      "category": "cstory",
+      "text": "Erinnere dich an eure schönste gemeinsame Reise."
+    },
+    {
+      "id": "cs-06",
+      "category": "cstory",
+      "text": "Wann hast du zum ersten Mal gemerkt, dass es etwas Ernstes ist?"
+    },
+    {
+      "id": "cs-07",
+      "category": "cstory",
+      "text": "Erinnere dich an ein Geschenk von deinem Schatz, das dir bis heute das Herz wärmt."
+    },
+    {
+      "id": "cs-08",
+      "category": "cstory",
+      "text": "Was ist euer Lied, und wie kam es dazu?"
+    },
+    {
+      "id": "cs-09",
+      "category": "cstory",
+      "text": "Erinnere dich an einen Tag, an dem nichts nach Plan lief, der aber toll wurde."
+    },
+    {
+      "id": "cs-10",
+      "category": "cstory",
+      "text": "Welches eurer gemeinsamen Rituale magst du am meisten?"
+    },
+    {
+      "id": "cs-11",
+      "category": "cstory",
+      "text": "Erinnere dich an euer leckerstes gemeinsames Abendessen."
+    },
+    {
+      "id": "cs-12",
+      "category": "cstory",
+      "text": "Wann hat dein Schatz dich am meisten überrascht?"
+    },
+    {
+      "id": "cs-13",
+      "category": "cstory",
+      "text": "Erinnere dich an euren ersten Streit. Worum ging es, und wie habt ihr euch versöhnt?"
+    },
+    {
+      "id": "cs-14",
+      "category": "cstory",
+      "text": "Auf welchen gemeinsamen Erfolg bist du am meisten stolz?"
+    },
+    {
+      "id": "cs-15",
+      "category": "cstory",
+      "text": "Erinnere dich, wie ihr zusammen etwas Schweres durchgestanden habt."
+    },
+    {
+      "id": "cs-16",
+      "category": "cstory",
+      "text": "Welchen gemeinsamen Feiertag hast du am besten in Erinnerung?"
+    },
+    {
+      "id": "cs-17",
+      "category": "cstory",
+      "text": "Erinnere dich an den romantischsten Moment eurer Beziehung."
+    },
+    {
+      "id": "cs-18",
+      "category": "cstory",
+      "text": "Woran erinnerst du dich bei euren ersten Nachrichten oder dem ersten Telefonat?"
+    },
+    {
+      "id": "cs-19",
+      "category": "cstory",
+      "text": "Erinnere dich an einen Moment, in dem dein Schatz dich genau dann unterstützt hat, als du es am meisten gebraucht hast."
+    },
+    {
+      "id": "cs-20",
+      "category": "cstory",
+      "text": "Welche verrückte Sache habt ihr zusammen gemacht, über die ihr heute noch lacht?"
+    },
+    {
+      "id": "cs-21",
+      "category": "cstory",
+      "text": "Erinnere dich an einen Ort, an den du gern zurückkehren würdest, nur ihr zwei."
+    },
+    {
+      "id": "cs-22",
+      "category": "cstory",
+      "text": "Welchen Film oder welche Serie habt ihr zusammen geschaut, die „eure“ geworden ist?"
+    },
+    {
+      "id": "cs-23",
+      "category": "cstory",
+      "text": "Erinnere dich an euer längstes Gespräch. Worum ging es?"
+    },
+    {
+      "id": "cs-24",
+      "category": "cstory",
+      "text": "Was hat sich bei dir verändert, seit ihr zusammen seid?"
+    },
+    {
+      "id": "cs-25",
+      "category": "cstory",
+      "text": "Erinnere dich daran, wie dein Schatz zum ersten Mal deine Familie oder deinen Freundeskreis getroffen hat."
+    },
+    {
+      "id": "cs-26",
+      "category": "cstory",
+      "text": "Welchen Insiderwitz versteht nur ihr zwei, und woher kommt er?"
+    },
+    {
+      "id": "cs-27",
+      "category": "cstory",
+      "text": "Erinnere dich an die unerwartetste Überraschung, die ihr euch gemacht habt."
+    },
+    {
+      "id": "cs-28",
+      "category": "cstory",
+      "text": "Welches Wetter, welcher Duft oder welches Lied erinnert dich sofort an euch zwei?"
+    },
+    {
+      "id": "cs-29",
+      "category": "cstory",
+      "text": "Erinnere dich an einen perfekten Morgen."
+    },
+    {
+      "id": "cs-30",
+      "category": "cstory",
+      "text": "Wann habt ihr zuletzt zusammen etwas zum ersten Mal gemacht?"
+    },
+    {
+      "id": "cs-31",
+      "category": "cstory",
+      "text": "Erinnere dich an einen Moment, in dem du auf deinen Schatz stolz warst."
+    },
+    {
+      "id": "cs-32",
+      "category": "cstory",
+      "text": "Welches gemeinsame Abenteuer könntet ihr euren Enkelkindern erzählen?"
+    },
+    {
+      "id": "cs-33",
+      "category": "cstory",
+      "text": "Erinnere dich daran, wie ihr zusammen gekocht habt, und was dabei herauskam."
+    },
+    {
+      "id": "cs-34",
+      "category": "cstory",
+      "text": "Welchen Tag eurer Beziehung würdest du gern noch einmal erleben?"
+    },
+    {
+      "id": "cd-01",
+      "category": "cdreams",
+      "text": "Wo siehst du euch beide in zehn Jahren?"
+    },
+    {
+      "id": "cd-02",
+      "category": "cdreams",
+      "text": "Welche Reise müsst ihr unbedingt zusammen machen?"
+    },
+    {
+      "id": "cd-03",
+      "category": "cdreams",
+      "text": "Wenn ihr in jedem Land leben könntet, wohin würdet ihr ziehen?"
+    },
+    {
+      "id": "cd-04",
+      "category": "cdreams",
+      "text": "Welchen gemeinsamen Traum habt ihr noch nicht laut ausgesprochen?"
+    },
+    {
+      "id": "cd-05",
+      "category": "cdreams",
+      "text": "Was könntet ihr dieses Jahr zusammen lernen?"
+    },
+    {
+      "id": "cd-06",
+      "category": "cdreams",
+      "text": "Wie sähe euer perfektes Zuhause aus?"
+    },
+    {
+      "id": "cd-07",
+      "category": "cdreams",
+      "text": "Wenn ihr ein Jahr Urlaub hättet, wie würdet ihr es verbringen?"
+    },
+    {
+      "id": "cd-08",
+      "category": "cdreams",
+      "text": "Welches neue Ritual möchtet ihr zusammen beginnen?"
+    },
+    {
+      "id": "cd-09",
+      "category": "cdreams",
+      "text": "Was möchtest du öfter mit deinem Schatz zusammen machen?"
+    },
+    {
+      "id": "cd-10",
+      "category": "cdreams",
+      "text": "Welches Unternehmen könntet ihr zwei gründen?"
+    },
+    {
+      "id": "cd-11",
+      "category": "cdreams",
+      "text": "Wie feiert ihr euren nächsten Jahrestag?"
+    },
+    {
+      "id": "cd-12",
+      "category": "cdreams",
+      "text": "Was möchtet ihr mindestens einmal im Leben zusammen ausprobieren?"
+    },
+    {
+      "id": "cd-13",
+      "category": "cdreams",
+      "text": "Wenn ihr ein Buch über eure Beziehung schreiben würdet, wie hieße es?"
+    },
+    {
+      "id": "cd-14",
+      "category": "cdreams",
+      "text": "Welches Hobby könntet ihr teilen?"
+    },
+    {
+      "id": "cd-15",
+      "category": "cdreams",
+      "text": "Was bedeutet für dich „zusammen glücklich sein“ in zwanzig Jahren?"
+    },
+    {
+      "id": "cd-16",
+      "category": "cdreams",
+      "text": "Welches Abenteuer plant ihr für den nächsten Urlaub?"
+    },
+    {
+      "id": "cd-17",
+      "category": "cdreams",
+      "text": "Wenn ihr die Zeit für einen Tag anhalten könntet, wie würdet ihr ihn verbringen?"
+    },
+    {
+      "id": "cd-18",
+      "category": "cdreams",
+      "text": "Was sollte sich in eurem Alltag ändern, damit ihr mehr Zeit füreinander habt?"
+    },
+    {
+      "id": "cd-19",
+      "category": "cdreams",
+      "text": "Welche gesunde Gewohnheit möchtet ihr zusammen aufbauen?"
+    },
+    {
+      "id": "cd-20",
+      "category": "cdreams",
+      "text": "Wenn ihr eine Woche Reise irgendwohin gewinnen würdet, wohin ginge es?"
+    },
+    {
+      "id": "cd-21",
+      "category": "cdreams",
+      "text": "Wie sollte nächste Woche ein perfekter Abend zu zweit aussehen?"
+    },
+    {
+      "id": "cd-22",
+      "category": "cdreams",
+      "text": "Welches Ziel setzt du dir dieses Jahr, und wie kann dein Schatz dir helfen?"
+    },
+    {
+      "id": "cd-23",
+      "category": "cdreams",
+      "text": "Wenn ihr ein eigenes Lied hättet, wovon würde es handeln?"
+    },
+    {
+      "id": "cd-24",
+      "category": "cdreams",
+      "text": "Was in eurer Beziehung möchtest du für immer bewahren?"
+    },
+    {
+      "id": "cd-25",
+      "category": "cdreams",
+      "text": "Was könnt ihr einander beibringen?"
+    },
+    {
+      "id": "cd-26",
+      "category": "cdreams",
+      "text": "Wenn ihr in einem Märchen leben würdet, wie ginge eure Geschichte?"
+    },
+    {
+      "id": "cd-27",
+      "category": "cdreams",
+      "text": "Was macht ihr, wenn ihr endlich viel freie Zeit habt?"
+    },
+    {
+      "id": "cd-28",
+      "category": "cdreams",
+      "text": "Welches Gericht wollt ihr zusammen kochen lernen?"
+    },
+    {
+      "id": "cd-29",
+      "category": "cdreams",
+      "text": "Wohin fahrt ihr, wenn ihr beide achtzig seid?"
+    },
+    {
+      "id": "cd-30",
+      "category": "cdreams",
+      "text": "Welchen kleinen Wunsch deines Schatzes kannst du diesen Monat erfüllen?"
+    },
+    {
+      "id": "cd-31",
+      "category": "cdreams",
+      "text": "Was würdet ihr tun, wenn ihr einen ganzen Monat nicht arbeiten müsstet?"
+    },
+    {
+      "id": "cd-32",
+      "category": "cdreams",
+      "text": "Welches Foto von euch beiden wollt ihr in Zukunft machen?"
+    },
+    {
+      "id": "cd-33",
+      "category": "cdreams",
+      "text": "Wie sollen eure Freunde in vielen Jahren über euch erzählen?"
+    },
+    {
+      "id": "cd-34",
+      "category": "cdreams",
+      "text": "Welche deiner Eigenschaften würdest du gern an Kinder weitergeben?"
+    },
+    {
+      "id": "cw-01",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, wofür du heute dankbar bist."
+    },
+    {
+      "id": "cw-02",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was hat dich an deinem Schatz als Allererstes verzaubert?"
+    },
+    {
+      "id": "cw-03",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Nenne drei Dinge, die du an deinem Schatz liebst."
+    },
+    {
+      "id": "cw-04",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Mach deinem Schatz ein Kompliment, das noch nie zu hören war."
+    },
+    {
+      "id": "cw-05",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welche Eigenschaft deines Schatzes macht dein Leben besser?"
+    },
+    {
+      "id": "cw-06",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was macht dein Schatz wie sonst niemand?"
+    },
+    {
+      "id": "cw-07",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag, worauf du bei deinem Schatz stolz bist."
+    },
+    {
+      "id": "cw-08",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welche Kleinigkeit von deinem Schatz macht dich immer glücklich?"
+    },
+    {
+      "id": "cw-09",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Beschreib deinen Schatz mit drei warmen Worten."
+    },
+    {
+      "id": "cw-10",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Wann sieht dein Schatz deiner Meinung nach am schönsten aus?"
+    },
+    {
+      "id": "cw-11",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, was diese Woche für dich getan wurde, das du nicht vergisst."
+    },
+    {
+      "id": "cw-12",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Wie inspiriert dich dein Schatz?"
+    },
+    {
+      "id": "cw-13",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welcher Kosename passt am besten zu deinem Schatz?"
+    },
+    {
+      "id": "cw-14",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was möchtest du deinem Schatz sagen, was du sonst nicht sagst?"
+    },
+    {
+      "id": "cw-15",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was liebst du an deinem Schatz sogar in Momenten voller Ärger?"
+    },
+    {
+      "id": "cw-16",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welche Angewohnheit deines Schatzes rührt dein Herz?"
+    },
+    {
+      "id": "cw-17",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, worin die größte Stärke liegt."
+    },
+    {
+      "id": "cw-18",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was magst du an der Stimme oder dem Lachen deines Schatzes am meisten?"
+    },
+    {
+      "id": "cw-19",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was schätzt du an eurer Beziehung am meisten?"
+    },
+    {
+      "id": "cw-20",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was hat dein Schatz dir beigebracht?"
+    },
+    {
+      "id": "cw-21",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Danke deinem Schatz für etwas, das jeden Tag still und unbemerkt geschieht."
+    },
+    {
+      "id": "cw-22",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welche Superkraft hat dein Schatz?"
+    },
+    {
+      "id": "cw-23",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, welcher gemeinsame Moment dein glücklichster war."
+    },
+    {
+      "id": "cw-24",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was an deinem Schatz hat sich seit dem ersten Tag nicht verändert, im guten Sinn?"
+    },
+    {
+      "id": "cw-25",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Wie macht dein Schatz einen gewöhnlichen Tag besonders?"
+    },
+    {
+      "id": "cw-26",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Beschreib deinen Schatz als Märchenfigur."
+    },
+    {
+      "id": "cw-27",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Was macht dein Schatz für dich am besten?"
+    },
+    {
+      "id": "cw-28",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welches Wort beschreibt eure Beziehung am besten?"
+    },
+    {
+      "id": "cw-29",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Womit überrascht dich dein Schatz bis heute?"
+    },
+    {
+      "id": "cw-30",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, warum du dich immer wieder für diesen Menschen entscheidest."
+    },
+    {
+      "id": "cw-31",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welches Lied handelt von deinem Schatz?"
+    },
+    {
+      "id": "cw-32",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Welche Eigenschaft deines Schatzes würdest du gern übernehmen?"
+    },
+    {
+      "id": "cw-33",
+      "category": "cwarm",
+      "about": "any",
+      "text": "Sag deinem Schatz, was dir gerade auf dem Herzen liegt."
+    },
+    {
+      "id": "ch-01",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden kommt öfter zu spät?"
+    },
+    {
+      "id": "ch-02",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden sagt zuerst „Gute Nacht“?"
+    },
+    {
+      "id": "ch-03",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden kocht besser?"
+    },
+    {
+      "id": "ch-04",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden ist länger beleidigt?"
+    },
+    {
+      "id": "ch-05",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden liebt Überraschungen mehr?"
+    },
+    {
+      "id": "ch-06",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden macht nach einem Streit den ersten Schritt?"
+    },
+    {
+      "id": "ch-07",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden schnarcht lauter?"
+    },
+    {
+      "id": "ch-08",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden gibt mehr Geld für Kleinkram aus?"
+    },
+    {
+      "id": "ch-09",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden findet sich in einer fremden Stadt besser zurecht?"
+    },
+    {
+      "id": "ch-10",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden verliert öfter die Schlüssel?"
+    },
+    {
+      "id": "ch-11",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden ist romantischer?"
+    },
+    {
+      "id": "ch-12",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden schläft schneller ein?"
+    },
+    {
+      "id": "ch-13",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden braucht länger, um sich fertig zu machen?"
+    },
+    {
+      "id": "ch-14",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden merkt sich wichtige Daten besser?"
+    },
+    {
+      "id": "ch-15",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden hat zuerst „Ich liebe dich“ gesagt?"
+    },
+    {
+      "id": "ch-16",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden hat mehr Angst bei Horrorfilmen?"
+    },
+    {
+      "id": "ch-17",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden nimmt öfter den letzten Bissen?"
+    },
+    {
+      "id": "ch-18",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden schläft am Wochenende lieber aus?"
+    },
+    {
+      "id": "ch-19",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden bleibt am Steuer ruhiger?"
+    },
+    {
+      "id": "ch-20",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden singt öfter unter der Dusche?"
+    },
+    {
+      "id": "ch-21",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden weint bei Filmen schneller?"
+    },
+    {
+      "id": "ch-22",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden nascht lieber?"
+    },
+    {
+      "id": "ch-23",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden sagt öfter „Hab ich doch gesagt“?"
+    },
+    {
+      "id": "ch-24",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden tanzt besser?"
+    },
+    {
+      "id": "ch-25",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden wacht zuerst auf?"
+    },
+    {
+      "id": "ch-26",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden braucht mehr Platz im Bett?"
+    },
+    {
+      "id": "ch-27",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden plant lieber alles durch?"
+    },
+    {
+      "id": "ch-28",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden verliert in einer Schlange schneller die Geduld?"
+    },
+    {
+      "id": "ch-29",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden fotografiert öfter alles?"
+    },
+    {
+      "id": "ch-30",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden gibt die besseren Ratschläge?"
+    },
+    {
+      "id": "ch-31",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden kuschelt lieber?"
+    },
+    {
+      "id": "ch-32",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden würde auf einer einsamen Insel länger durchhalten?"
+    },
+    {
+      "id": "ch-33",
+      "category": "cwho",
+      "type": "who",
+      "text": "Wer von uns beiden sucht öfter aus, was abends geschaut wird?"
+    },
+    {
+      "id": "cx-01",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Schaut euch 30 Sekunden lang in die Augen, ohne zu lachen."
+    },
+    {
+      "id": "cx-02",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mach deinem Schatz drei Komplimente in zehn Sekunden."
+    },
+    {
+      "id": "cx-03",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tanzt zusammen zum ersten Lied, das kommt."
+    },
+    {
+      "id": "cx-04",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zeichne deinen Schatz in einer Minute, ohne aufs Papier zu schauen."
+    },
+    {
+      "id": "cx-05",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Umarmt euch und bleibt 20 Sekunden lang so."
+    },
+    {
+      "id": "cx-06",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zeig ohne Worte, wie dein Schatz morgens ist."
+    },
+    {
+      "id": "cx-07",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mach eine Liebeserklärung mit der Stimme eines Sportreporters."
+    },
+    {
+      "id": "cx-08",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Denkt euch zusammen einen Namen und ein Motto für euer Team aus."
+    },
+    {
+      "id": "cx-09",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Erzählt die Geschichte eures Kennenlernens als Märchen: „Es war einmal…“"
+    },
+    {
+      "id": "cx-10",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Mach die Geste oder den Satz nach, den dein Schatz am häufigsten benutzt."
+    },
+    {
+      "id": "cx-11",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Schreibt euch gegenseitig einen kurzen Zettel und tauscht."
+    },
+    {
+      "id": "cx-12",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Macht zusammen ein Selfie mit euren seltsamsten Grimassen."
+    },
+    {
+      "id": "cx-13",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sing deinem Schatz eine Strophe aus irgendeinem Liebeslied vor."
+    },
+    {
+      "id": "cx-14",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Massier deinem Schatz eine Minute lang die Schultern."
+    },
+    {
+      "id": "cx-15",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Zeig, wie eine Liebeserklärung mit siebzehn ausgesehen hätte."
+    },
+    {
+      "id": "cx-16",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Plant zusammen in 30 Sekunden ein Date."
+    },
+    {
+      "id": "cx-17",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Spielt „Spiegel“: Eine Person bewegt sich, die andere macht 30 Sekunden lang alles nach."
+    },
+    {
+      "id": "cx-18",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Flüstere deinem Schatz etwas Süßes ins Ohr."
+    },
+    {
+      "id": "cx-19",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Bring deinen Schatz in 30 Sekunden zum Lachen, ohne Kitzeln."
+    },
+    {
+      "id": "cx-20",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Beschreib euer erstes Treffen mit drei Emojis und erklär sie."
+    },
+    {
+      "id": "cx-21",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Formt zusammen mit den Händen ein Herz und macht ein Foto."
+    },
+    {
+      "id": "cx-22",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Preis deinen Schatz an wie bei einer Auktion: nur Gutes!"
+    },
+    {
+      "id": "cx-23",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Haltet euch an den Händen und nennt abwechselnd fünf Orte, die ihr besuchen wollt."
+    },
+    {
+      "id": "cx-24",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sprich eine Minute lang mit deinem Schatz nur in Fragen."
+    },
+    {
+      "id": "cx-25",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Spielt eine Szene aus eurem Lieblingsfilm nach."
+    },
+    {
+      "id": "cx-26",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sag „Ich liebe dich“ mit fünf verschiedenen Stimmen."
+    },
+    {
+      "id": "cx-27",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Auf drei sagt ihr beide gleichzeitig, was die andere Person am liebsten isst."
+    },
+    {
+      "id": "cx-28",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Tanzt einmal Walzer durch den Raum."
+    },
+    {
+      "id": "cx-29",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Spiel eure lustigste gemeinsame Geschichte pantomimisch vor, dein Schatz rät."
+    },
+    {
+      "id": "cx-30",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Erfindet euren eigenen Gruß: einen Handschlag mit drei Bewegungen."
+    },
+    {
+      "id": "cx-31",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Schenk deinem Schatz einen „Gutschein“ für einen Wunsch und sag, wofür er ist."
+    },
+    {
+      "id": "cx-32",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Sag deinem Schatz in Gedichtform, was das Beste an deinem Schatz ist."
+    },
+    {
+      "id": "cx-33",
+      "category": "cdare",
+      "type": "activity",
+      "text": "Küsst euch so wie bei eurem ersten Date."
+    }
+  ]
+}

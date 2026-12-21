@@ -188,6 +188,31 @@ test('гра болгарською: інтерфейс, правила, кат�
   await expect(page.locator('.date').first()).toContainText(month);
 });
 
+test('гра німецькою без озвучки: інтерфейс і питання німецькою, а кнопки 🔊 і перемикачів читання вголос немає', async ({ page }) => {
+  const hits = [];
+  await page.route('**/audio/**/*.mp3', (r) => { hits.push(new URL(r.request().url()).pathname); r.abort(); });
+  await fresh(page);
+  await openSettings(page);
+  // українською озвучка є — перемикачі на місці
+  await expect(page.getByRole('switch', { name: 'Читати питання вголос' })).toBeVisible();
+  await lang(page, 'Deutsch').click();
+  await expect(page.getByRole('heading', { name: 'Wer ist wer' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+  await expect(page.getByRole('switch', { name: 'Töne' })).toBeVisible();
+  await expect(page.getByRole('switch', { name: 'Fragen vorlesen' })).toHaveCount(0);
+  await expect(page.getByRole('switch', { name: 'Browserstimme' })).toHaveCount(0);
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Spiel starten/ }).click();
+  await expect(page.getByText('Gebt das Handy der Reihe nach weiter und beantwortet die Karten.')).toBeVisible();
+  await page.getByRole('button', { name: /Los geht's!/ }).click();
+  await page.locator('.cat', { hasText: 'Rate mal' }).first().click();
+  await page.getByRole('button', { name: `Karte ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  await expect(card.getByText('Was isst diese Person am allerliebsten?')).toBeVisible();
+  await expect(card.getByRole('button', { name: /Frage anhören|Stimme anhalten/ })).toHaveCount(0);
+  expect(hits).toEqual([]);
+});
+
 // Перший запуск — мова телефону (startLang). Решта тестів іде з українською мовою браузера (playwright.config.js).
 test.describe('мова телефону болгарська', () => {
   test.use({ locale: 'bg-BG' });
@@ -237,7 +262,7 @@ test.describe('мова телефону болгарська', () => {
 });
 
 test.describe('мова телефону, якої гра не знає', () => {
-  test.use({ locale: 'de-DE' });
+  test.use({ locale: 'ja-JP' });
 
   test('перший запуск — українська', async ({ page }) => {
     await page.goto('/');

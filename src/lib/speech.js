@@ -45,7 +45,8 @@ export const resetQuestionAudio = () => { player = null; playerUrl = null; };
  * null — кнопку не показуємо.
  */
 export function listenMode(id, { ids, voiceOn, voice }) {
-  if (ids?.has(id)) return 'file';
+  if (!ids?.size) return null; // мова без жодного запису (ще не озвучена) — кнопки 🔊 немає й з голосом телефону
+  if (ids.has(id)) return 'file';
   if (voiceOn && voice) return 'voice';
   return null;
 }

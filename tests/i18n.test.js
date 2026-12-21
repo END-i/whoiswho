@@ -46,7 +46,7 @@ test('translate: параметри, множина за n, невідомий �
 
 test('cleanLang: лише відомі мови, інакше українська; у кожної мови є назва', () => {
   assert.equal(cleanLang('ru'), 'ru');
-  for (const bad of [undefined, 'de', '', null]) assert.equal(cleanLang(bad), 'uk');
+  for (const bad of [undefined, 'ja', '', null]) assert.equal(cleanLang(bad), 'uk');
   for (const l of LANGS) assert.ok(LANG_NAMES[l] && LOCALES[l]?.startsWith(`${l}-`), l);
 });
 
@@ -60,6 +60,8 @@ test('словники й правила наборів: без роду й ві
     en: { prep: null, past: null, pron: /\b(he|she|him|her|his|hers)\b/i },
     // в іспанській імена теж не відмінюються, минулий час роду не має; межі слів — \p{L}, бо \b не знає «é», «ñ»
     es: { prep: null, past: null, pron: /(?<!\p{L})(él|ella)(?!\p{L})/iu },
+    // німецька: імена не відмінюємо (без родового «Annas»), минулий час роду не має — лишаються займенники
+    de: { prep: null, past: null, pron: /(?<!\p{L})(er|ihn|ihm|sein|seine|seinen|seinem|seiner)(?!\p{L})/iu },
     // болгарська без відмінків, але минулий час і займенники мають рід
     bg: { prep: null, past: /(?<!\p{L})(позна|отговори|направи)(л|ла)(?!\p{L})/iu, pron: /(?<!\p{L})(той|тя|него|нея|му|ѝ|негов|нейн)(?!\p{L})/iu },
   };
@@ -80,6 +82,7 @@ const GENDERED = {
   uk: /(^|[^а-яіїєґ'ʼ])(сам|вийшов з|вийшла з|влучив|влучила|справжнього|справжню|сусід|сусідка)([^а-яіїєґ'ʼ]|$)/i,
   ru: /(^|[^а-яё])(сам|вышел из|вышла из|настоящий|настоящая|сосед|соседка)([^а-яё]|$)/i,
   en: /\b(he|she|him|her|his|hers|himself|herself)\b/i,
+  de: /(?<!\p{L})(Spielerin|der Spieler|die Spielerin|Gewinnerin|Partnerin|der Partner)(?!\p{L})/iu,
   bg: /(?<!\p{L})(сам|сама|готов|готова|излезе от играта като|съсед|съседка|истинския теб|истинската теб)(?!\p{L})/iu,
   es: /(?<!\p{L})(orgullos[oa]s?|cansad[oa]s?|nosotr[oa]s|ganadora?|el jugador|la jugadora)(?!\p{L})/iu,
 };
@@ -89,6 +92,7 @@ const PLAYER = {
   uk: /(^|[^а-яіїєґ'ʼ])(він|іншого|гравець|гравця|друга|другу)([^а-яіїєґ'ʼ]|$)/i,
   ru: /(^|[^а-яё])(он|игрок|игрока|о друге|о другом,)([^а-яё]|$)/i,
   en: /\b(he|she|him|his|player|friend)\b/i,
+  de: /(?<!\p{L})(er|sie|ihn|ihm|Spieler|Spielerin|Freund|Freundin)(?!\p{L})/iu,
   bg: /(?<!\p{L})(той|тя|него|нея|играч|играча|приятел|приятелка)(?!\p{L})/iu,
   es: /(?<!\p{L})(él|ella|jugador|jugadora|amigo|amiga)(?!\p{L})/iu,
 };
@@ -111,16 +115,16 @@ test('startLang: хто вже грав — мова з налаштувань, 
   assert.equal(startLang({ settings: { lang: 'es' } }, ['bg-BG']), 'es');
   // старе збереження без мови — українська, а не раптом мова телефону
   assert.equal(startLang({ players: [] }, ['en-US']), 'uk');
-  assert.equal(startLang({ settings: { lang: 'de' } }, ['en']), 'uk');
+  assert.equal(startLang({ settings: { lang: 'ja' } }, ['en']), 'uk');
 });
 
 test('startLang: перший запуск — перша знайома мова телефону, без регіону й регістру', () => {
   assert.equal(startLang(null, ['en-GB', 'uk']), 'en');
-  assert.equal(startLang(null, ['de-DE', 'fr', 'BG-bg']), 'bg');
+  assert.equal(startLang(null, ['ja-JP', 'zh', 'BG-bg']), 'bg');
   assert.equal(startLang(null, ['es_MX']), 'es');
   assert.equal(startLang(null, ['es-419']), 'es');
   assert.equal(startLang(null, ['ru']), 'ru');
-  assert.equal(startLang(null, ['de', 'fr']), 'uk', 'жодної знайомої — українська');
+  assert.equal(startLang(null, ['ja', 'zh']), 'uk', 'жодної знайомої — українська');
   assert.equal(startLang(null, []), 'uk');
   assert.equal(startLang(null), 'uk');
   assert.equal(startLang(null, [undefined]), 'uk');

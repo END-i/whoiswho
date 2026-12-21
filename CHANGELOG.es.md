@@ -1,5 +1,10 @@
 # Novedades
 
+## 1.17.0 — 21.12.2026
+
+- El juego en alemán: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en alemán.
+- Un idioma sin voz no muestra el botón 🔊 ni los interruptores de lectura en voz alta.
+
 ## 1.16.0 — 21.12.2026
 
 - La primera vez el juego se abre en el idioma del teléfono, si lo conoce (inglés, español, búlgaro, ruso); si no, en ucraniano. Si ya jugaste, el idioma no cambia; puedes cambiarlo en «⚙️ Ajustes».
