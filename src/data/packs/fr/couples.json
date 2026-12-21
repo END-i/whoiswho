@@ -412,12 +412,12 @@
     {
       "id": "cs-21",
       "category": "cstory",
-      "text": "Souviens-toi d'un endroit où tu aimerais retourner, rien que vous deux."
+      "text": "Souviens-toi d'un endroit où tu aimerais retourner avec ta moitié."
     },
     {
       "id": "cs-22",
       "category": "cstory",
-      "text": "Quel film ou quelle série regardée ensemble est devenue « la vôtre » ?"
+      "text": "Quelle série ou quel film regardé ensemble est devenu « le vôtre » ?"
     },
     {
       "id": "cs-23",
@@ -442,7 +442,7 @@
     {
       "id": "cs-27",
       "category": "cstory",
-      "text": "Souviens-toi de la surprise la plus inattendue que vous vous êtes faite."
+      "text": "Souviens-toi de la surprise la plus inattendue que vous vous soyez faite."
     },
     {
       "id": "cs-28",
@@ -457,7 +457,7 @@
     {
       "id": "cs-30",
       "category": "cstory",
-      "text": "Quand avez-vous fait ensemble quelque chose pour la première fois, la dernière fois ?"
+      "text": "À quand remonte la dernière fois où vous avez fait ensemble quelque chose de nouveau ?"
     },
     {
       "id": "cs-31",
@@ -647,19 +647,19 @@
     {
       "id": "cd-34",
       "category": "cdreams",
-      "text": "Quelle qualité à toi aimerais-tu transmettre à des enfants ?"
+      "text": "Laquelle de tes qualités aimerais-tu transmettre à des enfants ?"
     },
     {
       "id": "cw-01",
       "category": "cwarm",
       "about": "any",
-      "text": "Dis à ta moitié pour quoi tu lui dis merci aujourd'hui."
+      "text": "Dis à ta moitié ce pour quoi tu la remercies aujourd'hui."
     },
     {
       "id": "cw-02",
       "category": "cwarm",
       "about": "any",
-      "text": "Quel a été le tout premier charme de ta moitié à tes yeux ?"
+      "text": "Qu'est-ce qui, chez ta moitié, t'a plu en tout premier ?"
     },
     {
       "id": "cw-03",
@@ -671,7 +671,7 @@
       "id": "cw-04",
       "category": "cwarm",
       "about": "any",
-      "text": "Fais à ta moitié un compliment encore jamais entendu."
+      "text": "Fais à ta moitié un compliment qu'elle n'a encore jamais entendu."
     },
     {
       "id": "cw-05",
@@ -749,7 +749,7 @@
       "id": "cw-17",
       "category": "cwarm",
       "about": "any",
-      "text": "Dis à ta moitié où se trouve sa plus grande force."
+      "text": "Dis à ta moitié quelle est sa plus grande force."
     },
     {
       "id": "cw-18",
@@ -785,7 +785,7 @@
       "id": "cw-23",
       "category": "cwarm",
       "about": "any",
-      "text": "Dis à ta moitié quel moment avec elle a été ton plus heureux."
+      "text": "Dis à ta moitié quel moment passé ensemble a été le plus heureux pour toi."
     },
     {
       "id": "cw-24",
@@ -1109,7 +1109,7 @@
       "id": "cx-11",
       "category": "cdare",
       "type": "activity",
-      "text": "Écrivez-vous un petit mot et échangez."
+      "text": "Écrivez-vous un petit mot et échangez-les."
     },
     {
       "id": "cx-12",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Montre à quoi aurait ressemblé une déclaration d'amour à dix-sept ans."
+      "text": "Montre à quoi aurait ressemblé ta déclaration d'amour à dix-sept ans."
     },
     {
       "id": "cx-16",
@@ -1205,7 +1205,7 @@
       "id": "cx-27",
       "category": "cdare",
       "type": "activity",
-      "text": "À trois, dites en même temps le plat préféré de votre moitié."
+      "text": "À trois, dites en même temps le plat préféré de l'autre."
     },
     {
       "id": "cx-28",

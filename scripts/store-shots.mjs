@@ -30,7 +30,7 @@ export const BANNER = { width: 1024, height: 500 };
 export const SHOTS = ['1-start', '2-categories', '3-card', '4-photo', '5-summary'];
 
 /** «Понад N питань» на скриншоті: число звіряє тест із наборами застосунку. */
-export const QUESTIONS_CLAIM = 700;
+export const QUESTIONS_CLAIM = 800;
 
 /** Шаблони фото гравців (ключі tpl.* словника), по одному на гравця. */
 const TEMPLATES = ['crown', 'moustache', 'cat', 'pirate'];

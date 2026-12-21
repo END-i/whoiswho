@@ -96,5 +96,5 @@ test('підпис «Понад N питань» — правда для зас�
     .reduce((n, f) => n + JSON.parse(readFileSync(new URL(f, dir))).questions.length, 0);
   for (const lang of Object.keys(STORE_TEXTS)) assert.match(STORE_TEXTS[lang].captions['2-categories'], /\{n\}/, `${lang}: число — з QUESTIONS_CLAIM`);
   assert.ok(QUESTIONS_CLAIM <= inApp, `${QUESTIONS_CLAIM} > ${inApp}`);
-  assert.ok(QUESTIONS_CLAIM > inApp - 100, 'число давно застаріло'); // 904 питання з 18+ дали б «понад 900»
+  assert.ok(QUESTIONS_CLAIM > inApp - 100, 'число давно застаріло'); // 1007 питань з 18+ дали б «понад 1000»
 });

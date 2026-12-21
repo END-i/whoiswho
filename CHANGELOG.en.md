@@ -1,5 +1,11 @@
 # What's new
 
+## 1.22.0 — 21.12.2026
+
+- New packs: “Holidays” and “On the road”. They have no voice yet.
+- The name under the home screen icon is in the same language as the game.
+- Fixed mistakes and rough spots in the translations.
+
 ## 1.21.0 — 21.12.2026
 
 - The game in Italian: the interface, every question and the rules. There is no Italian voice yet.

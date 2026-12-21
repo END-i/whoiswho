@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "pack": {
+      "id": "holidays",
+      "emoji": "🎁",
+      "title": "Święta",
+      "description": "Nowy Rok, urodziny i inne święta",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Kto jest kim: święta",
+    "rules": [
+      "Podawajcie sobie telefon po kolei i odpowiadajcie na karty."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "hwho",
+      "hguess",
+      "htales",
+      "hwish",
+      "hfun"
+    ]
+  },
+  "categories": [
+    {
+      "id": "hwho",
+      "emoji": "👆",
+      "title": "Kto z nas?",
+      "description": "Na trzy wszyscy pokazują palcem"
+    },
+    {
+      "id": "hguess",
+      "emoji": "🔮",
+      "title": "Zgadnij",
+      "description": "Co ta osoba lubi w świętach"
+    },
+    {
+      "id": "htales",
+      "emoji": "🕯️",
+      "title": "Świąteczne historie",
+      "description": "Najlepsze i najzabawniejsze święta"
+    },
+    {
+      "id": "hwish",
+      "emoji": "✨",
+      "title": "Życzenia",
+      "description": "Marzenia, plany i życzenia"
+    },
+    {
+      "id": "hfun",
+      "emoji": "🎁",
+      "title": "Świąteczne wyzwanie",
+      "description": "Toasty, piosenki i małe niespodzianki",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "hw-01",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas kupuje prezenty w ostatniej chwili?"
+    },
+    {
+      "id": "hw-02",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najszybciej rozpakowuje prezenty?"
+    },
+    {
+      "id": "hw-03",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najładniej ubiera choinkę?"
+    },
+    {
+      "id": "hw-04",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas wygłosi najdłuższy toast?"
+    },
+    {
+      "id": "hw-05",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najpewniej zaśnie przed północą w sylwestra?"
+    },
+    {
+      "id": "hw-06",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najlepiej zgaduje, co jest w pudełku z prezentem?"
+    },
+    {
+      "id": "hw-07",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas zje najwięcej tortu na przyjęciu?"
+    },
+    {
+      "id": "hw-08",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas śpiewa najgłośniej na przyjęciach?"
+    },
+    {
+      "id": "hw-09",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najdłużej trzyma choinkę po świętach?"
+    },
+    {
+      "id": "hw-10",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najładniej pakuje prezenty?"
+    },
+    {
+      "id": "hw-11",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas najpewniej zorganizuje komuś przyjęcie-niespodziankę?"
+    },
+    {
+      "id": "hw-12",
+      "category": "hwho",
+      "type": "who",
+      "text": "Kto z nas zaczyna czekać na sylwestra już jesienią?"
+    },
+    {
+      "id": "hg-01",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Które święto ta osoba lubi najbardziej?"
+    },
+    {
+      "id": "hg-02",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki prezent najbardziej ucieszy tę osobę?"
+    },
+    {
+      "id": "hg-03",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Którą świąteczną potrawę ta osoba spróbuje najpierw?"
+    },
+    {
+      "id": "hg-04",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybierze ta osoba: głośną imprezę czy spokojny wieczór z bliskimi?"
+    },
+    {
+      "id": "hg-05",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką świąteczną piosenkę albo jaki film ta osoba włącza co roku?"
+    },
+    {
+      "id": "hg-06",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Czego ta osoba zażyczy sobie o północy w sylwestra?"
+    },
+    {
+      "id": "hg-07",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jak ta osoba chciałaby świętować swoje urodziny?"
+    },
+    {
+      "id": "hg-08",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Czy ta osoba lubi niespodzianki, czy woli wiedzieć wszystko wcześniej?"
+    },
+    {
+      "id": "hg-09",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaki tort ta osoba wybierze na swoje urodziny?"
+    },
+    {
+      "id": "hg-10",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co ta osoba robi pierwszego stycznia?"
+    },
+    {
+      "id": "hg-11",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jakie noworoczne postanowienie ta osoba podejmuje najczęściej?"
+    },
+    {
+      "id": "ht-01",
+      "category": "htales",
+      "text": "Które święto z dzieciństwa najbardziej zapadło ci w pamięć?"
+    },
+    {
+      "id": "ht-02",
+      "category": "htales",
+      "text": "Jaki był najlepszy prezent w twoim życiu?"
+    },
+    {
+      "id": "ht-03",
+      "category": "htales",
+      "text": "Jaki był najdziwniejszy prezent w twoim życiu?"
+    },
+    {
+      "id": "ht-04",
+      "category": "htales",
+      "text": "Która świąteczna tradycja jest ci najdroższa?"
+    },
+    {
+      "id": "ht-05",
+      "category": "htales",
+      "text": "Co najzabawniejszego przytrafiło ci się na przyjęciu?"
+    },
+    {
+      "id": "ht-06",
+      "category": "htales",
+      "text": "Jaką świąteczną potrawę przygotowujesz najlepiej?"
+    },
+    {
+      "id": "ht-07",
+      "category": "htales",
+      "text": "Jak wyglądał twój najbardziej nietypowy sylwester?"
+    },
+    {
+      "id": "ht-08",
+      "category": "htales",
+      "text": "Co najbardziej lubisz w przygotowaniach do święta?"
+    },
+    {
+      "id": "ht-09",
+      "category": "htales",
+      "text": "Kto w dzieciństwie robił ci najlepsze niespodzianki?"
+    },
+    {
+      "id": "ht-10",
+      "category": "htales",
+      "text": "Jaką świąteczną piosenkę znasz na pamięć?"
+    },
+    {
+      "id": "hy-01",
+      "category": "hwish",
+      "text": "Czego życzysz sobie na przyszły rok?"
+    },
+    {
+      "id": "hy-02",
+      "category": "hwish",
+      "text": "Jakie marzenie chcesz spełnić do następnego święta?"
+    },
+    {
+      "id": "hy-03",
+      "category": "hwish",
+      "text": "Czego nowego chcesz spróbować w przyszłym roku?"
+    },
+    {
+      "id": "hy-04",
+      "category": "hwish",
+      "text": "Jakie święto chcesz kiedyś spędzić w innym kraju — i gdzie?"
+    },
+    {
+      "id": "hy-05",
+      "category": "hwish",
+      "text": "Gdyby można było wymyślić własne święto, jak by wyglądało?"
+    },
+    {
+      "id": "hy-06",
+      "category": "hwish",
+      "text": "O jakim niemożliwym prezencie marzysz?"
+    },
+    {
+      "id": "hy-07",
+      "category": "hwish",
+      "text": "Gdyby można było zaprosić kogokolwiek na świecie, kogo chcesz zobaczyć na swoim następnym przyjęciu?"
+    },
+    {
+      "id": "hy-08",
+      "category": "hwish",
+      "text": "Jaką nową świąteczną tradycję chcesz zapoczątkować?"
+    },
+    {
+      "id": "hy-09",
+      "category": "hwish",
+      "text": "Czego chcesz się nauczyć przed następnymi urodzinami?"
+    },
+    {
+      "id": "hy-10",
+      "category": "hwish",
+      "text": "Jak wyglądałby twój idealny świąteczny dzień — od rana do wieczora?"
+    },
+    {
+      "id": "hx-01",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Wznieś krótki toast za wszystkich obecnych."
+    },
+    {
+      "id": "hx-02",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Zaśpiewaj zwrotkę dowolnej świątecznej piosenki."
+    },
+    {
+      "id": "hx-03",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Pokaż bez słów, jak rozpakowujesz prezent, który ci się nie podoba."
+    },
+    {
+      "id": "hx-04",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Życz czegoś każdej osobie w grze — jednym słowem."
+    },
+    {
+      "id": "hx-05",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Pokaż, jak Święty Mikołaj przeciska się przez komin z workiem prezentów."
+    },
+    {
+      "id": "hx-06",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Złóż wszystkim świąteczne życzenia tak, jakby to były wiadomości w telewizji."
+    },
+    {
+      "id": "hx-07",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Złóż tej osobie życzenia czterowierszem."
+    },
+    {
+      "id": "hx-08",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Pokaż, jak tańczysz o drugiej w nocy na imprezie."
+    },
+    {
+      "id": "hx-09",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Wymień pięć świątecznych potraw w dziesięć sekund."
+    },
+    {
+      "id": "hx-10",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Powiedz tej osobie komplement, jak gdyby to był prezent."
+    }
+  ]
+}

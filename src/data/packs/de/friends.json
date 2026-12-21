@@ -64,7 +64,7 @@
       "id": "fhonest",
       "emoji": "💬",
       "title": "Ganz ehrlich",
-      "description": "Offen, aber nicht zu sehr",
+      "description": "Offen, aber ohne zu übertreiben",
       "brave": true
     },
     {
@@ -352,7 +352,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Welche berühmte Person würde diese Person gern treffen?"
+      "text": "Welchen Star würde diese Person gern treffen?"
     },
     {
       "id": "fg-16",
@@ -455,7 +455,7 @@
     {
       "id": "fs-01",
       "category": "fstory",
-      "text": "Erinnere dich, wie du jemanden aus deinem engsten Freundeskreis kennengelernt hast. Wer hat zuerst was gesagt?"
+      "text": "Erinnere dich, wie du jemanden aus deinem engsten Freundeskreis kennengelernt hast. Wer hat als Erstes etwas gesagt?"
     },
     {
       "id": "fs-02",
@@ -571,7 +571,7 @@
     {
       "id": "fs-24",
       "category": "fstory",
-      "text": "Welches Lied kannst du nicht ohne Erinnerungen hören? An was?"
+      "text": "Welches Lied kannst du nicht ohne Erinnerungen hören? Woran?"
     },
     {
       "id": "fs-25",
@@ -606,7 +606,7 @@
     {
       "id": "fs-31",
       "category": "fstory",
-      "text": "Woran erinnerst du dich bei dir selbst mit zehn Jahren?"
+      "text": "Was weißt du noch über dich mit zehn Jahren?"
     },
     {
       "id": "fx-01",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Sprich bis zu deinem nächsten Zug mit Akzent."
+      "text": "Sprich bis zu deinem nächsten Zug mit einem ausgedachten Akzent."
     },
     {
       "id": "fx-04",
@@ -679,7 +679,7 @@
       "id": "fx-12",
       "category": "fdare",
       "type": "activity",
-      "text": "Sprich in 20 Sekunden einen Toast auf alle hier."
+      "text": "Bring in 20 Sekunden einen Toast auf alle hier aus."
     },
     {
       "id": "fx-13",
@@ -898,7 +898,7 @@
     {
       "id": "fi-22",
       "category": "fifwhat",
-      "text": "Wenn du morgen ganz ohne Aufwand in jedes Land ziehen könntest, wohin?"
+      "text": "Wenn du morgen ganz ohne Aufwand in ein beliebiges Land ziehen könntest, wohin?"
     },
     {
       "id": "fi-23",
@@ -928,7 +928,7 @@
     {
       "id": "fi-28",
       "category": "fifwhat",
-      "text": "Wenn du eine Pflicht für immer loswerden könntest, welche?"
+      "text": "Wenn du eine Hausarbeit für immer loswerden könntest, welche?"
     },
     {
       "id": "fh-01",
@@ -1038,7 +1038,7 @@
     {
       "id": "fh-22",
       "category": "fhonest",
-      "text": "Worüber könntest du stundenlang zuhören?"
+      "text": "Bei welchem Thema könntest du stundenlang zuhören?"
     },
     {
       "id": "fh-23",
@@ -1063,7 +1063,7 @@
     {
       "id": "fh-27",
       "category": "fhonest",
-      "text": "Welchen Rat würdest du dir selbst mit fünfzehn geben?"
+      "text": "Welchen Rat würdest du deinem fünfzehnjährigen Ich geben?"
     },
     {
       "id": "fh-28",
@@ -1085,7 +1085,7 @@
       "id": "fl-03",
       "category": "flaugh",
       "type": "activity",
-      "text": "Erzähl die neuesten Nachrichten mit der Stimme einer Märchenerzählung."
+      "text": "Erzähl die neuesten Nachrichten wie ein Märchen."
     },
     {
       "id": "fl-04",
@@ -1101,7 +1101,7 @@
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "Was ist das lustigste Wort, das du kennst und liebst?"
+      "text": "Welches Wort findest du am lustigsten?"
     },
     {
       "id": "fl-07",
@@ -1141,7 +1141,7 @@
       "id": "fl-13",
       "category": "flaugh",
       "type": "activity",
-      "text": "Sag das Wetter für morgen an wie ein sehr dramatischer Bühnenstar."
+      "text": "Sag das Wetter für morgen so dramatisch an wie in einer Seifenoper."
     },
     {
       "id": "fl-14",
@@ -1185,7 +1185,7 @@
       "id": "fl-21",
       "category": "flaugh",
       "type": "activity",
-      "text": "Mach Werbung für dich als ideale Person von nebenan."
+      "text": "Mach Werbung für dich: der perfekte Mensch von nebenan."
     },
     {
       "id": "fl-22",

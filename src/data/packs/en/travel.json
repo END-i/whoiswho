@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "pack": {
+      "id": "travel",
+      "emoji": "🚗",
+      "title": "On the road",
+      "description": "For trips: makes the journey fly by",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Who's Who: On the Road",
+    "rules": [
+      "Pass the phone around. Whoever is driving only listens and answers out loud; someone else reads the card."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "twho",
+      "tguess",
+      "ttrips",
+      "tdream",
+      "tgame"
+    ]
+  },
+  "categories": [
+    {
+      "id": "twho",
+      "emoji": "👆",
+      "title": "Which of us?",
+      "description": "On the count of three, everyone points"
+    },
+    {
+      "id": "tguess",
+      "emoji": "🔮",
+      "title": "Guess",
+      "description": "How this person likes to travel"
+    },
+    {
+      "id": "ttrips",
+      "emoji": "🧳",
+      "title": "Travels",
+      "description": "Adventures on the road and on vacation"
+    },
+    {
+      "id": "tdream",
+      "emoji": "🗺️",
+      "title": "Where next?",
+      "description": "Travel dreams"
+    },
+    {
+      "id": "tgame",
+      "emoji": "🚗",
+      "title": "Road games",
+      "description": "Challenges to make the time fly",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "tw-01",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us is most likely to leave their passport at home?"
+    },
+    {
+      "id": "tw-02",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us packs the biggest suitcase?"
+    },
+    {
+      "id": "tw-03",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us will be the first to ask, “Are we there yet?”"
+    },
+    {
+      "id": "tw-04",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us finds the way best without GPS?"
+    },
+    {
+      "id": "tw-05",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us falls asleep fastest on a trip?"
+    },
+    {
+      "id": "tw-06",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us takes the most photos on a trip?"
+    },
+    {
+      "id": "tw-07",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us is most likely to get lost in a new city?"
+    },
+    {
+      "id": "tw-08",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us is boldest about trying local food?"
+    },
+    {
+      "id": "tw-09",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us packs at the very last minute?"
+    },
+    {
+      "id": "tw-10",
+      "category": "twho",
+      "type": "who",
+      "text": "Which of us is most likely to travel around the world?"
+    },
+    {
+      "id": "tg-01",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person choose: the sea or the mountains?"
+    },
+    {
+      "id": "tg-02",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person definitely take on a trip?"
+    },
+    {
+      "id": "tg-03",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which country would this person go to right now?"
+    },
+    {
+      "id": "tg-04",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person choose: train, plane or car?"
+    },
+    {
+      "id": "tg-05",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What music will this person put on for the journey?"
+    },
+    {
+      "id": "tg-06",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which snack will this person bring for the road?"
+    },
+    {
+      "id": "tg-07",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person bring back from a trip as a souvenir?"
+    },
+    {
+      "id": "tg-08",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person choose: a detailed plan or a trip with no plan at all?"
+    },
+    {
+      "id": "tg-09",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What annoys this person most on a journey?"
+    },
+    {
+      "id": "tg-10",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person take for a weekend away: a backpack or a suitcase?"
+    },
+    {
+      "id": "tt-01",
+      "category": "ttrips",
+      "text": "Which trip do you remember most?"
+    },
+    {
+      "id": "tt-02",
+      "category": "ttrips",
+      "text": "Which place surprised you the most?"
+    },
+    {
+      "id": "tt-03",
+      "category": "ttrips",
+      "text": "What's the funniest thing that's happened to you on a trip?"
+    },
+    {
+      "id": "tt-04",
+      "category": "ttrips",
+      "text": "What's the tastiest dish you've tried on a trip?"
+    },
+    {
+      "id": "tt-05",
+      "category": "ttrips",
+      "text": "What do you like most about traveling, and what do you like least?"
+    },
+    {
+      "id": "tt-06",
+      "category": "ttrips",
+      "text": "Which place do you think everyone should see?"
+    },
+    {
+      "id": "tt-07",
+      "category": "ttrips",
+      "text": "What do you always forget to pack?"
+    },
+    {
+      "id": "tt-08",
+      "category": "ttrips",
+      "text": "Where is it better to wake up: in a tent or a hotel, and why?"
+    },
+    {
+      "id": "tt-09",
+      "category": "ttrips",
+      "text": "What's the longest journey of your life so far?"
+    },
+    {
+      "id": "tt-10",
+      "category": "ttrips",
+      "text": "What's your favorite souvenir, and where is it from?"
+    },
+    {
+      "id": "td-01",
+      "category": "tdream",
+      "text": "Where do you most want to go, and why there?"
+    },
+    {
+      "id": "td-02",
+      "category": "tdream",
+      "text": "If you could teleport anywhere right now, where would you go?"
+    },
+    {
+      "id": "td-03",
+      "category": "tdream",
+      "text": "What trip do you want to take at least once in your life?"
+    },
+    {
+      "id": "td-04",
+      "category": "tdream",
+      "text": "Which famous person would you like to travel with?"
+    },
+    {
+      "id": "td-05",
+      "category": "tdream",
+      "text": "What do you want to see with your own eyes: the northern lights, a volcano or a whale?"
+    },
+    {
+      "id": "td-06",
+      "category": "tdream",
+      "text": "What would you like to ride at least once: a hot-air balloon, a submarine or something else?"
+    },
+    {
+      "id": "td-07",
+      "category": "tdream",
+      "text": "If you could live in another country for a year, which would you choose?"
+    },
+    {
+      "id": "td-08",
+      "category": "tdream",
+      "text": "Which language would you like to learn for traveling?"
+    },
+    {
+      "id": "td-09",
+      "category": "tdream",
+      "text": "Where should we all go together next time?"
+    },
+    {
+      "id": "td-10",
+      "category": "tdream",
+      "text": "What does your perfect vacation look like?"
+    },
+    {
+      "id": "tx-01",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Name five cities starting with the same letter in ten seconds."
+    },
+    {
+      "id": "tx-02",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Spot three red things around you and name them."
+    },
+    {
+      "id": "tx-03",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Without words, act out an animal you might see on the road."
+    },
+    {
+      "id": "tx-04",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Come up with a title for this trip as if it were a movie."
+    },
+    {
+      "id": "tx-05",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Describe where we're heading as if you were giving a guided tour."
+    },
+    {
+      "id": "tx-06",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Sing a verse of a song that suits the road."
+    },
+    {
+      "id": "tx-07",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Make up a three-sentence story about anyone you can see nearby."
+    },
+    {
+      "id": "tx-08",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Name a country for each letter of your name."
+    },
+    {
+      "id": "tx-09",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Show how you pack a suitcase when you're running late."
+    },
+    {
+      "id": "tx-10",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Make up a three-word motto for travelers."
+    }
+  ]
+}

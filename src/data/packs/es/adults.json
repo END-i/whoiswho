@@ -403,7 +403,7 @@
       "id": "af-07",
       "category": "aflirt",
       "type": "activity",
-      "text": "Dile un cumplido a cada jugador que empiece por «Tienes los mejores…»"
+      "text": "Dile a cada persona del grupo un cumplido que empiece por «Tienes los mejores…»"
     },
     {
       "id": "af-08",
@@ -435,7 +435,7 @@
       "category": "aflirt",
       "about": "any",
       "type": "activity",
-      "text": "Representen esta persona y tú una escena de conocerse en un bar. ¡Con humor!"
+      "text": "Representen, esta persona y tú, una escena en la que se conocen en un bar. ¡Con humor!"
     },
     {
       "id": "af-13",
@@ -446,7 +446,7 @@
       "id": "af-14",
       "category": "aflirt",
       "type": "activity",
-      "text": "Baila una lenta con una pareja imaginaria durante 15 segundos."
+      "text": "Baila una canción lenta con una pareja imaginaria durante 15 segundos."
     },
     {
       "id": "af-15",
@@ -500,7 +500,7 @@
       "id": "af-23",
       "category": "aflirt",
       "type": "activity",
-      "text": "¿Cómo declarar tus sentimientos con comida? ¡Muéstralo!"
+      "text": "¿Cómo declararías tus sentimientos usando solo comida? ¡Muéstralo!"
     },
     {
       "id": "af-24",
@@ -871,7 +871,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "¿Qué le parece lo más atractivo de los demás a esta persona?"
+      "text": "¿Qué gesto romántico conmovería más a esta persona?"
     },
     {
       "id": "ag-24",
@@ -1064,7 +1064,7 @@
       "id": "ab-02",
       "category": "abold",
       "type": "activity",
-      "text": "Muestra en la palma de tu mano cómo era un beso a los dieciséis."
+      "text": "Muestra en la palma de tu mano cómo besabas a los dieciséis."
     },
     {
       "id": "ab-03",
@@ -1074,7 +1074,7 @@
     {
       "id": "ab-04",
       "category": "abold",
-      "text": "¿La sonrisa de quién de este grupo te gusta más?"
+      "text": "¿Qué sonrisa de este grupo te gusta más?"
     },
     {
       "id": "ab-05",
@@ -1086,7 +1086,7 @@
       "category": "abold",
       "about": "any",
       "type": "activity",
-      "text": "Dile a esta persona un cumplido que le haga sonrojarse."
+      "text": "Dile a esta persona un cumplido que la haga sonrojarse."
     },
     {
       "id": "ab-07",

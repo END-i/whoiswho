@@ -218,3 +218,19 @@ test('валідатор (19.11): місць за столом і ручного
   // «справа» українською — «діло»: не плутати з «справа» (праворуч) російською
   assert.deepEqual(run({ text: 'Яка справа для цієї людини найважливіша?' }), []);
 });
+
+// «Чого ця людина тебе навчила?» і «Згадай, чого тебе навчила ця людина.» — одне питання двічі (знайдено 21.12).
+// Порівнюємо основи слів (перші 5 літер слів від 4 літер) у межах категорії: спільних ≥ 70% — це повтор.
+test('в одній категорії немає майже однакових питань (той самий зміст іншими словами)', () => {
+  const COMMON = new Set(['цієї', 'цією', 'людини', 'людина', 'людину', 'людині', 'найбільше', 'тобі', 'твоя', 'твоєї', 'половинка', 'половинки', 'половинці']);
+  const stems = (t) => new Set((t.toLowerCase().match(/\p{L}[\p{L}'’]+/gu) || []).filter((w) => w.length >= 4 && !COMMON.has(w)).map((w) => w.slice(0, 5)));
+  const similar = [];
+  for (const [name, pack] of Object.entries(packFiles)) {
+    const qs = pack.questions.map((q) => ({ ...q, s: stems(q.text) }));
+    qs.forEach((a, i) => qs.slice(i + 1).filter((b) => b.category === a.category).forEach((b) => {
+      const shared = [...a.s].filter((w) => b.s.has(w)).length;
+      if (shared / (a.s.size + b.s.size - shared) >= 0.7) similar.push(`${name}: ${a.id} «${a.text}» ≈ ${b.id} «${b.text}»`);
+    }));
+  }
+  assert.deepEqual(similar, []);
+});

@@ -47,7 +47,7 @@
 
 > Дізнайтеся одне про одного більше. Передавайте телефон по черзі, тягніть картку й відповідайте: вгадуйте думки рідних, згадуйте спільні історії, показуйте без слів і сперечайтеся, хто з вас найдовше говорить по телефону.
 >
-> • Понад 700 питань: для всієї родини, для пар і для друзів
+> • Понад 800 питань: для всієї родини, для пар, для друзів, на свята й у дорогу
 > • Від 2 до 8 гравців на одному телефоні
 > • Питання звучать уголос українською, російською, англійською, іспанською та болгарською
 > • Колесо, якщо не хочеться вибирати категорію
@@ -68,7 +68,7 @@
 
 > Get to know each other better. Pass the phone around, draw a card and answer: guess what your family thinks, remember shared stories, act things out without words, and argue over which of you talks on the phone the longest.
 >
-> • Over 700 questions: for the whole family, for couples and for friends
+> • Over 800 questions: for the whole family, for couples, for friends, for holidays and for road trips
 > • 2 to 8 players on one phone
 > • Every question is read aloud in English, Spanish, Bulgarian, Ukrainian and Russian
 > • A wheel, if you don't feel like picking a category
@@ -89,7 +89,7 @@
 
 > Conózcanse mejor. Pásense el teléfono por turnos, saquen una carta y respondan: adivinen lo que piensa la familia, recuerden historias compartidas, representen sin palabras y discutan quién habla más rato por teléfono.
 >
-> • Más de 700 preguntas: para toda la familia, en pareja y en grupo
+> • Más de 800 preguntas: para toda la familia, en pareja, en grupo, para las fiestas y para los viajes
 > • De 2 a 8 jugadores en un solo teléfono
 > • Cada pregunta se lee en voz alta en español, inglés, búlgaro, ucraniano y ruso
 > • Una ruleta, si no apetece elegir categoría
@@ -110,7 +110,7 @@
 
 > Опознайте се по-добре. Подавайте си телефона поред, теглете карта и отговаряйте: познайте какво мисли семейството, спомнете си общи истории, покажете без думи и спорете кой говори най-дълго по телефона.
 >
-> • Над 700 въпроса: за цялото семейство, за двойки и за приятели
+> • Над 800 въпроса: за цялото семейство, за двойки, за приятели, за празници и за път
 > • От 2 до 8 играчи на един телефон
 > • Всеки въпрос се чете на глас на български, английски, испански, украински и руски
 > • Колело на късмета, ако не ви се избира категория

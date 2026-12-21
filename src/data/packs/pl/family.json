@@ -138,7 +138,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "O której ta osoba kładłaby się spać, gdyby nikt nie przypominał?"
+      "text": "O której ta osoba kładłaby się spać, gdyby nikt jej o tym nie przypominał?"
     },
     {
       "id": "gs-08",
@@ -264,7 +264,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Co wybierze ta osoba: zamienić się w malutką mrówkę czy w wysoką żyrafę?"
+      "text": "Co wybierze ta osoba: zamienić się w malutką mrówkę czy w ogromną żyrafę?"
     },
     {
       "id": "gs-26",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Który kolor ta osoba uważa za najładniejszy?"
+      "text": "Jaką pogodę ta osoba lubi najbardziej?"
     },
     {
       "id": "am-01",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Jakie słowo ta osoba mówi najczęściej?"
+      "text": "Co ta osoba zawsze zabiera, wychodząc z domu, oprócz telefonu i kluczy?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Jaki jest ulubiony kolor tej osoby?"
+      "text": "Jaki jest ulubiony zapach tej osoby?"
     },
     {
       "id": "am-28",
@@ -530,7 +530,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Co najszybciej poprawia humor tej osobie, kiedy jest smutno?"
+      "text": "Co najszybciej poprawia humor tej osobie, kiedy jest jej smutno?"
     },
     {
       "id": "am-29",
@@ -813,7 +813,7 @@
     {
       "id": "rm-13",
       "category": "remember",
-      "text": "Którą zabawę pamiętasz jako najweselszą? Z kim była ta zabawa?"
+      "text": "Którą zabawę pamiętasz jako najweselszą? Kto się wtedy z tobą bawił?"
     },
     {
       "id": "rm-14",
@@ -824,7 +824,7 @@
     {
       "id": "rm-15",
       "category": "remember",
-      "text": "Przypomnij sobie miejsce, do którego chcesz wrócić. Co w nim wyjątkowego?"
+      "text": "Przypomnij sobie miejsce, do którego chcesz wrócić. Co jest w nim wyjątkowego?"
     },
     {
       "id": "rm-16",
@@ -836,7 +836,7 @@
       "id": "rm-17",
       "category": "remember",
       "text": "Jaką zabawną historię z twojego dzieciństwa rodzina wciąż opowiada?",
-      "tip": "Jeśli dziecko nie pamięta, pomóżcie mu ją sobie przypomnieć."
+      "tip": "Jeśli brakuje wspomnień, pomóżcie przypomnieć tę historię."
     },
     {
       "id": "rm-18",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Przypomnij sobie coś, czego nauczyła cię ta osoba."
+      "text": "Przypomnij sobie, jak ta osoba wsparła cię w trudnej chwili."
     },
     {
       "id": "rm-30",
@@ -1062,7 +1062,7 @@
       "id": "kd-25",
       "category": "kind",
       "about": "any",
-      "text": "Ta osoba dostaje od ciebie magiczne życzenie. Jakie?"
+      "text": "Możesz spełnić jedno magiczne życzenie tej osoby. Jakie?"
     },
     {
       "id": "kd-26",
@@ -1120,13 +1120,13 @@
     {
       "id": "op-04",
       "category": "open",
-      "text": "Z czego się cieszysz, choć nikt tego nie zauważył?"
+      "text": "Co napawa cię dumą, choć nikt tego nie zauważył?"
     },
     {
       "id": "op-05",
       "category": "open",
       "text": "Czego się boisz, choć wiesz, że nie ma powodu?",
-      "tip": "Możecie opowiedzieć o takim swoim strachu, żeby dziecku było łatwiej."
+      "tip": "Możecie opowiedzieć o takim swoim strachu, żeby osobie, która odpowiada, było łatwiej."
     },
     {
       "id": "op-06",
@@ -1230,7 +1230,7 @@
       "id": "op-25",
       "category": "open",
       "answerer": "any",
-      "text": "Z czego w tym roku cieszysz się najbardziej?"
+      "text": "Co w tym roku najbardziej napawa cię dumą?"
     },
     {
       "id": "op-26",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "W jakich chwilach masz w sobie najwięcej odwagi?"
+      "text": "Gdzie jest ci najprzytulniej i dlaczego?"
     },
     {
       "id": "op-30",
@@ -1357,12 +1357,12 @@
     {
       "id": "if-18",
       "category": "ifwhat",
-      "text": "Gdyby była u ciebie własna kawiarnia, co byłoby w menu?"
+      "text": "Gdyby powstała twoja własna kawiarnia, co byłoby w menu?"
     },
     {
       "id": "if-19",
       "category": "ifwhat",
-      "text": "Gdyby można było na jeden dzień zmniejszyć się do rozmiaru mrówki, dokąd wybierasz się najpierw?"
+      "text": "Gdyby można było na jeden dzień zmniejszyć się do rozmiaru mrówki, dokąd chcesz się wybrać?"
     },
     {
       "id": "if-20",
@@ -1372,7 +1372,7 @@
     {
       "id": "if-21",
       "category": "ifwhat",
-      "text": "Gdyby twoja czarodziejska różdżka rządziła pogodą, jaki byłby jutro dzień?"
+      "text": "Gdyby twoja czarodziejska różdżka rządziła pogodą, jaka byłaby jutro pogoda?"
     },
     {
       "id": "if-22",
@@ -1382,7 +1382,7 @@
     {
       "id": "if-23",
       "category": "ifwhat",
-      "text": "Gdyby cała rodzina poleciała rakietą, na którą planetę lecicie i dlaczego?"
+      "text": "Gdyby cała rodzina poleciała rakietą, na którą planetę chcecie polecieć i dlaczego?"
     },
     {
       "id": "if-24",
@@ -1423,12 +1423,12 @@
     {
       "id": "if-31",
       "category": "ifwhat",
-      "text": "Gdyby wehikuł czasu zadziałał tylko raz, do jakich czasów wyruszasz?"
+      "text": "Gdyby wehikuł czasu zadziałał tylko raz, do jakich czasów chcesz wyruszyć?"
     },
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Gdyby można było na dzień zamienić się miejscami z kimś z rodziny, to z kim i dlaczego?"
+      "text": "Gdyby można było na jeden dzień wrócić do dowolnego roku swojego życia, który to rok i dlaczego?"
     },
     {
       "id": "sh-01",
@@ -1866,8 +1866,8 @@
       "id": "fc-35",
       "category": "facts",
       "type": "quiz",
-      "text": "Ile nóg ma stonoga?",
-      "answer": "Wcale nie sto! Może mieć od 30 do ponad 300, ale nigdy dokładnie 100: par nóg jest zawsze nieparzyście."
+      "text": "Ile nóg ma parecznik?",
+      "answer": "Od 30 do ponad 300, zależnie od gatunku, ale nigdy dokładnie 100: liczba par nóg u parecznika jest zawsze nieparzysta."
     },
     {
       "id": "fc-36",
@@ -1881,7 +1881,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "Czy to prawda, że marchewka pomaga widzieć w ciemności?",
-      "answer": "Niezupełnie. Marchewka jest dobra dla oczu, ale nie da superwzroku. Tę historię rozpowszechniano w czasie wojny, żeby ukryć, że piloci mają radar."
+      "answer": "Niezupełnie. Marchewka jest dobra dla oczu, ale nie da superwzroku. Tę historię rozpowszechniano w czasie wojny, żeby ukryć, że piloci mieli radar."
     },
     {
       "id": "fc-38",
@@ -1895,7 +1895,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "Co jest szybsze: światło czy dźwięk?",
-      "answer": "Światło, i to dużo. Dlatego podczas burzy najpierw widzimy błyskawicę, a dopiero potem słyszymy grzmot."
+      "answer": "Światło, i to znacznie. Dlatego podczas burzy najpierw widzimy błyskawicę, a dopiero potem słyszymy grzmot."
     },
     {
       "id": "fc-40",

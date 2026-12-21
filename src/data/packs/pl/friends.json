@@ -352,7 +352,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Jaką sławną osobę ta osoba chciałaby poznać?"
+      "text": "Jaką gwiazdę ta osoba chciałaby poznać?"
     },
     {
       "id": "fg-16",
@@ -401,7 +401,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Jakie zwierzę najbardziej przypomina ta osoba?"
+      "text": "Do jakiego zwierzęcia ta osoba jest najbardziej podobna?"
     },
     {
       "id": "fg-23",
@@ -443,7 +443,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Jaka książka albo film najbardziej wpłynęły na tę osobę?"
+      "text": "Jaka książka albo jaki film najbardziej wpłynął na tę osobę?"
     },
     {
       "id": "fg-29",
@@ -455,7 +455,7 @@
     {
       "id": "fs-01",
       "category": "fstory",
-      "text": "Przypomnij sobie poznanie jednej z najbliższych ci osób z paczki. Kto co powiedział najpierw?"
+      "text": "Przypomnij sobie poznanie jednej z najbliższych ci osób z paczki. Od czego zaczęła się wasza rozmowa?"
     },
     {
       "id": "fs-02",
@@ -571,7 +571,7 @@
     {
       "id": "fs-24",
       "category": "fstory",
-      "text": "Jakiej piosenki nie da się słuchać bez wspomnień? Jakich?"
+      "text": "Której piosenki nie możesz słuchać bez wspomnień? Jakich?"
     },
     {
       "id": "fs-25",
@@ -606,7 +606,7 @@
     {
       "id": "fs-31",
       "category": "fstory",
-      "text": "Co pamiętasz o sobie z czasów, kiedy miało się dziesięć lat?"
+      "text": "Co pamiętasz o sobie w wieku dziesięciu lat?"
     },
     {
       "id": "fx-01",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Mów z akcentem aż do następnej kolejki."
+      "text": "Mów z wymyślonym akcentem aż do następnej kolejki."
     },
     {
       "id": "fx-04",
@@ -698,7 +698,7 @@
       "id": "fx-15",
       "category": "fdare",
       "type": "activity",
-      "text": "Udawaj budzik, a reszta ocenia, czy brzmi podobnie."
+      "text": "Udawaj budzik, a reszta ocenia podobieństwo."
     },
     {
       "id": "fx-16",
@@ -798,12 +798,12 @@
     {
       "id": "fi-02",
       "category": "fifwhat",
-      "text": "Gdyby można było zniknąć wszystkim z oczu na jeden dzień, co robisz najpierw?"
+      "text": "Gdyby można było zniknąć wszystkim z oczu na jeden dzień, co chcesz zrobić najpierw?"
     },
     {
       "id": "fi-03",
       "category": "fifwhat",
-      "text": "Do którego roku ruszasz wehikułem czasu: w przeszłość czy w przyszłość?"
+      "text": "Do którego roku chcesz się wybrać wehikułem czasu: w przeszłość czy w przyszłość?"
     },
     {
       "id": "fi-04",
@@ -828,7 +828,7 @@
     {
       "id": "fi-08",
       "category": "fifwhat",
-      "text": "Gdyby jutro wszystkim odwołano pracę, co robisz?"
+      "text": "Gdyby jutro wszystkim odwołano pracę, co chcesz robić?"
     },
     {
       "id": "fi-09",
@@ -863,7 +863,7 @@
     {
       "id": "fi-15",
       "category": "fifwhat",
-      "text": "Gdyby milion trafił do ciebie, ale trzeba go wydać w jeden dzień, na co idzie?"
+      "text": "Gdyby milion trafił do ciebie, ale trzeba go wydać w jeden dzień, co chcesz kupić?"
     },
     {
       "id": "fi-16",
@@ -873,7 +873,7 @@
     {
       "id": "fi-17",
       "category": "fifwhat",
-      "text": "Gdyby supermoc działała tylko przez godzinę, jaka i po co?"
+      "text": "Gdyby twoja supermoc działała tylko przez godzinę, jaka by to była i po co?"
     },
     {
       "id": "fi-18",
@@ -888,12 +888,12 @@
     {
       "id": "fi-20",
       "category": "fifwhat",
-      "text": "Jaką postacią z kreskówki chcesz być?"
+      "text": "Jaką postacią z kreskówki chcesz zostać choć na jeden dzień?"
     },
     {
       "id": "fi-21",
       "category": "fifwhat",
-      "text": "Gdyby można było poznać odpowiedź na jedno dowolne pytanie, o co pytasz?"
+      "text": "Gdyby można było poznać odpowiedź na jedno dowolne pytanie, o co chcesz zapytać?"
     },
     {
       "id": "fi-22",
@@ -918,7 +918,7 @@
     {
       "id": "fi-26",
       "category": "fifwhat",
-      "text": "Gdyby kosmici poprosili o pokazanie najlepszej rzeczy na Ziemi, co im pokazujesz?"
+      "text": "Gdyby kosmici poprosili o pokazanie najlepszej rzeczy na Ziemi, co chcesz im pokazać?"
     },
     {
       "id": "fi-27",
@@ -1028,7 +1028,7 @@
     {
       "id": "fh-20",
       "category": "fhonest",
-      "text": "Czego nigdy nie robisz w weekend, choć warto by?"
+      "text": "Czego nigdy nie robisz w weekend, choć warto by było?"
     },
     {
       "id": "fh-21",
@@ -1096,12 +1096,12 @@
       "id": "fl-05",
       "category": "flaugh",
       "type": "activity",
-      "text": "Powiedz „Dobry wieczór” tak, jak powiedziałby kot, pirat i robot."
+      "text": "Powiedz „Dobry wieczór” tak, jak powiedzieliby kot, pirat i robot."
     },
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "Jakie jest najzabawniejsze słowo, które znasz i lubisz?"
+      "text": "Jakie słowo uważasz za najzabawniejsze na świecie?"
     },
     {
       "id": "fl-07",

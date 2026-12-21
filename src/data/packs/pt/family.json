@@ -138,7 +138,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "A que horas essa pessoa iria dormir se ninguém lembrasse?"
+      "text": "A que horas essa pessoa iria dormir se ninguém mandasse ir para a cama?"
     },
     {
       "id": "gs-08",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Que cor essa pessoa acha a mais bonita?"
+      "text": "De que tipo de tempo essa pessoa mais gosta?"
     },
     {
       "id": "am-01",
@@ -474,7 +474,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Que presente com certeza não agradaria essa pessoa?"
+      "text": "Que presente com certeza não agradaria a essa pessoa?"
     },
     {
       "id": "am-22",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Que palavra essa pessoa mais fala?"
+      "text": "Além do celular e das chaves, o que essa pessoa sempre leva quando sai de casa?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Qual é a cor favorita dessa pessoa?"
+      "text": "Qual é o cheiro favorito dessa pessoa?"
     },
     {
       "id": "am-28",
@@ -578,7 +578,7 @@
       "id": "wh-04",
       "category": "who",
       "type": "who",
-      "text": "Quem de nós vai comer primeiro a última bala?"
+      "text": "Quem de nós vai pegar a última bala?"
     },
     {
       "id": "wh-05",
@@ -836,7 +836,7 @@
       "id": "rm-17",
       "category": "remember",
       "text": "Que história engraçada da sua infância a família conta até hoje?",
-      "tip": "Se a criança não lembrar, ajudem a lembrar."
+      "tip": "Se a memória falhar, ajudem a lembrar."
     },
     {
       "id": "rm-18",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Lembre de algo que essa pessoa ensinou para você."
+      "text": "Lembre de uma vez em que essa pessoa apoiou você num momento difícil."
     },
     {
       "id": "rm-30",
@@ -978,7 +978,7 @@
       "id": "kd-11",
       "category": "kind",
       "about": "any",
-      "text": "Essa pessoa merece um agradecimento. Por quê?"
+      "text": "Essa pessoa merece um agradecimento. Pelo quê?"
     },
     {
       "id": "kd-12",
@@ -1062,7 +1062,7 @@
       "id": "kd-25",
       "category": "kind",
       "about": "any",
-      "text": "Essa pessoa ganha de você um desejo mágico. Qual?"
+      "text": "Você pode realizar um desejo mágico dessa pessoa. Qual?"
     },
     {
       "id": "kd-26",
@@ -1126,7 +1126,7 @@
       "id": "op-05",
       "category": "open",
       "text": "Do que você tem medo, mesmo sabendo que não há motivo?",
-      "tip": "Vocês podem contar um medo assim que vocês também têm, para facilitar para a criança."
+      "tip": "Vocês podem contar um medo assim que vocês também têm, para facilitar para quem responde."
     },
     {
       "id": "op-06",
@@ -1151,7 +1151,7 @@
     {
       "id": "op-10",
       "category": "open",
-      "text": "Por que você pode se elogiar hoje?"
+      "text": "Pelo que você pode se elogiar hoje?"
     },
     {
       "id": "op-11",
@@ -1209,7 +1209,7 @@
     {
       "id": "op-21",
       "category": "open",
-      "text": "O que você gostaria de mudar em você, e o que nunca?"
+      "text": "O que você gostaria de mudar em você, e o que você nunca mudaria?"
     },
     {
       "id": "op-22",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "Quando você sente mais coragem dentro de você?"
+      "text": "Qual é o lugar mais aconchegante para você, e por quê?"
     },
     {
       "id": "op-30",
@@ -1372,7 +1372,7 @@
     {
       "id": "if-21",
       "category": "ifwhat",
-      "text": "Se a sua varinha mágica mandasse no tempo, como seria amanhã?"
+      "text": "Se a sua varinha mágica mandasse no tempo, como estaria o tempo amanhã?"
     },
     {
       "id": "if-22",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Se você pudesse trocar de lugar por um dia com alguém da família, com quem seria, e por quê?"
+      "text": "Se você pudesse voltar por um dia a qualquer ano da sua vida, qual seria e por quê?"
     },
     {
       "id": "sh-01",
@@ -1535,7 +1535,7 @@
       "id": "sh-17",
       "category": "show",
       "type": "activity",
-      "text": "Mostre a sua alegria quando descobre que amanhã é feriado."
+      "text": "Mostre a sua alegria quando você descobre que amanhã é feriado."
     },
     {
       "id": "sh-18",

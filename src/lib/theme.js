@@ -27,6 +27,18 @@ export const CATEGORY_COLORS = {
   fifwhat: ['#9CCC65', '#689F38', INK],
   fhonest: ['#5C6BC0', '#3949AB', '#FFFFFF'],
   flaugh: ['#FF7043', '#E96035', INK],
+  // свята
+  hwho: ['#FFD740', '#FFAB00', INK],
+  hguess: ['#7C4DFF', '#6200EA', '#FFFFFF'],
+  htales: ['#FFAB91', '#F4511E', INK],
+  hwish: ['#4DD0E1', '#00ACC1', INK],
+  hfun: ['#2E7D32', '#1B5E20', '#FFFFFF'],
+  // у дорозі
+  twho: ['#FFE082', '#FFB300', INK],
+  tguess: ['#7350C2', '#5932A8', '#FFFFFF'],
+  ttrips: ['#4FC3F7', '#039BE5', INK],
+  tdream: ['#81C784', '#43A047', INK],
+  tgame: ['#C2410C', '#9A3412', '#FFFFFF'],
   // 18+
   aconfess: ['#AD1457', '#880E4F', '#FFFFFF'],
   adate: ['#D0386B', '#C2185B', '#FFFFFF'],

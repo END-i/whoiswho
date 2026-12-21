@@ -54,7 +54,7 @@
       "id": "remember",
       "emoji": "🧠",
       "title": "Ricordi",
-      "description": "Storie comuni da raccontare"
+      "description": "Storie vissute insieme da raccontare"
     },
     {
       "id": "kind",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Quale colore trova più bello questa persona?"
+      "text": "Che tipo di tempo preferisce questa persona?"
     },
     {
       "id": "am-01",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Quale parola dice più spesso questa persona?"
+      "text": "Oltre a telefono e chiavi, che cosa porta sempre con sé questa persona quando esce di casa?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Qual è il colore preferito di questa persona?"
+      "text": "Qual è il profumo preferito di questa persona?"
     },
     {
       "id": "am-28",
@@ -530,7 +530,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Che cosa tira su il morale a questa persona nel modo più veloce, quando è giù?"
+      "text": "Che cosa tira su il morale a questa persona più in fretta, quando è giù?"
     },
     {
       "id": "am-29",
@@ -722,7 +722,7 @@
       "id": "wh-28",
       "category": "who",
       "type": "who",
-      "text": "Chi di noi noterà prima che qualcosa è cambiato in casa?"
+      "text": "Chi di noi noterà prima che qualcosa sia cambiato in casa?"
     },
     {
       "id": "wh-29",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Ricorda qualcosa che ti ha insegnato questa persona."
+      "text": "Ricorda un momento difficile in cui questa persona ti è stata vicina."
     },
     {
       "id": "rm-30",
@@ -960,7 +960,7 @@
       "id": "kd-08",
       "category": "kind",
       "about": "any",
-      "text": "Per che cosa provi orgoglio per questa persona?"
+      "text": "Quale cosa di questa persona ti riempie d'orgoglio?"
     },
     {
       "id": "kd-09",
@@ -1026,7 +1026,7 @@
       "id": "kd-19",
       "category": "kind",
       "type": "activity",
-      "text": "Abbraccia la persona che oggi ti ha dato più aiuto e di' per che cosa la ringrazi."
+      "text": "Abbraccia la persona che oggi ti ha aiutato di più e di' per che cosa la ringrazi."
     },
     {
       "id": "kd-20",
@@ -1104,7 +1104,7 @@
       "id": "op-01",
       "category": "open",
       "text": "Che cosa la tua famiglia non sa ancora di te, ma vorresti che sapesse?",
-      "tip": "Ascoltate senza consigli né giudizi. Ringraziate e basta per la sincerità."
+      "tip": "Ascoltate senza consigli né giudizi. Ringraziate per la sincerità, e basta."
     },
     {
       "id": "op-02",
@@ -1230,7 +1230,7 @@
       "id": "op-25",
       "category": "open",
       "answerer": "any",
-      "text": "Di che cosa provi più orgoglio quest'anno?"
+      "text": "Che cosa ti ha dato più orgoglio quest'anno?"
     },
     {
       "id": "op-26",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "In quali momenti hai più coraggio?"
+      "text": "Dove ti senti più a tuo agio e perché?"
     },
     {
       "id": "op-30",
@@ -1377,7 +1377,7 @@
     {
       "id": "if-22",
       "category": "ifwhat",
-      "text": "Se potessi parlare con te a cinque anni, che cosa diresti?"
+      "text": "Se potessi tornare ai tuoi cinque anni e parlarti, che cosa ti diresti?"
     },
     {
       "id": "if-23",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Se potessi scambiarti di posto per un giorno con qualcuno della famiglia, con chi, e perché?"
+      "text": "Se potessi tornare per un giorno a un anno qualsiasi della tua vita, quale sceglieresti e perché?"
     },
     {
       "id": "sh-01",
@@ -1866,8 +1866,8 @@
       "id": "fc-35",
       "category": "facts",
       "type": "quiz",
-      "text": "Quante zampe ha un millepiedi?",
-      "answer": "Non mille! Possono essere da 30 a più di 300, ma mai un numero tondo: le coppie di zampe sono sempre dispari."
+      "text": "Quante zampe ha un centopiedi?",
+      "answer": "Non cento! Possono essere da 30 a più di 300, ma mai esattamente 100: le coppie di zampe sono sempre dispari."
     },
     {
       "id": "fc-36",

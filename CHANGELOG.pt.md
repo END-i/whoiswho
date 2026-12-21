@@ -1,5 +1,11 @@
 # Novidades
 
+## 1.22.0 — 21.12.2026
+
+- Novos pacotes: «Festas» e «Na estrada». Ainda não têm voz.
+- O nome sob o ícone está no mesmo idioma do jogo.
+- Corrigidos erros e imprecisões nas traduções.
+
 ## 1.21.0 — 21.12.2026
 
 - O jogo em italiano: a interface, todas as perguntas e as regras. Ainda não há voz em italiano.

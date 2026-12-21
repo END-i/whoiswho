@@ -244,7 +244,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "Zgadnij: jaka książka albo serial coś zmieniły w twojej drugiej połówce?"
+      "text": "Zgadnij: jaka książka albo jaki serial coś zmienił w twojej drugiej połówce?"
     },
     {
       "id": "cg-26",
@@ -293,7 +293,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "Co twojej drugiej połówce najtrudniej wybaczyć?"
+      "text": "Co twoja druga połówka najtrudniej wybacza?"
     },
     {
       "id": "cg-33",
@@ -307,7 +307,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "Jak twoja druga połówka najbardziej lubi doświadczać troski: słowa, przytulenie, prezenty, pomoc czy wspólny czas?"
+      "text": "Jak twoja druga połówka najbardziej lubi dostawać czułość: w słowach, przytulaniu, prezentach, pomocy czy wspólnym czasie?"
     },
     {
       "id": "cs-01",
@@ -377,7 +377,7 @@
     {
       "id": "cs-14",
       "category": "cstory",
-      "text": "Które wspólne osiągnięcie napawa was największą dumą?"
+      "text": "Które wspólne osiągnięcie napawa cię największą dumą?"
     },
     {
       "id": "cs-15",
@@ -442,7 +442,7 @@
     {
       "id": "cs-27",
       "category": "cstory",
-      "text": "Przypomnij sobie najbardziej niespodziewaną niespodziankę w waszym związku."
+      "text": "Przypomnij sobie największą niespodziankę w waszym związku."
     },
     {
       "id": "cs-28",
@@ -492,12 +492,12 @@
     {
       "id": "cd-03",
       "category": "cdreams",
-      "text": "Gdyby można było zamieszkać w dowolnym kraju, dokąd się przeprowadzacie?"
+      "text": "Gdyby można było zamieszkać w dowolnym kraju, dokąd chcecie się przeprowadzić?"
     },
     {
       "id": "cd-04",
       "category": "cdreams",
-      "text": "Jakie wspólne marzenie wciąż czeka, żeby powiedzieć je na głos?"
+      "text": "Jakie wspólne marzenie wciąż czeka, aż wypowiecie je na głos?"
     },
     {
       "id": "cd-05",
@@ -512,7 +512,7 @@
     {
       "id": "cd-07",
       "category": "cdreams",
-      "text": "Gdyby urlop trwał cały rok, jak go spędzacie?"
+      "text": "Gdyby urlop trwał cały rok, jak chcecie go spędzić?"
     },
     {
       "id": "cd-08",
@@ -562,7 +562,7 @@
     {
       "id": "cd-17",
       "category": "cdreams",
-      "text": "Gdyby można było zatrzymać czas na jeden dzień, jak go spędzacie?"
+      "text": "Gdyby można było zatrzymać czas na jeden dzień, jak chcecie go spędzić?"
     },
     {
       "id": "cd-18",
@@ -577,7 +577,7 @@
     {
       "id": "cd-20",
       "category": "cdreams",
-      "text": "Gdyby wygrana dała wam tydzień podróży w dowolne miejsce, dokąd jedziecie?"
+      "text": "Gdyby wygrana dała wam tydzień podróży w dowolne miejsce, dokąd chcecie jechać?"
     },
     {
       "id": "cd-21",
@@ -592,7 +592,7 @@
     {
       "id": "cd-23",
       "category": "cdreams",
-      "text": "Gdyby była wasza własna piosenka, o czym by była?"
+      "text": "Gdyby powstała wasza własna piosenka, o czym by była?"
     },
     {
       "id": "cd-24",
@@ -612,7 +612,7 @@
     {
       "id": "cd-27",
       "category": "cdreams",
-      "text": "Co będziecie robić, kiedy wreszcie będzie dużo wolnego czasu?"
+      "text": "Co będziecie robić, kiedy wreszcie będziecie mieć dużo wolnego czasu?"
     },
     {
       "id": "cd-28",
@@ -632,7 +632,7 @@
     {
       "id": "cd-31",
       "category": "cdreams",
-      "text": "Co robicie, jeśli przez cały miesiąc nie trzeba chodzić do pracy?"
+      "text": "Co chcecie robić, gdyby przez cały miesiąc nie trzeba było chodzić do pracy?"
     },
     {
       "id": "cd-32",
@@ -653,7 +653,7 @@
       "id": "cw-01",
       "category": "cwarm",
       "about": "any",
-      "text": "Powiedz drugiej połówce, za co dziś dziękujesz."
+      "text": "Powiedz drugiej połówce, za co chcesz jej dziś podziękować."
     },
     {
       "id": "cw-02",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Pokaż, jak wyglądałoby wyznanie miłości w wieku siedemnastu lat."
+      "text": "Pokaż, jak wyglądałoby twoje wyznanie miłości w wieku siedemnastu lat."
     },
     {
       "id": "cx-16",
@@ -1175,7 +1175,7 @@
       "id": "cx-22",
       "category": "cdare",
       "type": "activity",
-      "text": "Opisz drugą połówkę, jakby to była licytacja na aukcji: same zalety!"
+      "text": "Opisz drugą połówkę jak na aukcji: same zalety!"
     },
     {
       "id": "cx-23",
@@ -1205,7 +1205,7 @@
       "id": "cx-27",
       "category": "cdare",
       "type": "activity",
-      "text": "Na trzy powiedzcie naraz ulubione jedzenie drugiej strony."
+      "text": "Na trzy powiedzcie naraz ulubione jedzenie drugiej osoby."
     },
     {
       "id": "cx-28",
@@ -1229,7 +1229,7 @@
       "id": "cx-31",
       "category": "cdare",
       "type": "activity",
-      "text": "Daj drugiej połówce „kupon” na jedno życzenie i powiedz, za co."
+      "text": "Daj drugiej połówce „kupon” na jedno życzenie i powiedz, na co."
     },
     {
       "id": "cx-32",

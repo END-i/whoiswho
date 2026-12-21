@@ -1,5 +1,11 @@
 # Quoi de neuf
 
+## 1.22.0 — 21.12.2026
+
+- Nouveaux paquets : « Fêtes » et « En route ». Ils n’ont pas encore de voix.
+- Le nom sous l’icône est dans la même langue que le jeu.
+- Erreurs et imprécisions corrigées dans les traductions.
+
 ## 1.21.0 — 21.12.2026
 
 - Le jeu en italien : l'interface, toutes les questions et les règles. Il n'y a pas encore de voix en italien.

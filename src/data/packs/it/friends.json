@@ -310,7 +310,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Che cosa sognava di fare da grande questa persona, nell'infanzia?"
+      "text": "Che cosa sognava di fare da grande questa persona?"
     },
     {
       "id": "fg-10",
@@ -408,7 +408,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "Per che cosa spenderebbe un milione per prima cosa questa persona?"
+      "text": "In che cosa spenderebbe per prima cosa un milione questa persona?"
     },
     {
       "id": "fg-24",
@@ -470,7 +470,7 @@
     {
       "id": "fs-04",
       "category": "fstory",
-      "text": "Racconta la situazione più imbarazzante che ti è capitata in pubblico."
+      "text": "Racconta la situazione più imbarazzante che ti sia capitata in pubblico."
     },
     {
       "id": "fs-05",
@@ -510,7 +510,7 @@
     {
       "id": "fs-12",
       "category": "fstory",
-      "text": "Racconta il peggior appuntamento di cui hai sentito parlare."
+      "text": "Racconta il peggior appuntamento di cui tu abbia sentito parlare."
     },
     {
       "id": "fs-13",
@@ -536,12 +536,12 @@
     {
       "id": "fs-17",
       "category": "fstory",
-      "text": "Qual è il posto più strano in cui hai passato la notte?"
+      "text": "Qual è il posto più strano in cui tu abbia passato la notte?"
     },
     {
       "id": "fs-18",
       "category": "fstory",
-      "text": "Qual è il regalo più bello che hai ricevuto dal gruppo?"
+      "text": "Qual è il regalo più bello che tu abbia ricevuto dal gruppo?"
     },
     {
       "id": "fs-19",
@@ -571,7 +571,7 @@
     {
       "id": "fs-24",
       "category": "fstory",
-      "text": "Quale canzone non riesci ad ascoltare senza ricordi? Quali?"
+      "text": "Quale canzone non riesci ad ascoltare senza che tornino i ricordi? Quali?"
     },
     {
       "id": "fs-25",
@@ -596,7 +596,7 @@
     {
       "id": "fs-29",
       "category": "fstory",
-      "text": "Qual è la cosa più coraggiosa che hai dovuto fare?"
+      "text": "Qual è la cosa più coraggiosa che tu abbia dovuto fare?"
     },
     {
       "id": "fs-30",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Parla con un accento fino al tuo prossimo turno."
+      "text": "Parla con un accento inventato fino al tuo prossimo turno."
     },
     {
       "id": "fx-04",
@@ -770,7 +770,7 @@
       "id": "fx-27",
       "category": "fdare",
       "type": "activity",
-      "text": "Scatta il selfie più bello di tutto il gruppo."
+      "text": "Scatta a tutto il gruppo il selfie più bello."
     },
     {
       "id": "fx-28",
@@ -828,7 +828,7 @@
     {
       "id": "fi-08",
       "category": "fifwhat",
-      "text": "Se domani il lavoro fosse cancellato per tutto il mondo, che cosa faresti?"
+      "text": "Se domani nessuno al mondo dovesse andare al lavoro, che cosa faresti?"
     },
     {
       "id": "fi-09",
@@ -983,12 +983,12 @@
     {
       "id": "fh-11",
       "category": "fhonest",
-      "text": "Per che cosa perdi più tempo?"
+      "text": "In che cosa perdi più tempo?"
     },
     {
       "id": "fh-12",
       "category": "fhonest",
-      "text": "Quale abitudine vuoi perdere ma proprio non ci riesci?"
+      "text": "Di quale abitudine vorresti liberarti, ma proprio non ci riesci?"
     },
     {
       "id": "fh-13",
@@ -1008,7 +1008,7 @@
     {
       "id": "fh-16",
       "category": "fhonest",
-      "text": "Quale cibo adori, anche se per tutto il mondo è strano?"
+      "text": "Quale cibo adori, anche se tutti lo trovano strano?"
     },
     {
       "id": "fh-17",
@@ -1038,7 +1038,7 @@
     {
       "id": "fh-22",
       "category": "fhonest",
-      "text": "Di che cosa potresti ascoltare parlare per ore?"
+      "text": "Di che cosa potresti sentir parlare per ore?"
     },
     {
       "id": "fh-23",
@@ -1101,7 +1101,7 @@
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "Qual è la parola più buffa che conosci e che ami?"
+      "text": "Qual è, secondo te, la parola più buffa del mondo?"
     },
     {
       "id": "fl-07",
@@ -1112,7 +1112,7 @@
     {
       "id": "fl-08",
       "category": "flaugh",
-      "text": "Qual è il modo più buffo in cui hanno storpiato il tuo nome?"
+      "text": "Qual è il modo più buffo in cui abbiano storpiato il tuo nome?"
     },
     {
       "id": "fl-09",
@@ -1123,7 +1123,7 @@
     {
       "id": "fl-10",
       "category": "flaugh",
-      "text": "Qual è il soprannome più buffo che hai avuto?"
+      "text": "Qual è il soprannome più buffo che tu abbia avuto?"
     },
     {
       "id": "fl-11",
@@ -1146,7 +1146,7 @@
     {
       "id": "fl-14",
       "category": "flaugh",
-      "text": "Qual è la cosa più buffa che hai sentito dire da un bambino?"
+      "text": "Qual è la cosa più buffa che tu abbia sentito dire da un bambino?"
     },
     {
       "id": "fl-15",
@@ -1185,12 +1185,12 @@
       "id": "fl-21",
       "category": "flaugh",
       "type": "activity",
-      "text": "Recita la pubblicità di te come persona perfetta da avere nel palazzo."
+      "text": "Fai uno spot su di te: la persona perfetta da avere come vicina di casa."
     },
     {
       "id": "fl-22",
       "category": "flaugh",
-      "text": "Qual è la cosa più buffa che ti è scappata di bocca in un momento imbarazzante?"
+      "text": "Qual è la cosa più buffa che ti sia scappata di bocca in un momento imbarazzante?"
     },
     {
       "id": "fl-23",
@@ -1223,7 +1223,7 @@
     {
       "id": "fl-28",
       "category": "flaugh",
-      "text": "Qual è la scena più buffa che hai visto per strada?"
+      "text": "Qual è la scena più buffa che tu abbia visto per strada?"
     }
   ]
 }

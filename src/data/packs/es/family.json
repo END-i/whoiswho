@@ -236,7 +236,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Adivina: ¿sabe silbar esta persona? Después que lo intente, y así lo comprobamos."
+      "text": "Adivina: ¿sabe silbar esta persona? Luego, que lo intente y lo comprobamos."
     },
     {
       "id": "gs-22",
@@ -250,14 +250,14 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "¿A qué personaje de dibujos animados o de película le gustaría conocer a esta persona?"
+      "text": "¿Qué personaje de dibujos animados o de película querría conocer esta persona?"
     },
     {
       "id": "gs-24",
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Adivina: ¿puede esta persona tocarse la nariz con la lengua? Después que lo intente, y así lo comprobamos."
+      "text": "Adivina: ¿puede esta persona tocarse la nariz con la lengua? Luego, que lo intente y lo comprobamos."
     },
     {
       "id": "gs-25",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "¿Qué color le parece más bonito a esta persona?"
+      "text": "¿Qué tiempo le gusta más a esta persona?"
     },
     {
       "id": "am-01",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "¿Qué palabra dice esta persona más a menudo?"
+      "text": "Además del teléfono y las llaves, ¿qué se lleva siempre esta persona al salir de casa?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "¿Cuál es el color favorito de esta persona?"
+      "text": "¿Cuál es el olor favorito de esta persona?"
     },
     {
       "id": "am-28",
@@ -578,7 +578,7 @@
       "id": "wh-04",
       "category": "who",
       "type": "who",
-      "text": "¿Quién se comerá primero el último caramelo?"
+      "text": "¿Quién se comerá el último caramelo?"
     },
     {
       "id": "wh-05",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Recuerda algo que te enseñó esta persona."
+      "text": "Recuerda cómo te apoyó esta persona en un momento difícil."
     },
     {
       "id": "rm-30",
@@ -966,19 +966,19 @@
       "id": "kd-09",
       "category": "kind",
       "type": "activity",
-      "text": "Dile un cumplido a cada jugador. ¡Que sea sincero!"
+      "text": "Dile un cumplido a cada persona del grupo. ¡Que sea sincero!"
     },
     {
       "id": "kd-10",
       "category": "kind",
       "about": "any",
-      "text": "¿Por qué esta persona es una buena amistad?"
+      "text": "¿Por qué es un regalo tener la amistad de esta persona?"
     },
     {
       "id": "kd-11",
       "category": "kind",
       "about": "any",
-      "text": "Esta persona se merece un gracias. ¿Por qué exactamente?"
+      "text": "Esta persona se merece un «gracias». ¿Por qué exactamente?"
     },
     {
       "id": "kd-12",
@@ -1050,7 +1050,7 @@
       "id": "kd-23",
       "category": "kind",
       "type": "activity",
-      "text": "Inventa un apodo bonito para cada jugador."
+      "text": "Inventa un apodo bonito para cada persona del grupo."
     },
     {
       "id": "kd-24",
@@ -1062,7 +1062,7 @@
       "id": "kd-25",
       "category": "kind",
       "about": "any",
-      "text": "Esta persona recibe de ti un deseo mágico. ¿Cuál es?"
+      "text": "Puedes concederle un deseo mágico a esta persona. ¿Cuál?"
     },
     {
       "id": "kd-26",
@@ -1126,7 +1126,7 @@
       "id": "op-05",
       "category": "open",
       "text": "¿A qué le tienes miedo aunque sabes que no hace falta?",
-      "tip": "Pueden contar un miedo propio así, para que a quien responde le resulte más fácil."
+      "tip": "Pueden contar antes un miedo propio, para que a quien responde le resulte más fácil."
     },
     {
       "id": "op-06",
@@ -1141,7 +1141,7 @@
     {
       "id": "op-08",
       "category": "open",
-      "text": "¿Qué consejo te darías hace un año?"
+      "text": "¿Qué consejo le darías a tu yo de hace un año?"
     },
     {
       "id": "op-09",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "¿Cuándo sientes más valentía?"
+      "text": "¿Dónde te sientes más a gusto y por qué?"
     },
     {
       "id": "op-30",
@@ -1372,7 +1372,7 @@
     {
       "id": "if-21",
       "category": "ifwhat",
-      "text": "Si tu varita mágica mandara sobre el tiempo, ¿cómo haría mañana?"
+      "text": "Si tu varita mágica mandara sobre el tiempo, ¿qué tiempo haría mañana?"
     },
     {
       "id": "if-22",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Si pudieras cambiarte de lugar con alguien de la familia durante un día, ¿con quién y para qué?"
+      "text": "Si pudieras volver por un día a cualquier año de tu vida, ¿a cuál y por qué?"
     },
     {
       "id": "sh-01",
@@ -1909,14 +1909,14 @@
       "category": "facts",
       "type": "quiz",
       "text": "¿Cuántos dientes tiene una persona adulta?",
-      "answer": "32, contando las muelas del juicio. Los dientes de leche de la infancia son 20."
+      "answer": "32, contando las muelas del juicio. Los dientes de leche son 20."
     },
     {
       "id": "fc-42",
       "category": "facts",
       "type": "quiz",
       "text": "¿A qué temperatura hierve el agua?",
-      "answer": "A 100 grados, al nivel del mar. En lo alto de las montañas el agua hierve antes, a menos temperatura."
+      "answer": "A 100 grados, al nivel del mar. En lo alto de las montañas el agua hierve antes, a una temperatura más baja."
     },
     {
       "id": "fc-43",
@@ -1951,7 +1951,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "¿Cuántas veces por minuto late en reposo el corazón de una persona adulta?",
-      "answer": "Normalmente entre 60 y 100 veces. El de la infancia late más rápido."
+      "answer": "Normalmente entre 60 y 100 veces. En la infancia late más rápido."
     },
     {
       "id": "fc-48",

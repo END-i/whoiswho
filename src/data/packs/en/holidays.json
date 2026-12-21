@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "pack": {
+      "id": "holidays",
+      "emoji": "🎁",
+      "title": "Holidays",
+      "description": "New Year, birthdays and other celebrations",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Who's Who: Holidays",
+    "rules": [
+      "Pass the phone around and answer the cards."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "hwho",
+      "hguess",
+      "htales",
+      "hwish",
+      "hfun"
+    ]
+  },
+  "categories": [
+    {
+      "id": "hwho",
+      "emoji": "👆",
+      "title": "Which of us?",
+      "description": "On the count of three, everyone points"
+    },
+    {
+      "id": "hguess",
+      "emoji": "🔮",
+      "title": "Guess",
+      "description": "What this person loves about celebrations"
+    },
+    {
+      "id": "htales",
+      "emoji": "🕯️",
+      "title": "Holiday stories",
+      "description": "The best and funniest celebrations"
+    },
+    {
+      "id": "hwish",
+      "emoji": "✨",
+      "title": "Wishes",
+      "description": "Dreams, plans and good wishes"
+    },
+    {
+      "id": "hfun",
+      "emoji": "🎁",
+      "title": "Party dare",
+      "description": "Toasts, songs and little surprises",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "hw-01",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us buys presents on the very last day?"
+    },
+    {
+      "id": "hw-02",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us unwraps presents the fastest?"
+    },
+    {
+      "id": "hw-03",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us decorates the tree best?"
+    },
+    {
+      "id": "hw-04",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us would give the longest toast?"
+    },
+    {
+      "id": "hw-05",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us is most likely to fall asleep before midnight on New Year's Eve?"
+    },
+    {
+      "id": "hw-06",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us is best at guessing what's inside a gift box?"
+    },
+    {
+      "id": "hw-07",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us would eat the most cake at a party?"
+    },
+    {
+      "id": "hw-08",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us sings the loudest at parties?"
+    },
+    {
+      "id": "hw-09",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us leaves the tree up the longest after the holidays?"
+    },
+    {
+      "id": "hw-10",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us wraps presents best?"
+    },
+    {
+      "id": "hw-11",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us is most likely to throw someone a surprise party?"
+    },
+    {
+      "id": "hw-12",
+      "category": "hwho",
+      "type": "who",
+      "text": "Which of us starts counting down to New Year as early as fall?"
+    },
+    {
+      "id": "hg-01",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which holiday does this person love most?"
+    },
+    {
+      "id": "hg-02",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which present would make this person happiest?"
+    },
+    {
+      "id": "hg-03",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which festive dish will this person go for first?"
+    },
+    {
+      "id": "hg-04",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What will this person choose: a loud party or a quiet evening with loved ones?"
+    },
+    {
+      "id": "hg-05",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which holiday song or movie does this person put on every year?"
+    },
+    {
+      "id": "hg-06",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What wish will this person make at midnight on New Year's Eve?"
+    },
+    {
+      "id": "hg-07",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "How would this person like to celebrate their birthday?"
+    },
+    {
+      "id": "hg-08",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Does this person love surprises, or prefer to know everything in advance?"
+    },
+    {
+      "id": "hg-09",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which cake would this person pick for their birthday?"
+    },
+    {
+      "id": "hg-10",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "What does this person do on January 1st?"
+    },
+    {
+      "id": "hg-11",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Which New Year's resolution does this person make most often?"
+    },
+    {
+      "id": "ht-01",
+      "category": "htales",
+      "text": "Which childhood celebration do you remember most?"
+    },
+    {
+      "id": "ht-02",
+      "category": "htales",
+      "text": "What's the best present of your life so far?"
+    },
+    {
+      "id": "ht-03",
+      "category": "htales",
+      "text": "What's the strangest present of your life so far?"
+    },
+    {
+      "id": "ht-04",
+      "category": "htales",
+      "text": "Which holiday tradition means the most to you?"
+    },
+    {
+      "id": "ht-05",
+      "category": "htales",
+      "text": "What's the funniest thing that's happened to you at a party?"
+    },
+    {
+      "id": "ht-06",
+      "category": "htales",
+      "text": "Which festive dish do you cook best?"
+    },
+    {
+      "id": "ht-07",
+      "category": "htales",
+      "text": "What was your most unusual New Year's Eve?"
+    },
+    {
+      "id": "ht-08",
+      "category": "htales",
+      "text": "What do you enjoy most about getting ready for a celebration?"
+    },
+    {
+      "id": "ht-09",
+      "category": "htales",
+      "text": "Who gave you the best surprises in your childhood?"
+    },
+    {
+      "id": "ht-10",
+      "category": "htales",
+      "text": "Which holiday song do you know by heart?"
+    },
+    {
+      "id": "hy-01",
+      "category": "hwish",
+      "text": "What do you wish for yourself next year?"
+    },
+    {
+      "id": "hy-02",
+      "category": "hwish",
+      "text": "Which wish would you like to come true before the next celebration?"
+    },
+    {
+      "id": "hy-03",
+      "category": "hwish",
+      "text": "What new thing do you want to try next year?"
+    },
+    {
+      "id": "hy-04",
+      "category": "hwish",
+      "text": "Which holiday would you like to celebrate in another country, and where?"
+    },
+    {
+      "id": "hy-05",
+      "category": "hwish",
+      "text": "If you could invent your own holiday, what would it be like?"
+    },
+    {
+      "id": "hy-06",
+      "category": "hwish",
+      "text": "What impossible present do you dream of?"
+    },
+    {
+      "id": "hy-07",
+      "category": "hwish",
+      "text": "If you could invite anyone in the world to your next party, who would it be?"
+    },
+    {
+      "id": "hy-08",
+      "category": "hwish",
+      "text": "What new holiday tradition would you like to start?"
+    },
+    {
+      "id": "hy-09",
+      "category": "hwish",
+      "text": "What do you want to learn before your next birthday?"
+    },
+    {
+      "id": "hy-10",
+      "category": "hwish",
+      "text": "What would your perfect festive day look like, from morning to night?"
+    },
+    {
+      "id": "hx-01",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Give a short toast to everyone here."
+    },
+    {
+      "id": "hx-02",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Sing a verse of any holiday song."
+    },
+    {
+      "id": "hx-03",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Without words, show how you unwrap a present you don't like."
+    },
+    {
+      "id": "hx-04",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Wish every player something, in one word each."
+    },
+    {
+      "id": "hx-05",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Act out Santa Claus squeezing down the chimney with a sack of presents."
+    },
+    {
+      "id": "hx-06",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Wish everyone happy holidays as if you were reading the news."
+    },
+    {
+      "id": "hx-07",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Make up a four-line festive poem for this person."
+    },
+    {
+      "id": "hx-08",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Show how you dance at a party at 2 a.m."
+    },
+    {
+      "id": "hx-09",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Name five festive dishes in ten seconds."
+    },
+    {
+      "id": "hx-10",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Pay this person a compliment as if you were handing over a present."
+    }
+  ]
+}

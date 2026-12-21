@@ -86,7 +86,7 @@
     {
       "id": "ac-02",
       "category": "aconfess",
-      "text": "Ti è mai capitato di perdere la testa per un'amicizia?"
+      "text": "Ti è mai capitato di perdere la testa per una persona amica?"
     },
     {
       "id": "ac-03",
@@ -116,7 +116,7 @@
     {
       "id": "ac-08",
       "category": "aconfess",
-      "text": "Quale messaggio che hai mandato ti fa ancora venire i brividi dall'imbarazzo?"
+      "text": "Quale messaggio che hai mandato ti fa ancora venire i brividi d'imbarazzo?"
     },
     {
       "id": "ac-09",
@@ -166,7 +166,7 @@
     {
       "id": "ac-18",
       "category": "aconfess",
-      "text": "Qual è la bugia più grossa che hai sentito a un appuntamento?"
+      "text": "Qual è la bugia più grossa che tu abbia sentito a un appuntamento?"
     },
     {
       "id": "ac-19",
@@ -241,7 +241,7 @@
     {
       "id": "ad-05",
       "category": "adate",
-      "text": "Qual è il posto più strano per un appuntamento che riesci a immaginare?"
+      "text": "Qual è il posto più strano per un appuntamento che tu riesca a immaginare?"
     },
     {
       "id": "ad-06",
@@ -452,7 +452,7 @@
       "id": "af-15",
       "category": "aflirt",
       "type": "activity",
-      "text": "Inventa un messaggio di dichiarazione delle 2 di notte e leggilo ad alta voce."
+      "text": "Inventa un messaggio d'amore delle 2 di notte e leggilo ad alta voce."
     },
     {
       "id": "af-16",
@@ -871,7 +871,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "Che cosa trova più attraente negli altri questa persona?"
+      "text": "Quale gesto romantico commuoverebbe di più questa persona?"
     },
     {
       "id": "ag-24",
@@ -928,7 +928,7 @@
     {
       "id": "ae-03",
       "category": "adesire",
-      "text": "Qual è la notte più romantica che riesci a immaginare?"
+      "text": "Qual è la notte più romantica che tu riesca a immaginare?"
     },
     {
       "id": "ae-04",
@@ -973,7 +973,7 @@
     {
       "id": "ae-12",
       "category": "adesire",
-      "text": "Che cosa funziona di più con te: le parole o il tocco?"
+      "text": "Che cosa ti conquista di più: le parole o il tocco?"
     },
     {
       "id": "ae-13",
@@ -1023,7 +1023,7 @@
     {
       "id": "ae-22",
       "category": "adesire",
-      "text": "Che cosa vorresti provare in una relazione, ma non hai ancora il coraggio di fare?"
+      "text": "Che cosa vorresti provare in una relazione, ma non hai ancora il coraggio?"
     },
     {
       "id": "ae-23",
@@ -1064,7 +1064,7 @@
       "id": "ab-02",
       "category": "abold",
       "type": "activity",
-      "text": "Fai vedere sul palmo della mano com'era un bacio a sedici anni."
+      "text": "Fai vedere sul palmo della mano com'erano i tuoi baci a sedici anni."
     },
     {
       "id": "ab-03",
@@ -1108,7 +1108,7 @@
     {
       "id": "ab-10",
       "category": "abold",
-      "text": "Qual è la cosa più folle che ti hanno scritto su un'app di incontri?"
+      "text": "Qual è la cosa più folle che ti abbiano scritto su un'app di incontri?"
     },
     {
       "id": "ab-11",
@@ -1159,7 +1159,7 @@
       "id": "ab-19",
       "category": "abold",
       "type": "activity",
-      "text": "Fai vedere come dichiari il tuo amore quando la timidezza è enorme."
+      "text": "Fai vedere come dichiari il tuo amore quando la timidezza prende il sopravvento."
     },
     {
       "id": "ab-20",
@@ -1203,7 +1203,7 @@
     {
       "id": "ab-27",
       "category": "abold",
-      "text": "Racconta la storia più romantica che si è svolta sotto i tuoi occhi."
+      "text": "Racconta la storia più romantica che si sia svolta sotto i tuoi occhi."
     },
     {
       "id": "ab-28",

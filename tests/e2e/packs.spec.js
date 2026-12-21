@@ -93,3 +93,23 @@ test('«Для друзів»: 7 своїх категорій; гравців �
   await page.getByRole('button', { name: /Граємо!/ }).click();
   await expect(page.locator('.cat .title')).toHaveText(['Хто з нас?', 'Вгадай', 'Історії', 'Виклик', 'А що, якби…', 'Чесно', 'Сміх']);
 });
+
+test('«Свята» й «У дорозі»: свої категорії; у дорозі правила підказують, як грати, коли хтось за кермом', async ({ page }) => {
+  await fresh(page);
+  await setPlayers(page, ['Оля', 'Тарас', 'Мама']);
+  await pick(page, 'Свята').click();
+  await page.getByRole('button', { name: /Почати гру/ }).click();
+  await page.getByRole('button', { name: /Граємо!/ }).click();
+  for (const title of ['Хто з нас?', 'Вгадай', 'Святкові історії', 'Бажання', 'Святковий виклик']) await expect(category(page, title)).toBeVisible();
+  expect((await saved(page)).game.pack).toBe('holidays');
+
+  await page.getByRole('button', { name: 'Меню' }).click();
+  await page.getByRole('button', { name: /Завершити гру/ }).click();
+  await page.getByRole('button', { name: /Нова гра/ }).click();
+  await pick(page, 'У дорозі').click();
+  await page.getByRole('button', { name: /Почати гру/ }).click();
+  await expect(page.getByText(/Хто за кермом — тільки слухає/)).toBeVisible();
+  await page.getByRole('button', { name: /Граємо!/ }).click();
+  for (const title of ['Подорожі', 'Куди далі?', 'Дорожні ігри']) await expect(category(page, title)).toBeVisible();
+  expect((await saved(page)).game.pack).toBe('travel');
+});

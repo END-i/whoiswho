@@ -264,7 +264,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Que va choisir cette personne : devenir une minuscule fourmi ou une grande girafe ?"
+      "text": "Que va choisir cette personne : devenir une minuscule fourmi ou une girafe géante ?"
     },
     {
       "id": "gs-26",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Quelle couleur cette personne trouve-t-elle la plus jolie ?"
+      "text": "Quel temps cette personne préfère-t-elle ?"
     },
     {
       "id": "am-01",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Quel mot cette personne dit-elle le plus souvent ?"
+      "text": "À part son téléphone et ses clés, qu'est-ce que cette personne emporte toujours en sortant ?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Quelle est la couleur préférée de cette personne ?"
+      "text": "Quelle est l'odeur préférée de cette personne ?"
     },
     {
       "id": "am-28",
@@ -808,7 +808,7 @@
       "id": "rm-12",
       "category": "remember",
       "about": "any",
-      "text": "Souviens-toi du plus beau cadeau que cette personne t'a fait."
+      "text": "Souviens-toi du plus beau cadeau que cette personne t'ait fait."
     },
     {
       "id": "rm-13",
@@ -836,7 +836,7 @@
       "id": "rm-17",
       "category": "remember",
       "text": "Quelle histoire drôle de ton enfance la famille raconte-t-elle encore ?",
-      "tip": "Si l'enfant ne s'en souvient pas, aidez-le à s'en rappeler."
+      "tip": "Si la mémoire flanche, aidez à retrouver le souvenir."
     },
     {
       "id": "rm-18",
@@ -901,12 +901,12 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Souviens-toi d'une chose que cette personne t'a apprise."
+      "text": "Souviens-toi d'un moment difficile où cette personne a été là pour toi."
     },
     {
       "id": "rm-30",
       "category": "remember",
-      "text": "Quel est le plat le plus délicieux dont tu te souviens ? C'était où ?"
+      "text": "Quel est le plat le plus délicieux dont tu te souviennes ? C'était où ?"
     },
     {
       "id": "rm-31",
@@ -972,7 +972,7 @@
       "id": "kd-10",
       "category": "kind",
       "about": "any",
-      "text": "Pourquoi est-ce bien d'avoir cette personne à ses côtés ?"
+      "text": "Pourquoi est-ce bien d'avoir cette personne à tes côtés ?"
     },
     {
       "id": "kd-11",
@@ -1020,7 +1020,7 @@
       "id": "kd-18",
       "category": "kind",
       "about": "any",
-      "text": "Dans quoi cette personne est-elle vraiment douée ?"
+      "text": "En quoi cette personne est-elle vraiment douée ?"
     },
     {
       "id": "kd-19",
@@ -1062,7 +1062,7 @@
       "id": "kd-25",
       "category": "kind",
       "about": "any",
-      "text": "Cette personne reçoit de toi un vœu magique. Lequel ?"
+      "text": "Tu peux exaucer un vœu magique pour cette personne. Lequel ?"
     },
     {
       "id": "kd-26",
@@ -1126,7 +1126,7 @@
       "id": "op-05",
       "category": "open",
       "text": "De quoi as-tu peur, même si tu sais qu'il n'y a pas de raison ?",
-      "tip": "Vous pouvez parler d'une peur de ce genre que vous avez vous-même, pour aider l'enfant."
+      "tip": "Vous pouvez parler d'une peur de ce genre que vous avez vous-même, pour aider la personne qui répond."
     },
     {
       "id": "op-06",
@@ -1141,7 +1141,7 @@
     {
       "id": "op-08",
       "category": "open",
-      "text": "Quel conseil te donnerais-tu à toi-même il y a un an ?"
+      "text": "Quel conseil donnerais-tu à la personne que tu étais il y a un an ?"
     },
     {
       "id": "op-09",
@@ -1209,7 +1209,7 @@
     {
       "id": "op-21",
       "category": "open",
-      "text": "Qu'aimerais-tu changer chez toi, et quoi jamais ?"
+      "text": "Qu'aimerais-tu changer chez toi, et que ne changerais-tu jamais ?"
     },
     {
       "id": "op-22",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "Quand sens-tu le plus de courage en toi ?"
+      "text": "Où te sens-tu le plus à l'aise, et pourquoi ?"
     },
     {
       "id": "op-30",
@@ -1377,7 +1377,7 @@
     {
       "id": "if-22",
       "category": "ifwhat",
-      "text": "Si tu pouvais parler à l'enfant de cinq ans que tu étais, que dirais-tu ?"
+      "text": "Si tu pouvais parler à l'enfant de cinq ans que tu étais, que lui dirais-tu ?"
     },
     {
       "id": "if-23",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Si tu pouvais échanger ta place avec quelqu'un de la famille pour une journée, ce serait qui, et pourquoi ?"
+      "text": "Si tu pouvais revenir pour une journée à n'importe quelle année de ta vie, laquelle choisirais-tu, et pourquoi ?"
     },
     {
       "id": "sh-01",
@@ -1535,7 +1535,7 @@
       "id": "sh-17",
       "category": "show",
       "type": "activity",
-      "text": "Montre ta joie quand tu apprends que demain, c'est congé."
+      "text": "Montre ta joie quand tu apprends que demain, c'est jour de congé."
     },
     {
       "id": "sh-18",
@@ -1622,7 +1622,7 @@
       "id": "sh-31",
       "category": "show",
       "type": "activity",
-      "text": "Chante n'importe quelle chanson comme une star de l'opéra."
+      "text": "Chante n'importe quelle chanson comme une star d'opéra."
     },
     {
       "id": "fc-01",
@@ -1804,7 +1804,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "Combien y a-t-il de continents ?",
-      "answer": "En France, on en compte souvent cinq ou six, ailleurs sept : Afrique, Antarctique, Asie, Australie, Europe, Amérique du Nord et Amérique du Sud. Ça dépend de la façon de compter."
+      "answer": "Ça dépend de la façon de compter. En France, on en apprend souvent cinq ou six ; dans beaucoup de pays, sept : Afrique, Antarctique, Asie, Australie, Europe, Amérique du Nord et Amérique du Sud."
     },
     {
       "id": "fc-27",

@@ -412,7 +412,7 @@
     {
       "id": "cs-21",
       "category": "cstory",
-      "text": "Erinnere dich an einen Ort, an den du gern zurückkehren würdest, nur ihr zwei."
+      "text": "Erinnere dich an einen Ort, an den du gern mit deinem Schatz zurückkehren würdest."
     },
     {
       "id": "cs-22",
@@ -492,7 +492,7 @@
     {
       "id": "cd-03",
       "category": "cdreams",
-      "text": "Wenn ihr in jedem Land leben könntet, wohin würdet ihr ziehen?"
+      "text": "Wenn ihr in einem beliebigen Land leben könntet, wohin würdet ihr ziehen?"
     },
     {
       "id": "cd-04",
@@ -577,7 +577,7 @@
     {
       "id": "cd-20",
       "category": "cdreams",
-      "text": "Wenn ihr eine Woche Reise irgendwohin gewinnen würdet, wohin ginge es?"
+      "text": "Wenn ihr eine einwöchige Reise an einen beliebigen Ort gewinnen würdet, wohin ginge es?"
     },
     {
       "id": "cd-21",
@@ -642,7 +642,7 @@
     {
       "id": "cd-33",
       "category": "cdreams",
-      "text": "Wie sollen eure Freunde in vielen Jahren über euch erzählen?"
+      "text": "Was sollen eure Freunde in vielen Jahren über euch erzählen?"
     },
     {
       "id": "cd-34",
@@ -653,7 +653,7 @@
       "id": "cw-01",
       "category": "cwarm",
       "about": "any",
-      "text": "Sag deinem Schatz, wofür du heute dankbar bist."
+      "text": "Sag deinem Schatz, wofür du heute Danke sagen möchtest."
     },
     {
       "id": "cw-02",
@@ -671,7 +671,7 @@
       "id": "cw-04",
       "category": "cwarm",
       "about": "any",
-      "text": "Mach deinem Schatz ein Kompliment, das noch nie zu hören war."
+      "text": "Mach deinem Schatz ein Kompliment, das es so noch nie gab."
     },
     {
       "id": "cw-05",
@@ -713,7 +713,7 @@
       "id": "cw-11",
       "category": "cwarm",
       "about": "any",
-      "text": "Sag deinem Schatz, was diese Woche für dich getan wurde, das du nicht vergisst."
+      "text": "Sag deinem Schatz, welche liebe Geste aus dieser Woche dir im Kopf geblieben ist."
     },
     {
       "id": "cw-12",
@@ -749,7 +749,7 @@
       "id": "cw-17",
       "category": "cwarm",
       "about": "any",
-      "text": "Sag deinem Schatz, worin die größte Stärke liegt."
+      "text": "Sag deinem Schatz: „Deine größte Stärke ist …“"
     },
     {
       "id": "cw-18",
@@ -1109,7 +1109,7 @@
       "id": "cx-11",
       "category": "cdare",
       "type": "activity",
-      "text": "Schreibt euch gegenseitig einen kurzen Zettel und tauscht."
+      "text": "Schreibt euch gegenseitig einen kurzen Zettel und tauscht die Zettel aus."
     },
     {
       "id": "cx-12",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Zeig, wie eine Liebeserklärung mit siebzehn ausgesehen hätte."
+      "text": "Zeig, wie deine Liebeserklärung mit siebzehn ausgesehen hätte."
     },
     {
       "id": "cx-16",
@@ -1235,7 +1235,7 @@
       "id": "cx-32",
       "category": "cdare",
       "type": "activity",
-      "text": "Sag deinem Schatz in Gedichtform, was das Beste an deinem Schatz ist."
+      "text": "Sag deinem Schatz in Gedichtform: „Das Beste an dir ist …“"
     },
     {
       "id": "cx-33",

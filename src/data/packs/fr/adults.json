@@ -241,7 +241,7 @@
     {
       "id": "ad-05",
       "category": "adate",
-      "text": "Quel est le lieu le plus bizarre pour un rendez-vous que tu peux imaginer ?"
+      "text": "Quel est le lieu le plus bizarre pour un rendez-vous que tu puisses imaginer ?"
     },
     {
       "id": "ad-06",
@@ -482,7 +482,7 @@
       "id": "af-20",
       "category": "aflirt",
       "type": "activity",
-      "text": "Fais un compliment avec la voix d'une émission de radio de nuit."
+      "text": "Fais un compliment façon émission de radio de nuit."
     },
     {
       "id": "af-21",
@@ -500,7 +500,7 @@
       "id": "af-23",
       "category": "aflirt",
       "type": "activity",
-      "text": "Comment déclares-tu tes sentiments avec de la nourriture ? Montre-le !"
+      "text": "Déclare tes sentiments uniquement avec de la nourriture. Montre-le !"
     },
     {
       "id": "af-24",
@@ -525,7 +525,7 @@
       "id": "af-27",
       "category": "aflirt",
       "type": "activity",
-      "text": "Envoie le meilleur bisou volant de la soirée."
+      "text": "Envoie le meilleur baiser soufflé de la soirée."
     },
     {
       "id": "af-28",
@@ -871,7 +871,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "Qu'est-ce que cette personne trouve le plus attirant chez les autres ?"
+      "text": "Quel geste romantique toucherait le plus cette personne ?"
     },
     {
       "id": "ag-24",
@@ -918,7 +918,7 @@
     {
       "id": "ae-01",
       "category": "adesire",
-      "text": "Quel souhait romantique attend encore de se réaliser ?"
+      "text": "Lequel de tes souhaits romantiques attend encore de se réaliser ?"
     },
     {
       "id": "ae-02",
@@ -1064,7 +1064,7 @@
       "id": "ab-02",
       "category": "abold",
       "type": "activity",
-      "text": "Montre sur ta paume à quoi ressemblait un baiser à seize ans."
+      "text": "Montre sur ta paume comment tu embrassais à seize ans."
     },
     {
       "id": "ab-03",
@@ -1108,7 +1108,7 @@
     {
       "id": "ab-10",
       "category": "abold",
-      "text": "Quelle est la chose la plus folle qu'on t'a écrite sur une appli de rencontre ?"
+      "text": "Quelle est la chose la plus folle qu'on t'ait écrite sur une appli de rencontre ?"
     },
     {
       "id": "ab-11",
@@ -1143,7 +1143,7 @@
       "id": "ab-16",
       "category": "abold",
       "type": "activity",
-      "text": "Masse les épaules pendant 30 secondes de la personne de ton choix qui est d'accord."
+      "text": "Masse pendant 30 secondes les épaules d'une personne du groupe qui est d'accord."
     },
     {
       "id": "ab-17",
@@ -1153,7 +1153,7 @@
     {
       "id": "ab-18",
       "category": "abold",
-      "text": "Combien de rendez-vous te faut-il pour avoir le coup de foudre ?"
+      "text": "Combien de rendez-vous te faut-il pour que l'amour naisse ?"
     },
     {
       "id": "ab-19",
@@ -1203,7 +1203,7 @@
     {
       "id": "ab-27",
       "category": "abold",
-      "text": "Raconte l'histoire la plus romantique dont tu as été témoin."
+      "text": "Raconte l'histoire la plus romantique dont tu aies été témoin."
     },
     {
       "id": "ab-28",

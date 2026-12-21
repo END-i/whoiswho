@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "pack": {
+      "id": "holidays",
+      "emoji": "🎁",
+      "title": "Festas",
+      "description": "Ano-Novo, aniversários e outras festas",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Quem é quem: festas",
+    "rules": [
+      "Passem o celular de mão em mão e respondam às cartas."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "hwho",
+      "hguess",
+      "htales",
+      "hwish",
+      "hfun"
+    ]
+  },
+  "categories": [
+    {
+      "id": "hwho",
+      "emoji": "👆",
+      "title": "Quem de nós?",
+      "description": "No três, todo mundo aponta"
+    },
+    {
+      "id": "hguess",
+      "emoji": "🔮",
+      "title": "Adivinhe",
+      "description": "O que essa pessoa adora nas festas"
+    },
+    {
+      "id": "htales",
+      "emoji": "🕯️",
+      "title": "Histórias de festa",
+      "description": "As melhores festas e as mais engraçadas"
+    },
+    {
+      "id": "hwish",
+      "emoji": "✨",
+      "title": "Desejos",
+      "description": "Sonhos, planos e votos"
+    },
+    {
+      "id": "hfun",
+      "emoji": "🎁",
+      "title": "Desafio de festa",
+      "description": "Brindes, músicas e pequenas surpresas",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "hw-01",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós compra os presentes no último dia?"
+    },
+    {
+      "id": "hw-02",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós abre os presentes mais rápido?"
+    },
+    {
+      "id": "hw-03",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós enfeita melhor a árvore?"
+    },
+    {
+      "id": "hw-04",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós faria o brinde mais longo?"
+    },
+    {
+      "id": "hw-05",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós tem mais chance de dormir antes da meia-noite no Réveillon?"
+    },
+    {
+      "id": "hw-06",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós adivinha melhor o que tem dentro de uma caixa de presente?"
+    },
+    {
+      "id": "hw-07",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós comeria mais bolo numa festa?"
+    },
+    {
+      "id": "hw-08",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós canta mais alto nas festas?"
+    },
+    {
+      "id": "hw-09",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós demora mais para desmontar a árvore depois das festas?"
+    },
+    {
+      "id": "hw-10",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós embrulha melhor os presentes?"
+    },
+    {
+      "id": "hw-11",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós tem mais chance de organizar uma festa surpresa para alguém?"
+    },
+    {
+      "id": "hw-12",
+      "category": "hwho",
+      "type": "who",
+      "text": "Quem de nós começa a contar os dias para o Ano-Novo com meses de antecedência?"
+    },
+    {
+      "id": "hg-01",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "De qual data comemorativa essa pessoa mais gosta?"
+    },
+    {
+      "id": "hg-02",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual presente deixaria essa pessoa mais feliz?"
+    },
+    {
+      "id": "hg-03",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual prato de festa essa pessoa vai provar primeiro?"
+    },
+    {
+      "id": "hg-04",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que essa pessoa vai escolher: uma festa barulhenta ou uma noite tranquila com quem ama?"
+    },
+    {
+      "id": "hg-05",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual música ou filme de fim de ano essa pessoa coloca todo ano?"
+    },
+    {
+      "id": "hg-06",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Que desejo essa pessoa vai fazer à meia-noite no Réveillon?"
+    },
+    {
+      "id": "hg-07",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Como essa pessoa gostaria de comemorar o aniversário?"
+    },
+    {
+      "id": "hg-08",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Essa pessoa adora surpresas ou prefere saber de tudo antes?"
+    },
+    {
+      "id": "hg-09",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual bolo essa pessoa escolheria para o aniversário?"
+    },
+    {
+      "id": "hg-10",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "O que essa pessoa faz no dia 1º de janeiro?"
+    },
+    {
+      "id": "hg-11",
+      "category": "hguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Qual resolução de Ano-Novo essa pessoa faz com mais frequência?"
+    },
+    {
+      "id": "ht-01",
+      "category": "htales",
+      "text": "De qual festa da sua infância você mais se lembra?"
+    },
+    {
+      "id": "ht-02",
+      "category": "htales",
+      "text": "Qual foi o melhor presente da sua vida?"
+    },
+    {
+      "id": "ht-03",
+      "category": "htales",
+      "text": "Qual foi o presente mais estranho da sua vida?"
+    },
+    {
+      "id": "ht-04",
+      "category": "htales",
+      "text": "Qual tradição de festa é a mais especial para você?"
+    },
+    {
+      "id": "ht-05",
+      "category": "htales",
+      "text": "Qual foi a coisa mais engraçada que já aconteceu com você numa festa?"
+    },
+    {
+      "id": "ht-06",
+      "category": "htales",
+      "text": "Qual prato de festa você faz melhor?"
+    },
+    {
+      "id": "ht-07",
+      "category": "htales",
+      "text": "Como foi o seu Réveillon mais diferente?"
+    },
+    {
+      "id": "ht-08",
+      "category": "htales",
+      "text": "Do que você mais gosta nos preparativos de uma festa?"
+    },
+    {
+      "id": "ht-09",
+      "category": "htales",
+      "text": "Quem fazia as melhores surpresas para você na infância?"
+    },
+    {
+      "id": "ht-10",
+      "category": "htales",
+      "text": "Qual música de festa você sabe de cor?"
+    },
+    {
+      "id": "hy-01",
+      "category": "hwish",
+      "text": "O que você deseja para si no próximo ano?"
+    },
+    {
+      "id": "hy-02",
+      "category": "hwish",
+      "text": "Que desejo você quer ver realizado até a próxima festa?"
+    },
+    {
+      "id": "hy-03",
+      "category": "hwish",
+      "text": "O que de novo você quer experimentar no ano que vem?"
+    },
+    {
+      "id": "hy-04",
+      "category": "hwish",
+      "text": "Que festa você gostaria de comemorar em outro país, e onde?"
+    },
+    {
+      "id": "hy-05",
+      "category": "hwish",
+      "text": "Se você pudesse inventar uma festa só sua, como ela seria?"
+    },
+    {
+      "id": "hy-06",
+      "category": "hwish",
+      "text": "Com que presente impossível você sonha?"
+    },
+    {
+      "id": "hy-07",
+      "category": "hwish",
+      "text": "Se você pudesse convidar qualquer pessoa do mundo para a sua próxima festa, quem seria?"
+    },
+    {
+      "id": "hy-08",
+      "category": "hwish",
+      "text": "Que nova tradição de festa você gostaria de criar?"
+    },
+    {
+      "id": "hy-09",
+      "category": "hwish",
+      "text": "O que você quer aprender até o seu próximo aniversário?"
+    },
+    {
+      "id": "hy-10",
+      "category": "hwish",
+      "text": "Como seria o seu dia de festa ideal, da manhã até a noite?"
+    },
+    {
+      "id": "hx-01",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Faça um brinde curto a todo mundo que está aqui."
+    },
+    {
+      "id": "hx-02",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Cante um trecho de qualquer música de festa."
+    },
+    {
+      "id": "hx-03",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Mostre sem palavras como você abre um presente de que não gosta."
+    },
+    {
+      "id": "hx-04",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Deseje algo para cada participante, com uma palavra só."
+    },
+    {
+      "id": "hx-05",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Imite o Papai Noel descendo pela chaminé com um saco de presentes."
+    },
+    {
+      "id": "hx-06",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Deseje boas festas a todo mundo como se estivesse apresentando o jornal."
+    },
+    {
+      "id": "hx-07",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Invente um versinho de quatro linhas para homenagear essa pessoa."
+    },
+    {
+      "id": "hx-08",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Mostre como você dança numa festa às duas da manhã."
+    },
+    {
+      "id": "hx-09",
+      "category": "hfun",
+      "type": "activity",
+      "text": "Diga cinco pratos de festa em dez segundos."
+    },
+    {
+      "id": "hx-10",
+      "category": "hfun",
+      "type": "activity",
+      "about": "any",
+      "text": "Faça um elogio para essa pessoa como se estivesse entregando um presente."
+    }
+  ]
+}

@@ -24,7 +24,7 @@ export function isAboutOther(q) {
   return !(q.about === 'answerer' || q.about === q.answerer);
 }
 
-export const PACK_ORDER = ['family', 'couples', 'friends', 'adults'];
+export const PACK_ORDER = ['family', 'couples', 'friends', 'holidays', 'travel', 'adults'];
 export const MAX_PLAYERS = 8;
 
 /** Опис набору в meta.pack: id, назва, скільки гравців; kids — є фільтр «Лише діти»; adults — лише для 18+. */

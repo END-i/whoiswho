@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Which color does this person find the prettiest?"
+      "text": "What kind of weather does this person like best?"
     },
     {
       "id": "am-01",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "What word does this person say most often?"
+      "text": "Besides a phone and keys, what does this person always take when leaving home?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "What is this person's favorite color?"
+      "text": "What is this person's favorite smell?"
     },
     {
       "id": "am-28",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Remember something this person taught you."
+      "text": "Remember a time this person supported you when things were hard."
     },
     {
       "id": "rm-30",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "When do you feel the most courageous?"
+      "text": "Where do you feel coziest, and why?"
     },
     {
       "id": "op-30",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "If you could trade places with someone in the family for a day, who would it be, and why?"
+      "text": "If you could go back to any year of your life for one day, which would it be and why?"
     },
     {
       "id": "sh-01",

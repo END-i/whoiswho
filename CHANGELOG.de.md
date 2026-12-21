@@ -1,5 +1,11 @@
 # Was ist neu
 
+## 1.22.0 — 21.12.2026
+
+- Neue Fragenpakete: „Feste“ und „Unterwegs“. Eine Sprachausgabe gibt es dafür noch nicht.
+- Der Name unter dem App-Symbol steht in derselben Sprache wie das Spiel.
+- Fehler und Ungenauigkeiten in den Übersetzungen behoben.
+
 ## 1.21.0 — 21.12.2026
 
 - Das Spiel auf Italienisch: die Oberfläche, alle Fragen und die Regeln. Eine italienische Stimme gibt es noch nicht.

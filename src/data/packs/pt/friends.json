@@ -455,7 +455,7 @@
     {
       "id": "fs-01",
       "category": "fstory",
-      "text": "Lembre como conheceu uma das suas amizades mais próximas. Quem falou o quê primeiro?"
+      "text": "Lembre como você conheceu uma das suas amizades mais próximas. Quem puxou conversa primeiro?"
     },
     {
       "id": "fs-02",
@@ -475,7 +475,7 @@
     {
       "id": "fs-05",
       "category": "fstory",
-      "text": "Lembre uma vez em que alguém da turma salvou o dia."
+      "text": "Lembre uma vez em que alguém da turma salvou a sua pele."
     },
     {
       "id": "fs-06",
@@ -571,7 +571,7 @@
     {
       "id": "fs-24",
       "category": "fstory",
-      "text": "Que música você não consegue ouvir sem lembranças? Quais?"
+      "text": "Que música você não consegue ouvir sem que venham lembranças? Quais?"
     },
     {
       "id": "fs-25",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Fale com sotaque até a sua próxima vez."
+      "text": "Fale com um sotaque inventado até a sua próxima vez."
     },
     {
       "id": "fx-04",
@@ -704,7 +704,7 @@
       "id": "fx-16",
       "category": "fdare",
       "type": "activity",
-      "text": "Diga este trava-língua três vezes sem errar: “O rato roeu a roupa do rei de Roma.”"
+      "text": "Diga este trava-língua três vezes sem errar: “O sabiá não sabia que o sábio sabia que o sabiá não sabia assobiar.”"
     },
     {
       "id": "fx-17",
@@ -776,7 +776,7 @@
       "id": "fx-28",
       "category": "fdare",
       "type": "activity",
-      "text": "Anuncie a próxima vez como num ringue de boxe."
+      "text": "Anuncie a próxima rodada como se fosse uma luta de boxe."
     },
     {
       "id": "fx-29",
@@ -788,7 +788,7 @@
       "id": "fx-30",
       "category": "fdare",
       "type": "activity",
-      "text": "Mostre a sua reação à notícia de que amanhã não precisa trabalhar."
+      "text": "Mostre a sua reação à notícia de que amanhã você não precisa trabalhar."
     },
     {
       "id": "fi-01",
@@ -828,7 +828,7 @@
     {
       "id": "fi-08",
       "category": "fifwhat",
-      "text": "Se amanhã o trabalho fosse cancelado para todo mundo, o que você faria?"
+      "text": "Se amanhã ninguém no mundo precisasse trabalhar, o que você faria?"
     },
     {
       "id": "fi-09",
@@ -1063,7 +1063,7 @@
     {
       "id": "fh-27",
       "category": "fhonest",
-      "text": "Que conselho você daria para si aos quinze anos?"
+      "text": "Que conselho você daria para o seu eu de quinze anos?"
     },
     {
       "id": "fh-28",
@@ -1101,7 +1101,7 @@
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "Qual é a palavra mais engraçada que você conhece e adora?"
+      "text": "Que palavra você acha a mais engraçada do mundo?"
     },
     {
       "id": "fl-07",

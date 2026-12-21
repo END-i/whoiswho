@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "pack": {
+      "id": "travel",
+      "emoji": "🚗",
+      "title": "У дорозі",
+      "description": "Для поїздок: щоб дорога минала швидше",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Хто є хто: у дорозі",
+    "rules": [
+      "Передавайте телефон по черзі. Хто за кермом — тільки слухає й відповідає вголос, а картку читає хтось інший."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "twho",
+      "tguess",
+      "ttrips",
+      "tdream",
+      "tgame"
+    ]
+  },
+  "categories": [
+    { "id": "twho", "emoji": "👆", "title": "Хто з нас?", "description": "На рахунок «три» всі показують пальцем" },
+    { "id": "tguess", "emoji": "🔮", "title": "Вгадай", "description": "Як подорожує ця людина" },
+    { "id": "ttrips", "emoji": "🧳", "title": "Подорожі", "description": "Пригоди в дорозі й на відпочинку" },
+    { "id": "tdream", "emoji": "🗺️", "title": "Куди далі?", "description": "Мрії про подорожі" },
+    { "id": "tgame", "emoji": "🚗", "title": "Дорожні ігри", "description": "Завдання, щоб час летів швидше", "brave": true }
+  ],
+  "questions": [
+    { "id": "tw-01", "category": "twho", "type": "who", "text": "Хто з нас найімовірніше забуде паспорт удома?" },
+    { "id": "tw-02", "category": "twho", "type": "who", "text": "Хто з нас бере найбільшу валізу?" },
+    { "id": "tw-03", "category": "twho", "type": "who", "text": "Хто з нас першим спитає: «Ми вже приїхали?»" },
+    { "id": "tw-04", "category": "twho", "type": "who", "text": "Хто з нас найкраще орієнтується без навігатора?" },
+    { "id": "tw-05", "category": "twho", "type": "who", "text": "Хто з нас найшвидше засинає в дорозі?" },
+    { "id": "tw-06", "category": "twho", "type": "who", "text": "Хто з нас робить найбільше фото в подорожі?" },
+    { "id": "tw-07", "category": "twho", "type": "who", "text": "Хто з нас найімовірніше заблукає в незнайомому місті?" },
+    { "id": "tw-08", "category": "twho", "type": "who", "text": "Хто з нас найсміливіше куштує місцеву їжу?" },
+    { "id": "tw-09", "category": "twho", "type": "who", "text": "Хто з нас пакує речі в останню хвилину?" },
+    { "id": "tw-10", "category": "twho", "type": "who", "text": "Хто з нас найімовірніше вирушить у навколосвітню подорож?" },
+    { "id": "tg-01", "category": "tguess", "type": "guess", "about": "any", "text": "Що обере ця людина: море чи гори?" },
+    { "id": "tg-02", "category": "tguess", "type": "guess", "about": "any", "text": "Що ця людина неодмінно візьме в дорогу?" },
+    { "id": "tg-03", "category": "tguess", "type": "guess", "about": "any", "text": "У яку країну ця людина поїхала б просто зараз?" },
+    { "id": "tg-04", "category": "tguess", "type": "guess", "about": "any", "text": "Що обере ця людина: потяг, літак чи машину?" },
+    { "id": "tg-05", "category": "tguess", "type": "guess", "about": "any", "text": "Яку музику ця людина ввімкне в дорозі?" },
+    { "id": "tg-06", "category": "tguess", "type": "guess", "about": "any", "text": "Який перекус ця людина візьме в дорогу?" },
+    { "id": "tg-07", "category": "tguess", "type": "guess", "about": "any", "text": "Що ця людина привезе з подорожі на згадку?" },
+    { "id": "tg-08", "category": "tguess", "type": "guess", "about": "any", "text": "Що обере ця людина: розписаний план чи подорож навмання?" },
+    { "id": "tg-09", "category": "tguess", "type": "guess", "about": "any", "text": "Що найбільше дратує цю людину в дорозі?" },
+    { "id": "tg-10", "category": "tguess", "type": "guess", "about": "any", "text": "Що візьме ця людина на вихідні: рюкзак чи валізу?" },
+    { "id": "tt-01", "category": "ttrips", "text": "Яка подорож тобі запам'яталася найбільше?" },
+    { "id": "tt-02", "category": "ttrips", "text": "Яке місце тебе найбільше здивувало?" },
+    { "id": "tt-03", "category": "ttrips", "text": "Що найкумедніше траплялося з тобою в дорозі?" },
+    { "id": "tt-04", "category": "ttrips", "text": "Яку найсмачнішу страву тобі доводилося куштувати в поїздці?" },
+    { "id": "tt-05", "category": "ttrips", "text": "Що тобі найбільше подобається в дорозі, а що — найменше?" },
+    { "id": "tt-06", "category": "ttrips", "text": "Яке місце ти радиш побачити кожному?" },
+    { "id": "tt-07", "category": "ttrips", "text": "Яку річ ти постійно забуваєш узяти в дорогу?" },
+    { "id": "tt-08", "category": "ttrips", "text": "Де краще прокидатися: у наметі чи в готелі — і чому?" },
+    { "id": "tt-09", "category": "ttrips", "text": "Яка найдовша дорога була у твоєму житті?" },
+    { "id": "tt-10", "category": "ttrips", "text": "Який сувенір у тебе найулюбленіший і звідки він?" },
+    { "id": "td-01", "category": "tdream", "text": "Куди тобі найбільше хочеться поїхати — і чому саме туди?" },
+    { "id": "td-02", "category": "tdream", "text": "Якби можна було миттєво перенестися будь-куди, яке місце ти обереш?" },
+    { "id": "td-03", "category": "tdream", "text": "Яку подорож тобі хочеться здійснити хоч раз у житті?" },
+    { "id": "td-04", "category": "tdream", "text": "З ким із відомих людей тобі хотілося б помандрувати?" },
+    { "id": "td-05", "category": "tdream", "text": "Що тобі хочеться побачити на власні очі: полярне сяйво, вулкан чи кита?" },
+    { "id": "td-06", "category": "tdream", "text": "Чим тобі хочеться помандрувати хоч раз: повітряною кулею, підводним човном чи ще чимось?" },
+    { "id": "td-07", "category": "tdream", "text": "Якби можна було прожити рік в іншій країні, яку ти обереш?" },
+    { "id": "td-08", "category": "tdream", "text": "Яку мову тобі хочеться вивчити для подорожей?" },
+    { "id": "td-09", "category": "tdream", "text": "Куди варто поїхати всім разом наступного разу?" },
+    { "id": "td-10", "category": "tdream", "text": "Яка вона, твоя ідеальна відпустка?" },
+    { "id": "tx-01", "category": "tgame", "type": "activity", "text": "Назви п'ять міст на одну літеру за десять секунд." },
+    { "id": "tx-02", "category": "tgame", "type": "activity", "text": "Знайди поглядом три червоні речі навколо й назви їх." },
+    { "id": "tx-03", "category": "tgame", "type": "activity", "text": "Покажи без слів тварину, яку можна зустріти в дорозі." },
+    { "id": "tx-04", "category": "tgame", "type": "activity", "text": "Вигадай назву для цієї подорожі, ніби це фільм." },
+    { "id": "tx-05", "category": "tgame", "type": "activity", "text": "Розкажи про місце, куди ми їдемо, як на екскурсії." },
+    { "id": "tx-06", "category": "tgame", "type": "activity", "text": "Заспівай куплет пісні, яка пасує до дороги." },
+    { "id": "tx-07", "category": "tgame", "type": "activity", "text": "Вигадай історію з трьох речень про будь-кого, кого зараз видно поруч." },
+    { "id": "tx-08", "category": "tgame", "type": "activity", "text": "Назви країну на кожну літеру свого імені." },
+    { "id": "tx-09", "category": "tgame", "type": "activity", "text": "Покажи, як ти пакуєш валізу, коли запізнюєшся." },
+    { "id": "tx-10", "category": "tgame", "type": "activity", "text": "Вигадай девіз для мандрівників із трьох слів." }
+  ]
+}

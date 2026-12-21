@@ -170,7 +170,7 @@
     { "id": "ag-20", "category": "aguess", "type": "guess", "about": "any", "text": "Яке слово найкраще описує цю людину в стосунках?" },
     { "id": "ag-21", "category": "aguess", "type": "guess", "about": "any", "text": "Чи погодиться ця людина на побачення наосліп?" },
     { "id": "ag-22", "category": "aguess", "type": "guess", "about": "any", "text": "Який фільм про кохання ця людина передивляється?" },
-    { "id": "ag-23", "category": "aguess", "type": "guess", "about": "any", "text": "Що ця людина вважає найпривабливішим в інших?" },
+    { "id": "ag-23", "category": "aguess", "type": "guess", "about": "any", "text": "Який романтичний жест найбільше зворушить цю людину?" },
     { "id": "ag-24", "category": "aguess", "type": "guess", "about": "any", "text": "Хто має робити перший крок, на думку цієї людини?" },
     { "id": "ag-25", "category": "aguess", "type": "guess", "about": "any", "text": "Що зробить ця людина на першому побаченні, щоб справити враження?" },
     { "id": "ag-26", "category": "aguess", "type": "guess", "about": "any", "text": "Що ця людина цінує в стосунках понад усе?" },

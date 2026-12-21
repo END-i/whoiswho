@@ -352,7 +352,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "¿A qué persona famosa le gustaría conocer a esta persona?"
+      "text": "¿Qué celebridad querría conocer esta persona?"
     },
     {
       "id": "fg-16",
@@ -408,7 +408,7 @@
       "category": "fguess",
       "type": "guess",
       "about": "any",
-      "text": "¿En qué se gastaría esta persona un millón lo primero?"
+      "text": "Si esta persona ganara un millón, ¿en qué se lo gastaría primero?"
     },
     {
       "id": "fg-24",
@@ -455,7 +455,7 @@
     {
       "id": "fs-01",
       "category": "fstory",
-      "text": "Recuerda cómo conociste a una de tus amistades más cercanas. ¿Quién dijo qué primero?"
+      "text": "Recuerda cómo conociste a una de tus amistades más cercanas. ¿Quién habló primero?"
     },
     {
       "id": "fs-02",
@@ -612,7 +612,7 @@
       "id": "fx-01",
       "category": "fdare",
       "type": "activity",
-      "text": "Dile un cumplido a cada jugador en 30 segundos."
+      "text": "Dile un cumplido a cada persona del grupo en 30 segundos."
     },
     {
       "id": "fx-02",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Habla con acento hasta tu próximo turno."
+      "text": "Habla con un acento inventado hasta tu próximo turno."
     },
     {
       "id": "fx-04",
@@ -734,7 +734,7 @@
       "id": "fx-21",
       "category": "fdare",
       "type": "activity",
-      "text": "Haz reír a cualquier jugador en 30 segundos, sin cosquillas."
+      "text": "Haz reír a cualquier persona del grupo en 30 segundos, sin cosquillas."
     },
     {
       "id": "fx-22",
@@ -968,7 +968,7 @@
     {
       "id": "fh-08",
       "category": "fhonest",
-      "text": "¿Con qué sueñas más a menudo antes de dormirte?"
+      "text": "¿Con qué fantaseas antes de dormirte?"
     },
     {
       "id": "fh-09",
@@ -1048,7 +1048,7 @@
     {
       "id": "fh-24",
       "category": "fhonest",
-      "text": "¿Qué te carga más de energía?"
+      "text": "¿Qué te carga las pilas más que nada?"
     },
     {
       "id": "fh-25",
@@ -1063,7 +1063,7 @@
     {
       "id": "fh-27",
       "category": "fhonest",
-      "text": "¿Qué consejo te darías a los quince años?"
+      "text": "¿Qué consejo le darías a tu yo de quince años?"
     },
     {
       "id": "fh-28",
@@ -1101,7 +1101,7 @@
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "¿Cuál es la palabra más graciosa que conoces y te encanta?"
+      "text": "¿Qué palabra te parece la más graciosa del mundo?"
     },
     {
       "id": "fl-07",
@@ -1141,7 +1141,7 @@
       "id": "fl-13",
       "category": "flaugh",
       "type": "activity",
-      "text": "Da el pronóstico del tiempo de mañana como un actor muy dramático."
+      "text": "Da el pronóstico del tiempo de mañana con todo el dramatismo de una telenovela."
     },
     {
       "id": "fl-14",

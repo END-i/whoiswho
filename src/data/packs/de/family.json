@@ -138,7 +138,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Wann würde diese Person ins Bett gehen, wenn niemand daran erinnert?"
+      "text": "Wann würde diese Person ins Bett gehen, wenn niemand sie daran erinnern würde?"
     },
     {
       "id": "gs-08",
@@ -236,7 +236,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Rate mal: Kann diese Person pfeifen? Dann soll sie es versuchen, und wir sehen es."
+      "text": "Rate mal: Kann diese Person pfeifen? Danach soll sie es vormachen, dann wissen wir es."
     },
     {
       "id": "gs-22",
@@ -257,14 +257,14 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Rate mal: Kommt diese Person mit der Zunge an die Nase? Dann soll sie es versuchen, und wir sehen es."
+      "text": "Rate mal: Kommt diese Person mit der Zunge an die Nase? Danach soll sie es vormachen, dann wissen wir es."
     },
     {
       "id": "gs-25",
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Was wählt diese Person: eine winzige Ameise oder eine große Giraffe werden?"
+      "text": "Was wäre diese Person lieber: eine winzige Ameise oder eine riesige Giraffe?"
     },
     {
       "id": "gs-26",
@@ -306,7 +306,7 @@
       "category": "guess",
       "type": "guess",
       "about": "any",
-      "text": "Welche Farbe findet diese Person am schönsten?"
+      "text": "Welches Wetter mag diese Person am liebsten?"
     },
     {
       "id": "am-01",
@@ -410,7 +410,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Was würde diese Person niemals hergeben, nicht einmal an den besten Menschen der Welt?"
+      "text": "Was würde diese Person niemals hergeben, nicht einmal ihrem liebsten Menschen?"
     },
     {
       "id": "am-14",
@@ -514,7 +514,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Welches Wort sagt diese Person am häufigsten?"
+      "text": "Was nimmt diese Person außer Handy und Schlüssel immer mit, wenn sie das Haus verlässt?"
     },
     {
       "id": "am-27",
@@ -522,7 +522,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Was ist die Lieblingsfarbe dieser Person?"
+      "text": "Welchen Duft mag diese Person am liebsten?"
     },
     {
       "id": "am-28",
@@ -546,7 +546,7 @@
       "type": "guess",
       "answerer": "any",
       "about": "self",
-      "text": "Welches Tier würde diese Person als Begleitung wählen?"
+      "text": "Welches Tier wäre für diese Person der ideale Begleiter?"
     },
     {
       "id": "am-31",
@@ -578,7 +578,7 @@
       "id": "wh-04",
       "category": "who",
       "type": "who",
-      "text": "Wer von uns isst als Erstes das letzte Bonbon?"
+      "text": "Wer von uns schnappt sich das letzte Bonbon?"
     },
     {
       "id": "wh-05",
@@ -668,7 +668,7 @@
       "id": "wh-19",
       "category": "who",
       "type": "who",
-      "text": "Wer von uns kann sich nach einem Streit am besten versöhnen?"
+      "text": "Wer von uns kann einen Streit am besten schlichten?"
     },
     {
       "id": "wh-20",
@@ -836,7 +836,7 @@
       "id": "rm-17",
       "category": "remember",
       "text": "Welche lustige Geschichte aus deiner Kindheit erzählt die Familie bis heute?",
-      "tip": "Wenn das Kind sich nicht erinnert, helft ihm beim Erinnern."
+      "tip": "Wenn die Erinnerung fehlt, helft gemeinsam nach."
     },
     {
       "id": "rm-18",
@@ -901,7 +901,7 @@
       "id": "rm-29",
       "category": "remember",
       "about": "any",
-      "text": "Erinnere dich an etwas, das diese Person dir beigebracht hat."
+      "text": "Erinnere dich, wie diese Person dir in einer schweren Zeit beigestanden hat."
     },
     {
       "id": "rm-30",
@@ -1008,7 +1008,7 @@
       "id": "kd-16",
       "category": "kind",
       "about": "any",
-      "text": "Was macht diese Person, das dir gute Laune bringt?"
+      "text": "Womit hebt diese Person deine Laune?"
     },
     {
       "id": "kd-17",
@@ -1044,7 +1044,7 @@
       "id": "kd-22",
       "category": "kind",
       "about": "any",
-      "text": "Inwiefern ist diese Person wie Sonnenschein?"
+      "text": "Inwiefern ist diese Person wie ein Sonnenschein?"
     },
     {
       "id": "kd-23",
@@ -1062,7 +1062,7 @@
       "id": "kd-25",
       "category": "kind",
       "about": "any",
-      "text": "Diese Person bekommt von dir einen Zauberwunsch. Welchen?"
+      "text": "Du darfst dieser Person einen Zauberwunsch erfüllen. Welchen?"
     },
     {
       "id": "kd-26",
@@ -1126,7 +1126,7 @@
       "id": "op-05",
       "category": "open",
       "text": "Wovor hast du Angst, obwohl du weißt, dass es keinen Grund gibt?",
-      "tip": "Erzählt ruhig von so einer eigenen Angst, dann fällt es dem Kind leichter."
+      "tip": "Erzählt ruhig von so einer eigenen Angst, dann fällt die Antwort leichter."
     },
     {
       "id": "op-06",
@@ -1141,7 +1141,7 @@
     {
       "id": "op-08",
       "category": "open",
-      "text": "Welchen Rat würdest du dir selbst vor einem Jahr geben?"
+      "text": "Welchen Rat würdest du deinem Ich von vor einem Jahr geben?"
     },
     {
       "id": "op-09",
@@ -1240,7 +1240,7 @@
     {
       "id": "op-27",
       "category": "open",
-      "text": "Von welchem Traum träumst du schon lange?"
+      "text": "Welchen Traum hast du schon lange?"
     },
     {
       "id": "op-28",
@@ -1250,7 +1250,7 @@
     {
       "id": "op-29",
       "category": "open",
-      "text": "Wann fühlst du dich am tapfersten?"
+      "text": "Wo fühlst du dich am wohlsten und warum?"
     },
     {
       "id": "op-30",
@@ -1377,7 +1377,7 @@
     {
       "id": "if-22",
       "category": "ifwhat",
-      "text": "Wenn du mit dir selbst mit fünf Jahren sprechen könntest, was würdest du sagen?"
+      "text": "Wenn du mit deinem fünfjährigen Ich sprechen könntest, was würdest du sagen?"
     },
     {
       "id": "if-23",
@@ -1428,7 +1428,7 @@
     {
       "id": "if-32",
       "category": "ifwhat",
-      "text": "Wenn du für einen Tag mit jemandem aus der Familie tauschen könntest, mit wem, und warum?"
+      "text": "Wenn du für einen Tag in ein beliebiges Jahr deines Lebens zurückkönntest, welches wäre es und warum?"
     },
     {
       "id": "sh-01",
@@ -1720,7 +1720,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "Wie viele Knochen hat ein erwachsener Mensch?",
-      "answer": "206. Ein Baby hat etwa 300: Beim Wachsen wachsen manche Knochen zusammen."
+      "answer": "206. Ein Baby hat etwa 300: Mit dem Wachstum verschmelzen manche Knochen miteinander."
     },
     {
       "id": "fc-15",
@@ -1734,7 +1734,7 @@
       "category": "facts",
       "type": "quiz",
       "text": "Was speichert ein Kamel in seinem Höcker?",
-      "answer": "Kein Wasser, sondern Fett: einen Vorrat für eine lange Reise. Trinken kann ein Kamel über 100 Liter Wasser in wenigen Minuten."
+      "answer": "Kein Wasser, sondern Fett: einen Vorrat für eine lange Reise. Und ein Kamel kann in wenigen Minuten über 100 Liter Wasser trinken."
     },
     {
       "id": "fc-17",

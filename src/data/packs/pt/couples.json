@@ -258,7 +258,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "Adivinhe: a show de quem a sua cara-metade iria agora mesmo?"
+      "text": "Adivinhe: ao show de quem a sua cara-metade iria agora mesmo?"
     },
     {
       "id": "cg-28",
@@ -293,7 +293,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "O que é mais difícil de perdoar para a sua cara-metade?"
+      "text": "O que a sua cara-metade tem mais dificuldade de perdoar?"
     },
     {
       "id": "cg-33",
@@ -412,7 +412,7 @@
     {
       "id": "cs-21",
       "category": "cstory",
-      "text": "Lembre de um lugar para onde você adoraria voltar, só vocês."
+      "text": "Lembre de um lugar para onde você adoraria voltar com a sua cara-metade."
     },
     {
       "id": "cs-22",
@@ -447,7 +447,7 @@
     {
       "id": "cs-28",
       "category": "cstory",
-      "text": "Que clima, cheiro ou música faz você pensar na hora no casal?"
+      "text": "Que clima, cheiro ou música faz você pensar na hora na relação de vocês?"
     },
     {
       "id": "cs-29",
@@ -647,13 +647,13 @@
     {
       "id": "cd-34",
       "category": "cdreams",
-      "text": "Que qualidade sua você gostaria de passar para filhos?"
+      "text": "Que qualidade sua você gostaria de passar para os filhos?"
     },
     {
       "id": "cw-01",
       "category": "cwarm",
       "about": "any",
-      "text": "Diga para a sua cara-metade pelo que você agradece hoje."
+      "text": "Diga para a sua cara-metade pelo que você quer agradecer hoje."
     },
     {
       "id": "cw-02",
@@ -713,7 +713,7 @@
       "id": "cw-11",
       "category": "cwarm",
       "about": "any",
-      "text": "Conte para a sua cara-metade o que ela fez por você esta semana e você não esquece."
+      "text": "Conte para a sua cara-metade o que ela fez por você esta semana e que você não esquece."
     },
     {
       "id": "cw-12",
@@ -749,7 +749,7 @@
       "id": "cw-17",
       "category": "cwarm",
       "about": "any",
-      "text": "Diga para a sua cara-metade onde está a maior força dela."
+      "text": "Diga para a sua cara-metade qual é a maior força dela."
     },
     {
       "id": "cw-18",
@@ -785,7 +785,7 @@
       "id": "cw-23",
       "category": "cwarm",
       "about": "any",
-      "text": "Diga para a sua cara-metade qual momento com ela foi o mais feliz para você."
+      "text": "Diga para a sua cara-metade qual momento a dois foi o mais feliz para você."
     },
     {
       "id": "cw-24",
@@ -857,7 +857,7 @@
       "id": "ch-02",
       "category": "cwho",
       "type": "who",
-      "text": "Quem de nós dá “boa noite” primeiro?"
+      "text": "Quem de nós manda “boa noite” primeiro?"
     },
     {
       "id": "ch-03",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Mostre como seria uma declaração de amor aos dezessete anos."
+      "text": "Mostre como seria a sua declaração de amor aos dezessete anos."
     },
     {
       "id": "cx-16",

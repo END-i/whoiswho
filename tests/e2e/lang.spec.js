@@ -21,6 +21,23 @@ test('мова: за замовчуванням українська; «Русс
   await expect(page.getByRole('button', { name: /Почати гру/ })).toBeVisible();
 });
 
+test('назва під іконкою — мовою гри: маніфест і назва для iPhone змінюються разом з мовою', async ({ page, request }) => {
+  await fresh(page);
+  const manifest = page.locator('link[rel="manifest"]');
+  const appleTitle = page.locator('meta[name="apple-mobile-web-app-title"]');
+  await expect(manifest).toHaveAttribute('href', '/manifest-uk.webmanifest');
+  await expect(appleTitle).toHaveAttribute('content', 'Хто є хто');
+  await openSettings(page);
+  await lang(page, 'Polski').click();
+  await expect(manifest).toHaveAttribute('href', '/manifest-pl.webmanifest');
+  await expect(appleTitle).toHaveAttribute('content', 'Kto jest kim');
+  const m = await (await request.get('/manifest-pl.webmanifest')).json();
+  expect(m).toMatchObject({ short_name: 'Kto jest kim', lang: 'pl', id: '/', display: 'standalone' });
+  // після перезавантаження — та сама мова, той самий маніфест
+  await page.reload();
+  await expect(manifest).toHaveAttribute('href', '/manifest-pl.webmanifest');
+});
+
 test('мова змінюється й посеред гри: меню й підписи — російською', async ({ page }) => {
   await fresh(page);
   await openSettings(page);

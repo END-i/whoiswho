@@ -60,7 +60,7 @@
       "id": "cwho",
       "emoji": "👆",
       "title": "¿Quién de la pareja?",
-      "description": "A la de tres, cada quien señala a quien cree"
+      "description": "A la de tres, cada quien señala a quien crea"
     },
     {
       "id": "cdare",
@@ -293,7 +293,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "¿Qué es lo que más le cuesta perdonar a tu pareja?"
+      "text": "¿Qué es lo que a tu pareja más le cuesta perdonar?"
     },
     {
       "id": "cg-33",
@@ -707,7 +707,7 @@
       "id": "cw-10",
       "category": "cwarm",
       "about": "any",
-      "text": "¿Cuándo está tu pareja más guapa, en tu opinión?"
+      "text": "¿En qué momentos te parece que tu pareja luce mejor que nunca?"
     },
     {
       "id": "cw-11",
@@ -1109,7 +1109,7 @@
       "id": "cx-11",
       "category": "cdare",
       "type": "activity",
-      "text": "Escríbanse una nota corta y cámbienla."
+      "text": "Escríbanse una nota corta e intercámbienla."
     },
     {
       "id": "cx-12",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Muestra cómo habría sido una declaración de amor a los diecisiete años."
+      "text": "Muestra cómo te habrías declarado a los diecisiete años."
     },
     {
       "id": "cx-16",
@@ -1217,7 +1217,7 @@
       "id": "cx-29",
       "category": "cdare",
       "type": "activity",
-      "text": "Representa con mímica su historia compartida más graciosa, y tu pareja adivina."
+      "text": "Representa con mímica su historia compartida más graciosa y tu pareja adivina."
     },
     {
       "id": "cx-30",
@@ -1235,7 +1235,7 @@
       "id": "cx-32",
       "category": "cdare",
       "type": "activity",
-      "text": "Dile a tu pareja qué es lo mejor de ella, pero en verso."
+      "text": "Dile a tu pareja, en verso, qué es lo mejor de su forma de ser."
     },
     {
       "id": "cx-33",

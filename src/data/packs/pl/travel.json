@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "pack": {
+      "id": "travel",
+      "emoji": "🚗",
+      "title": "W drodze",
+      "description": "Na wyjazdy: droga szybciej mija",
+      "minPlayers": 2,
+      "maxPlayers": 8
+    },
+    "title": "Kto jest kim: w drodze",
+    "rules": [
+      "Podawajcie sobie telefon po kolei. Kto prowadzi, tylko słucha i odpowiada na głos, a kartę czyta ktoś inny."
+    ],
+    "fieldDefaults": {
+      "type": "open",
+      "audience": "all",
+      "answerer": "self",
+      "about": "answerer"
+    },
+    "scoringCategories": [
+      "twho",
+      "tguess",
+      "ttrips",
+      "tdream",
+      "tgame"
+    ]
+  },
+  "categories": [
+    {
+      "id": "twho",
+      "emoji": "👆",
+      "title": "Kto z nas?",
+      "description": "Na trzy wszyscy pokazują palcem"
+    },
+    {
+      "id": "tguess",
+      "emoji": "🔮",
+      "title": "Zgadnij",
+      "description": "Jak podróżuje ta osoba"
+    },
+    {
+      "id": "ttrips",
+      "emoji": "🧳",
+      "title": "Podróże",
+      "description": "Przygody w drodze i na wakacjach"
+    },
+    {
+      "id": "tdream",
+      "emoji": "🗺️",
+      "title": "Dokąd dalej?",
+      "description": "Podróżnicze marzenia"
+    },
+    {
+      "id": "tgame",
+      "emoji": "🚗",
+      "title": "Gry w podróży",
+      "description": "Zadania, żeby czas szybciej leciał",
+      "brave": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "tw-01",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najpewniej zostawi paszport w domu?"
+    },
+    {
+      "id": "tw-02",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas zabiera największą walizkę?"
+    },
+    {
+      "id": "tw-03",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najszybciej zapyta: „Daleko jeszcze?”"
+    },
+    {
+      "id": "tw-04",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najlepiej radzi sobie bez nawigacji?"
+    },
+    {
+      "id": "tw-05",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najszybciej zasypia w podróży?"
+    },
+    {
+      "id": "tw-06",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas robi najwięcej zdjęć w podróży?"
+    },
+    {
+      "id": "tw-07",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najpewniej zgubi się w obcym mieście?"
+    },
+    {
+      "id": "tw-08",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najodważniej próbuje lokalnego jedzenia?"
+    },
+    {
+      "id": "tw-09",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas pakuje się w ostatniej chwili?"
+    },
+    {
+      "id": "tw-10",
+      "category": "twho",
+      "type": "who",
+      "text": "Kto z nas najpewniej wyruszy w podróż dookoła świata?"
+    },
+    {
+      "id": "tg-01",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybierze ta osoba: morze czy góry?"
+    },
+    {
+      "id": "tg-02",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co ta osoba na pewno zabierze w podróż?"
+    },
+    {
+      "id": "tg-03",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Do jakiego kraju ta osoba pojechałaby od razu?"
+    },
+    {
+      "id": "tg-04",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybierze ta osoba: pociąg, samolot czy samochód?"
+    },
+    {
+      "id": "tg-05",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką muzykę ta osoba włączy w drodze?"
+    },
+    {
+      "id": "tg-06",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Jaką przekąskę ta osoba weźmie na drogę?"
+    },
+    {
+      "id": "tg-07",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co ta osoba przywiezie z podróży na pamiątkę?"
+    },
+    {
+      "id": "tg-08",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co wybierze ta osoba: dokładny plan czy podróż w ciemno?"
+    },
+    {
+      "id": "tg-09",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co najbardziej denerwuje tę osobę w podróży?"
+    },
+    {
+      "id": "tg-10",
+      "category": "tguess",
+      "type": "guess",
+      "about": "any",
+      "text": "Co ta osoba zabierze na weekend: plecak czy walizkę?"
+    },
+    {
+      "id": "tt-01",
+      "category": "ttrips",
+      "text": "Która podróż najbardziej zapadła ci w pamięć?"
+    },
+    {
+      "id": "tt-02",
+      "category": "ttrips",
+      "text": "Które miejsce najbardziej cię zaskoczyło?"
+    },
+    {
+      "id": "tt-03",
+      "category": "ttrips",
+      "text": "Co najzabawniejszego przytrafiło ci się w podróży?"
+    },
+    {
+      "id": "tt-04",
+      "category": "ttrips",
+      "text": "Jakie najpyszniejsze danie udało ci się spróbować w podróży?"
+    },
+    {
+      "id": "tt-05",
+      "category": "ttrips",
+      "text": "Co najbardziej lubisz w podróży, a czego najmniej?"
+    },
+    {
+      "id": "tt-06",
+      "category": "ttrips",
+      "text": "Jakie miejsce polecasz zobaczyć każdemu?"
+    },
+    {
+      "id": "tt-07",
+      "category": "ttrips",
+      "text": "Czego zawsze zapominasz zabrać w podróż?"
+    },
+    {
+      "id": "tt-08",
+      "category": "ttrips",
+      "text": "Gdzie lepiej się budzić: w namiocie czy w hotelu — i dlaczego?"
+    },
+    {
+      "id": "tt-09",
+      "category": "ttrips",
+      "text": "Jaka była najdłuższa podróż w twoim życiu?"
+    },
+    {
+      "id": "tt-10",
+      "category": "ttrips",
+      "text": "Jaka jest twoja ulubiona pamiątka z podróży i skąd pochodzi?"
+    },
+    {
+      "id": "td-01",
+      "category": "tdream",
+      "text": "Dokąd najbardziej chcesz pojechać — i dlaczego właśnie tam?"
+    },
+    {
+      "id": "td-02",
+      "category": "tdream",
+      "text": "Gdyby można było w mgnieniu oka przenieść się dokądkolwiek, jakie miejsce wybierasz?"
+    },
+    {
+      "id": "td-03",
+      "category": "tdream",
+      "text": "W jaką podróż chcesz się wybrać choć raz w życiu?"
+    },
+    {
+      "id": "td-04",
+      "category": "tdream",
+      "text": "Z jaką znaną osobą chcesz wybrać się w podróż?"
+    },
+    {
+      "id": "td-05",
+      "category": "tdream",
+      "text": "Co chcesz zobaczyć na własne oczy: zorzę polarną, wulkan czy wieloryba?"
+    },
+    {
+      "id": "td-06",
+      "category": "tdream",
+      "text": "Czym chcesz się przejechać choć raz: balonem, łodzią podwodną czy czymś innym?"
+    },
+    {
+      "id": "td-07",
+      "category": "tdream",
+      "text": "Gdyby można było zamieszkać na rok w innym kraju, który wybierasz?"
+    },
+    {
+      "id": "td-08",
+      "category": "tdream",
+      "text": "Jakiego języka chcesz się nauczyć do podróżowania?"
+    },
+    {
+      "id": "td-09",
+      "category": "tdream",
+      "text": "Dokąd warto pojechać razem następnym razem?"
+    },
+    {
+      "id": "td-10",
+      "category": "tdream",
+      "text": "Jak wyglądają twoje idealne wakacje?"
+    },
+    {
+      "id": "tx-01",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wymień pięć miast na tę samą literę w dziesięć sekund."
+    },
+    {
+      "id": "tx-02",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wypatrz wokół trzy czerwone rzeczy i nazwij je."
+    },
+    {
+      "id": "tx-03",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Pokaż bez słów zwierzę, które można spotkać w drodze."
+    },
+    {
+      "id": "tx-04",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wymyśl tytuł tej podróży, jakby to był film."
+    },
+    {
+      "id": "tx-05",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Opowiedz o miejscu, do którego jedziemy, jak na wycieczce z przewodnikiem."
+    },
+    {
+      "id": "tx-06",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Zaśpiewaj zwrotkę piosenki, która pasuje do podróży."
+    },
+    {
+      "id": "tx-07",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wymyśl historię w trzech zdaniach o kimś, kogo teraz widać w pobliżu."
+    },
+    {
+      "id": "tx-08",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wymień kraj na każdą literę swojego imienia."
+    },
+    {
+      "id": "tx-09",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Pokaż, jak pakujesz walizkę, kiedy się spóźniasz."
+    },
+    {
+      "id": "tx-10",
+      "category": "tgame",
+      "type": "activity",
+      "text": "Wymyśl podróżnicze motto z trzech słów."
+    }
+  ]
+}

@@ -108,7 +108,7 @@ export default {
   'card.tip': '💡 Una pista para personas adultas',
   'card.predict': '{name}, ¿a quién van a señalar? Elige en secreto:',
   'card.predicted': '🤫 Predicción hecha. ¡Ahora, a la de tres, todo el grupo señala!',
-  'card.predictQ': 'La predicción: {who}. ¿La mayoría señaló ahí?',
+  'card.predictQ': 'La predicción: {who}. ¿La mayoría señaló a esa persona?',
   'card.guessed': 'Acertado',
   'card.missed': 'Fallado',
   'card.sayFirst': 'Primero di tu respuesta en voz alta y después mostramos la correcta.',

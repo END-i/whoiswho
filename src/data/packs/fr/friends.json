@@ -64,7 +64,7 @@
       "id": "fhonest",
       "emoji": "💬",
       "title": "En toute franchise",
-      "description": "Sincère, mais pas trop",
+      "description": "Franchement, mais sans excès",
       "brave": true
     },
     {
@@ -85,7 +85,7 @@
       "id": "fw-02",
       "category": "fwho",
       "type": "who",
-      "text": "Qui de nous ouvre le bal en premier à une fête ?"
+      "text": "Qui de nous ouvre le bal à une fête ?"
     },
     {
       "id": "fw-03",
@@ -470,7 +470,7 @@
     {
       "id": "fs-04",
       "category": "fstory",
-      "text": "Raconte la situation la plus gênante que tu as vécue en public."
+      "text": "Raconte la situation la plus gênante que tu aies vécue en public."
     },
     {
       "id": "fs-05",
@@ -490,7 +490,7 @@
     {
       "id": "fs-08",
       "category": "fstory",
-      "text": "Quelle est la chose la plus absurde que ta bande a réussi à te faire faire ?"
+      "text": "Quelle est la chose la plus absurde que ta bande ait réussi à te faire faire ?"
     },
     {
       "id": "fs-09",
@@ -510,7 +510,7 @@
     {
       "id": "fs-12",
       "category": "fstory",
-      "text": "Raconte le pire rendez-vous dont tu as entendu parler."
+      "text": "Raconte le pire rendez-vous dont tu aies entendu parler."
     },
     {
       "id": "fs-13",
@@ -520,7 +520,7 @@
     {
       "id": "fs-14",
       "category": "fstory",
-      "text": "Quel voyage s'est passé complètement à l'opposé du plan ?"
+      "text": "Quel voyage ne s'est pas du tout passé comme prévu ?"
     },
     {
       "id": "fs-15",
@@ -536,7 +536,7 @@
     {
       "id": "fs-17",
       "category": "fstory",
-      "text": "Quel est l'endroit le plus étrange où tu as passé la nuit ?"
+      "text": "Quel est l'endroit le plus étrange où tu aies passé la nuit ?"
     },
     {
       "id": "fs-18",
@@ -571,7 +571,7 @@
     {
       "id": "fs-24",
       "category": "fstory",
-      "text": "Quelle chanson ne peux-tu pas écouter sans souvenirs ? Lesquels ?"
+      "text": "Quelle chanson ne peux-tu pas écouter sans que des souvenirs remontent ? Lesquels ?"
     },
     {
       "id": "fs-25",
@@ -596,7 +596,7 @@
     {
       "id": "fs-29",
       "category": "fstory",
-      "text": "Quelle est la chose la plus courageuse que tu as dû faire ?"
+      "text": "Quelle est la chose la plus courageuse que tu aies dû faire ?"
     },
     {
       "id": "fs-30",
@@ -624,7 +624,7 @@
       "id": "fx-03",
       "category": "fdare",
       "type": "activity",
-      "text": "Parle avec un accent jusqu'à ton prochain tour."
+      "text": "Parle avec un accent inventé jusqu'à ton prochain tour."
     },
     {
       "id": "fx-04",
@@ -636,7 +636,7 @@
       "id": "fx-05",
       "category": "fdare",
       "type": "activity",
-      "text": "Raconte une blague pour que quelqu'un rie au moins."
+      "text": "Raconte une blague qui fera rire au moins une personne."
     },
     {
       "id": "fx-06",
@@ -776,7 +776,7 @@
       "id": "fx-28",
       "category": "fdare",
       "type": "activity",
-      "text": "Annonce le prochain tour comme un match de boxe."
+      "text": "Annonce le prochain tour comme pour un match de boxe."
     },
     {
       "id": "fx-29",
@@ -803,7 +803,7 @@
     {
       "id": "fi-03",
       "category": "fifwhat",
-      "text": "Dans quelle année irais-tu avec une machine à remonter le temps : dans le passé ou dans le futur ?"
+      "text": "En quelle année irais-tu avec une machine à remonter le temps : dans le passé ou dans le futur ?"
     },
     {
       "id": "fi-04",
@@ -828,7 +828,7 @@
     {
       "id": "fi-08",
       "category": "fifwhat",
-      "text": "Si demain le travail était annulé pour tout le monde, que ferais-tu ?"
+      "text": "Si demain personne au monde n'avait à travailler, que ferais-tu ?"
     },
     {
       "id": "fi-09",
@@ -943,7 +943,7 @@
     {
       "id": "fh-03",
       "category": "fhonest",
-      "text": "Quel conseil est facile à donner pour toi, mais difficile à suivre ?"
+      "text": "Quel conseil te semble facile à donner, mais difficile à suivre ?"
     },
     {
       "id": "fh-04",
@@ -1063,7 +1063,7 @@
     {
       "id": "fh-27",
       "category": "fhonest",
-      "text": "Quel conseil te donnerais-tu à quinze ans ?"
+      "text": "Quel conseil donnerais-tu à l'ado de quinze ans que tu étais ?"
     },
     {
       "id": "fh-28",
@@ -1101,7 +1101,7 @@
     {
       "id": "fl-06",
       "category": "flaugh",
-      "text": "Quel est le mot le plus drôle que tu connais et que tu adores ?"
+      "text": "Quel mot trouves-tu le plus drôle au monde ?"
     },
     {
       "id": "fl-07",
@@ -1112,7 +1112,7 @@
     {
       "id": "fl-08",
       "category": "flaugh",
-      "text": "Quelle est la façon la plus drôle dont quelqu'un a écorché ton prénom ?"
+      "text": "Quelle est la façon la plus drôle dont quelqu'un ait écorché ton prénom ?"
     },
     {
       "id": "fl-09",
@@ -1123,7 +1123,7 @@
     {
       "id": "fl-10",
       "category": "flaugh",
-      "text": "Quel est le surnom le plus drôle que tu as eu ?"
+      "text": "Quel est le surnom le plus drôle que tu aies eu ?"
     },
     {
       "id": "fl-11",
@@ -1146,7 +1146,7 @@
     {
       "id": "fl-14",
       "category": "flaugh",
-      "text": "Quelle est la chose la plus drôle qu'un enfant t'a dite ?"
+      "text": "Quelle est la chose la plus drôle qu'un enfant t'ait dite ?"
     },
     {
       "id": "fl-15",
@@ -1185,7 +1185,7 @@
       "id": "fl-21",
       "category": "flaugh",
       "type": "activity",
-      "text": "Fais ta propre pub de voisinage idéal."
+      "text": "Fais ta propre pub : la personne idéale pour habiter juste à côté."
     },
     {
       "id": "fl-22",
@@ -1223,7 +1223,7 @@
     {
       "id": "fl-28",
       "category": "flaugh",
-      "text": "Quelle est la scène la plus drôle que tu as vue dans la rue ?"
+      "text": "Quelle est la scène la plus drôle que tu aies vue dans la rue ?"
     }
   ]
 }

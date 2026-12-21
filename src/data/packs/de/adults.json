@@ -116,7 +116,7 @@
     {
       "id": "ac-08",
       "category": "aconfess",
-      "text": "Bei welcher deiner Nachrichten schämst du dich bis heute?"
+      "text": "Für welche deiner Nachrichten schämst du dich bis heute?"
     },
     {
       "id": "ac-09",
@@ -291,7 +291,7 @@
     {
       "id": "ad-15",
       "category": "adate",
-      "text": "Ist es in Ordnung, mit einer Ex-Beziehung auf ein Date zu gehen?"
+      "text": "Ist es in Ordnung, mit einer verflossenen Liebe auf ein Date zu gehen?"
     },
     {
       "id": "ad-16",
@@ -452,7 +452,7 @@
       "id": "af-15",
       "category": "aflirt",
       "type": "activity",
-      "text": "Denk dir eine Liebesnachricht um zwei Uhr nachts aus und lies sie laut vor."
+      "text": "Denk dir eine Liebesbotschaft aus, wie man sie um zwei Uhr nachts schreibt, und lies sie laut vor."
     },
     {
       "id": "af-16",
@@ -482,7 +482,7 @@
       "id": "af-20",
       "category": "aflirt",
       "type": "activity",
-      "text": "Mach ein Kompliment mit der Stimme einer Nachtsendung im Radio."
+      "text": "Mach ein Kompliment wie in einer nächtlichen Radiosendung."
     },
     {
       "id": "af-21",
@@ -500,7 +500,7 @@
       "id": "af-23",
       "category": "aflirt",
       "type": "activity",
-      "text": "Wie gestehst du deine Gefühle mit Essen? Zeig es!"
+      "text": "Gestehe deine Gefühle nur mit Essen. Zeig es!"
     },
     {
       "id": "af-24",
@@ -572,7 +572,7 @@
       "id": "aw-06",
       "category": "awho",
       "type": "who",
-      "text": "Wer von uns küsst laut den meisten am besten?"
+      "text": "Wer von uns küsst nach Meinung der meisten am besten?"
     },
     {
       "id": "aw-07",
@@ -614,7 +614,7 @@
       "id": "aw-13",
       "category": "awho",
       "type": "who",
-      "text": "Wer von uns schreibt am ehesten um drei Uhr nachts der Ex-Beziehung?"
+      "text": "Wer von uns schreibt am ehesten um drei Uhr nachts einer verflossenen Liebe?"
     },
     {
       "id": "aw-14",
@@ -780,7 +780,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "Welche berühmte Person ist der heimliche Schwarm dieser Person?"
+      "text": "Welcher Star ist der heimliche Schwarm dieser Person?"
     },
     {
       "id": "ag-11",
@@ -871,7 +871,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "Was findet diese Person an anderen am anziehendsten?"
+      "text": "Welche romantische Geste würde diese Person am meisten rühren?"
     },
     {
       "id": "ag-24",
@@ -988,7 +988,7 @@
     {
       "id": "ae-15",
       "category": "adesire",
-      "text": "Wovon träumst du, es mit dem Menschen, den du liebst, wenigstens einmal zu tun?"
+      "text": "Was möchtest du mit dem Menschen, den du liebst, unbedingt einmal erleben?"
     },
     {
       "id": "ae-16",
@@ -1064,7 +1064,7 @@
       "id": "ab-02",
       "category": "abold",
       "type": "activity",
-      "text": "Zeig an deiner Handfläche, wie ein Kuss mit sechzehn war."
+      "text": "Zeig an deiner Handfläche, wie du mit sechzehn geküsst hast."
     },
     {
       "id": "ab-03",
@@ -1209,7 +1209,7 @@
       "id": "ab-28",
       "category": "abold",
       "type": "activity",
-      "text": "Sprich einen Toast auf die Liebe: kurz und mit Funke."
+      "text": "Bring einen Toast auf die Liebe aus: kurz und mit Pfiff."
     }
   ]
 }

@@ -170,7 +170,7 @@
     { "id": "ag-20", "category": "aguess", "type": "guess", "about": "any", "text": "Какое слово лучше всего описывает этого человека в отношениях?" },
     { "id": "ag-21", "category": "aguess", "type": "guess", "about": "any", "text": "Согласится ли этот человек на свидание вслепую?" },
     { "id": "ag-22", "category": "aguess", "type": "guess", "about": "any", "text": "Какой фильм о любви этот человек пересматривает?" },
-    { "id": "ag-23", "category": "aguess", "type": "guess", "about": "any", "text": "Что этот человек считает самым привлекательным в других?" },
+    { "id": "ag-23", "category": "aguess", "type": "guess", "about": "any", "text": "Какой романтический жест больше всего тронет этого человека?" },
     { "id": "ag-24", "category": "aguess", "type": "guess", "about": "any", "text": "Кто должен делать первый шаг, по мнению этого человека?" },
     { "id": "ag-25", "category": "aguess", "type": "guess", "about": "any", "text": "Что сделает этот человек на первом свидании, чтобы произвести впечатление?" },
     { "id": "ag-26", "category": "aguess", "type": "guess", "about": "any", "text": "Что этот человек ценит в отношениях превыше всего?" },

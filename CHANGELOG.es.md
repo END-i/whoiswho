@@ -1,5 +1,11 @@
 # Novedades
 
+## 1.22.0 — 21.12.2026
+
+- Nuevos paquetes: «Fiestas» y «De viaje». Todavía no tienen voz.
+- El nombre bajo el icono está en el mismo idioma que el juego.
+- Corregidos errores e imprecisiones en las traducciones.
+
 ## 1.21.0 — 21.12.2026
 
 - El juego en italiano: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en italiano.

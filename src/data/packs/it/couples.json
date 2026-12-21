@@ -223,7 +223,7 @@
       "category": "cguess",
       "type": "guess",
       "about": "any",
-      "text": "Quale considera la sua qualità migliore la tua dolce metà?"
+      "text": "Quale qualità di sé la tua dolce metà considera la migliore?"
     },
     {
       "id": "cg-23",
@@ -417,12 +417,12 @@
     {
       "id": "cs-22",
       "category": "cstory",
-      "text": "Quale film o serie visti insieme sono diventati «vostri»?"
+      "text": "Quali film o serie visti insieme sono diventati «vostri»?"
     },
     {
       "id": "cs-23",
       "category": "cstory",
-      "text": "Ricorda la vostra conversazione più lunga. Di che cosa parlava?"
+      "text": "Ricorda la vostra conversazione più lunga. Di che cosa avete parlato?"
     },
     {
       "id": "cs-24",
@@ -857,7 +857,7 @@
       "id": "ch-02",
       "category": "cwho",
       "type": "who",
-      "text": "Chi di noi due di solito dà la buonanotte?"
+      "text": "Chi di noi due di solito augura la buonanotte prima?"
     },
     {
       "id": "ch-03",
@@ -1133,7 +1133,7 @@
       "id": "cx-15",
       "category": "cdare",
       "type": "activity",
-      "text": "Fai vedere come sarebbe stata una dichiarazione d'amore a diciassette anni."
+      "text": "Fai vedere come sarebbe stata la tua dichiarazione d'amore a diciassette anni."
     },
     {
       "id": "cx-16",
@@ -1175,7 +1175,7 @@
       "id": "cx-22",
       "category": "cdare",
       "type": "activity",
-      "text": "Descrivi la tua dolce metà come in un'asta: solo i lati migliori!"
+      "text": "Descrivi la tua dolce metà come se fosse all'asta: solo i lati migliori!"
     },
     {
       "id": "cx-23",

@@ -166,7 +166,7 @@
     {
       "id": "ac-18",
       "category": "aconfess",
-      "text": "Jakie jest największe kłamstwo usłyszane przez ciebie na randce?"
+      "text": "Jakie największe kłamstwo padło na twojej randce?"
     },
     {
       "id": "ac-19",
@@ -281,7 +281,7 @@
     {
       "id": "ad-13",
       "category": "adate",
-      "text": "Jaką randkę przygotujesz dla osoby swoich marzeń?"
+      "text": "Jaką randkę chcesz przygotować dla osoby swoich marzeń?"
     },
     {
       "id": "ad-14",
@@ -525,7 +525,7 @@
       "id": "af-27",
       "category": "aflirt",
       "type": "activity",
-      "text": "Wyślij najlepszego całusa w powietrzu tego wieczoru."
+      "text": "Poślij w powietrze najlepszego całusa tego wieczoru."
     },
     {
       "id": "af-28",
@@ -566,7 +566,7 @@
       "id": "aw-05",
       "category": "awho",
       "type": "who",
-      "text": "Kto z nas ma największą szansę najwcześniej stanąć na ślubnym kobiercu?"
+      "text": "Kto z nas pierwszy stanie na ślubnym kobiercu?"
     },
     {
       "id": "aw-06",
@@ -871,7 +871,7 @@
       "category": "aguess",
       "type": "guess",
       "about": "any",
-      "text": "Co ta osoba uważa za najbardziej pociągające w innych?"
+      "text": "Jaki romantyczny gest najbardziej wzruszy tę osobę?"
     },
     {
       "id": "ag-24",
@@ -923,7 +923,7 @@
     {
       "id": "ae-02",
       "category": "adesire",
-      "text": "Gdzie chcesz być teraz z ukochaną osobą?"
+      "text": "Gdzie chcesz teraz być z ukochaną osobą?"
     },
     {
       "id": "ae-03",
@@ -978,7 +978,7 @@
     {
       "id": "ae-13",
       "category": "adesire",
-      "text": "Gdyby można było spędzić jedną noc w dowolnym mieście świata z ukochaną osobą, gdzie?"
+      "text": "Gdyby można było spędzić jedną noc w dowolnym mieście świata z ukochaną osobą, to w którym?"
     },
     {
       "id": "ae-14",
@@ -1023,7 +1023,7 @@
     {
       "id": "ae-22",
       "category": "adesire",
-      "text": "Czego chcesz spróbować w związku, ale jeszcze brakuje odwagi?"
+      "text": "Czego chcesz spróbować w związku, ale brakuje ci jeszcze odwagi?"
     },
     {
       "id": "ae-23",
@@ -1048,7 +1048,7 @@
     {
       "id": "ae-27",
       "category": "adesire",
-      "text": "Gdyby urok całego świata trafił do ciebie na jeden dzień, co z nim robisz?"
+      "text": "Gdyby urok całego świata trafił do ciebie na jeden dzień, na co go wykorzystać?"
     },
     {
       "id": "ae-28",
@@ -1064,7 +1064,7 @@
       "id": "ab-02",
       "category": "abold",
       "type": "activity",
-      "text": "Pokaż na dłoni, jak wyglądał pocałunek w wieku szesnastu lat."
+      "text": "Pokaż na dłoni, jak całowało się w wieku szesnastu lat."
     },
     {
       "id": "ab-03",
@@ -1181,7 +1181,7 @@
     {
       "id": "ab-23",
       "category": "abold",
-      "text": "Jaką najśmielszą rzecz zrobisz w ramach wyzwania?"
+      "text": "Jaką najśmielszą rzecz jesteś w stanie zrobić w ramach wyzwania?"
     },
     {
       "id": "ab-24",
