@@ -21,3 +21,13 @@ export const paramsOf = (value) => [...new Set((Array.isArray(value) ? value.joi
 
 /** Мова з налаштувань; невідома — українська. */
 export const cleanLang = (lang) => (LANGS.includes(lang) ? lang : 'uk');
+
+/**
+ * Мова на старті. Є збереження — мова з налаштувань (хто вже грав, лишається з тією ж мовою, навіть якщо
+ * мова телефону інша). Перший запуск — перша з мов телефону, яку гра знає (en-GB → en), інакше українська.
+ */
+export function startLang(saved, deviceLangs = []) {
+  if (saved) return cleanLang(saved.settings?.lang);
+  const known = [...deviceLangs].map((l) => String(l).toLowerCase().split(/[-_]/)[0]).find((l) => LANGS.includes(l));
+  return known || 'uk';
+}

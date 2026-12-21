@@ -3,6 +3,7 @@
 export default {
   // спільне
   'app.title': 'Quién es quién',
+  'app.description': 'Un juego de conversación en familia: pásense el teléfono y conózcanse mejor.',
   'common.of': '{a} de {b}',
   'common.back': 'Atrás',
   'common.yes': 'Sí',

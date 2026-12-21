@@ -1,11 +1,12 @@
 # Справжній застосунок: нова гра, картка, перезапуск посеред гри, підсумок. Імена латиницею: Maestro не вводить кирилицю на Android.
+# Тексти — українською або англійською: гра бере мову системи, а емулятори на CI англійські (з 1.16.0).
 appId: com.endi.whoiswho
 ---
 - launchApp:
     clearState: true
 # не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
-    visible: "Ім'я.*1"
+    visible: "(Ім'я.*1|Name 1|Player 1 name)"
     timeout: 120000
 - takeScreenshot: 01-start
 # «Далі» на клавіатурі веде до другого імені (перевіряє setup.spec.js); тут — дотиком: на повільному симуляторі набір випереджав перехід.
@@ -15,7 +16,7 @@ appId: com.endi.whoiswho
       notVisible: "Olya"
     times: 5
     commands:
-      - tapOn: "Ім'я.*1"
+      - tapOn: "(Ім'я.*1|Name 1|Player 1 name)"
       - eraseText: 20
       - inputText: "Olya"
 - repeat:
@@ -23,71 +24,71 @@ appId: com.endi.whoiswho
       notVisible: "Taras"
     times: 5
     commands:
-      - tapOn: "Ім'я.*2"
+      - tapOn: "(Ім'я.*2|Name 2|Player 2 name)"
       - eraseText: 20
       - inputText: "Taras"
 - assertVisible: "Olya"
 - assertVisible: "Taras"
 - pressKey: Enter # після останнього імені ховає клавіатуру
 - scrollUntilVisible:
-    element: ".*Почати гру.*"
+    element: ".*(Почати гру|Start the game).*"
     direction: DOWN
 - takeScreenshot: 02-names
 - tapOn:
-    text: ".*Почати гру.*"
+    text: ".*(Почати гру|Start the game).*"
     retryTapIfNoChange: true
 # екран щойно змінився, а клавіатура ще ховається — дотик міг пропасти
 - extendedWaitUntil:
-    visible: ".*Граємо!.*"
+    visible: ".*(Граємо!|Let's play!).*"
     timeout: 30000
 - waitForAnimationToEnd
 - tapOn:
-    text: ".*Граємо!.*"
+    text: ".*(Граємо!|Let's play!).*"
     retryTapIfNoChange: true
 - extendedWaitUntil:
-    visible: "Вибери категорію"
+    visible: "(Вибери категорію|Pick a category)"
     timeout: 30000
 - takeScreenshot: 03-categories
-- tapOn: "Вгадай.*"
-- tapOn: "Карта 1"
+- tapOn: "(Вгадай|Guess).*"
+- tapOn: "(Карта|Card) 1"
 - extendedWaitUntil:
-    visible: "Вгадано"
+    visible: "(Вгадано|Guessed)"
     timeout: 10000
 - takeScreenshot: 04-card
 # гра збережена: після перезапуску відкрита та сама картка
 - stopApp
 - launchApp
 - extendedWaitUntil:
-    visible: "Вгадано"
+    visible: "(Вгадано|Guessed)"
     timeout: 120000
 # картка ще виїжджає: без цього дотик ішов за місцем кнопки до кінця руху й влучав у текст питання (iPhone, 18.12)
 - waitForAnimationToEnd
 - tapOn:
-    text: "Вгадано"
+    text: "(Вгадано|Guessed)"
     retryTapIfNoChange: true
-- assertVisible: "Вибери категорію"
+- assertVisible: "(Вибери категорію|Pick a category)"
 # «Назад» (лише Android): закриває меню, а не застосунок
 - runFlow:
     when:
       platform: Android
     commands:
-      - tapOn: "Меню"
-      - assertVisible: ".*Завершити гру.*"
+      - tapOn: "(Меню|Menu)"
+      - assertVisible: ".*(Завершити гру|End the game).*"
       - back
-      - assertNotVisible: ".*Завершити гру.*"
-      - assertVisible: "Вибери категорію"
-- tapOn: "Меню"
-- tapOn: ".*Завершити гру.*"
+      - assertNotVisible: ".*(Завершити гру|End the game).*"
+      - assertVisible: "(Вибери категорію|Pick a category)"
+- tapOn: "(Меню|Menu)"
+- tapOn: ".*(Завершити гру|End the game).*"
 - takeScreenshot: 05-confirm
-- tapOn: "Так"
+- tapOn: "(Так|Yes)"
 - extendedWaitUntil:
-    visible: "Гра завершена!"
+    visible: "(Гра завершена!|Game over!)"
     timeout: 10000
 - takeScreenshot: 06-summary
 - scrollUntilVisible:
-    element: ".*Поділитися.*"
+    element: ".*(Поділитися|Share).*"
     direction: DOWN
-- tapOn: ".*Поділитися.*"
+- tapOn: ".*(Поділитися|Share).*"
 # саме меню телефона з нашою картинкою, а не підсумок під ним
 - extendedWaitUntil:
     visible: ".*(Sharing|Share|whoiswho).*"

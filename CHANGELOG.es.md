@@ -1,5 +1,11 @@
 # Novedades
 
+## 1.16.0 — 21.12.2026
+
+- La primera vez el juego se abre en el idioma del teléfono, si lo conoce (inglés, español, búlgaro, ruso); si no, en ucraniano. Si ya jugaste, el idioma no cambia; puedes cambiarlo en «⚙️ Ajustes».
+- El título de la pestaña del navegador también está en el idioma del juego.
+- La página de privacidad ahora también está en español, búlgaro y ruso.
+
 ## 1.15.0 — 18.12.2026
 
 - El juego en búlgaro: la interfaz, todas las preguntas, las reglas y la voz. Elige el idioma en «⚙️ Ajustes».

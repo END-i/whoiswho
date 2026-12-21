@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { translate, paramsOf, cleanLang, LANGS, LANG_NAMES, LOCALES } from '../src/lib/i18n.js';
+import { translate, paramsOf, cleanLang, startLang, LANGS, LANG_NAMES, LOCALES } from '../src/lib/i18n.js';
 import { TYPES, ROLES } from '../src/lib/questions.js';
 import { TEMPLATES } from '../src/lib/templates.js';
 import { DICTS } from './dicts.js';
@@ -105,4 +105,23 @@ test('описи наборів і категорій: без роду грав�
       }
     }
   }
+});
+
+test('startLang: хто вже грав — мова з налаштувань, мова телефону не важить', () => {
+  assert.equal(startLang({ settings: { lang: 'es' } }, ['bg-BG']), 'es');
+  // старе збереження без мови — українська, а не раптом мова телефону
+  assert.equal(startLang({ players: [] }, ['en-US']), 'uk');
+  assert.equal(startLang({ settings: { lang: 'de' } }, ['en']), 'uk');
+});
+
+test('startLang: перший запуск — перша знайома мова телефону, без регіону й регістру', () => {
+  assert.equal(startLang(null, ['en-GB', 'uk']), 'en');
+  assert.equal(startLang(null, ['de-DE', 'fr', 'BG-bg']), 'bg');
+  assert.equal(startLang(null, ['es_MX']), 'es');
+  assert.equal(startLang(null, ['es-419']), 'es');
+  assert.equal(startLang(null, ['ru']), 'ru');
+  assert.equal(startLang(null, ['de', 'fr']), 'uk', 'жодної знайомої — українська');
+  assert.equal(startLang(null, []), 'uk');
+  assert.equal(startLang(null), 'uk');
+  assert.equal(startLang(null, [undefined]), 'uk');
 });

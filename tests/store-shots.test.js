@@ -1,7 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { TARGETS, BANNER, SHOTS, frameHtml, bannerHtml } from '../scripts/store-shots.mjs';
+import { TARGETS, BANNER, SHOTS, STORE_TEXTS, QUESTIONS_CLAIM, caption, labels, pickLangs, frameHtml, bannerHtml } from '../scripts/store-shots.mjs';
+import { LANGS } from '../src/lib/i18n.js';
+import { DICTS } from './dicts.js';
 import { EXCLUDED_PACKS } from '../scripts/app-build.mjs';
 
 test('скриншоти магазинів: iPhone 6,9″ — рівно 1320 × 2868, як просить App Store', () => {
@@ -28,13 +30,51 @@ test('банер Google Play — рівно 1024 × 500', () => {
   assert.deepEqual(BANNER, { width: 1024, height: 500 });
 });
 
-test('підписи: від 2 до 8 скриншотів, кожен підпис — два короткі рядки', () => {
+test('підписи: від 2 до 8 скриншотів, кожною мовою магазинів — для кожного два короткі рядки', () => {
   assert.ok(SHOTS.length >= 2 && SHOTS.length <= 8);
-  assert.equal(new Set(SHOTS.map((s) => s.id)).size, SHOTS.length);
-  for (const { caption } of SHOTS) {
-    const lines = caption.split('\n');
-    assert.equal(lines.length, 2, caption);
-    for (const line of lines) assert.ok(line.length <= 24, `задовгий рядок: ${line}`);
+  assert.equal(new Set(SHOTS).size, SHOTS.length);
+  for (const [lang, texts] of Object.entries(STORE_TEXTS)) {
+    assert.ok(LANGS.includes(lang), lang);
+    assert.deepEqual(Object.keys(texts.captions), SHOTS, `${lang}: підпис для кожного скриншота`);
+    for (const id of SHOTS) {
+      const lines = caption(lang, id).split('\n');
+      assert.equal(lines.length, 2, `${lang} ${id}`);
+      for (const line of lines) assert.ok(line.length <= 24, `${lang}: задовгий рядок: ${line}`);
+    }
+    assert.equal(new Set(texts.players).size, 4, `${lang}: четверо різних гравців`);
+    assert.equal(texts.banner.length, 3, `${lang}: банер — назва й два рядки`);
+    assert.equal(texts.banner[0], DICTS[lang]['app.title'], `${lang}: на банері — назва гри`);
+    // 34 знаки — стільки вміщає рядок банера (28 px); довший переноситься, і одне слово висить окремо
+    for (const line of texts.banner.slice(1)) assert.ok(line.length <= 34, `${lang}: задовгий рядок банера: ${line}`);
+  }
+});
+
+test('мови магазинів: усі, що мають опис у docs/stores.md (крім російської — її в магазинах немає)', () => {
+  assert.deepEqual(Object.keys(STORE_TEXTS).sort(), ['bg', 'en', 'es', 'uk']);
+  assert.deepEqual(pickLangs([]), Object.keys(STORE_TEXTS));
+  assert.deepEqual(pickLangs(['en', 'bg']), ['en', 'bg']);
+  assert.throws(() => pickLangs(['de']), /мовою: de/);
+});
+
+test('написи кнопок — зі словника гри: з емодзі й без, саме тією мовою', () => {
+  const uk = labels(DICTS.uk, 'Вгадай');
+  assert.equal(uk.title, 'Хто є хто');
+  assert.match('＋ Додати гравця', uk.add);
+  assert.match('Фото: гравець 1', uk.photo);
+  assert.match('🎲 Почати гру', uk.start);
+  assert.match('Карта 12', uk.card);
+  assert.doesNotMatch('Карта 12, вже була', uk.card);
+  for (const r of ['Вгадано', '✓ Вгадано', '✅ Є відповідь · +10', 'Правильно']) assert.match(r, uk.right);
+  for (const w of ['Не вгадано', 'Неправильно', 'Пропустити — без відповіді']) assert.match(w, uk.wrong);
+  assert.doesNotMatch('Вгадано', uk.wrong);
+  assert.equal(uk.template('crown'), 'Корона');
+  for (const lang of Object.keys(STORE_TEXTS)) {
+    const L = labels(DICTS[lang], 'x');
+    assert.match(DICTS[lang]['rules.play'], L.play, lang);
+    assert.match(DICTS[lang]['card.guessed'], L.right, lang);
+    assert.match(DICTS[lang]['card.missed'], L.wrong, lang);
+    assert.match(DICTS[lang]['app.undo'], L.undo, lang);
+    assert.match(DICTS[lang]['grid.card'].replace('{n}', '7'), L.card, lang);
   }
 });
 
@@ -43,8 +83,10 @@ test('рамка й банер: підпис рядками, картинки н
   assert.match(html, /<span>Перший<\/span><span>Другий<\/span>/);
   assert.match(html, /src="file:\/\/\/x\.png"/);
   assert.match(html, /width: 1080px; height: 2160px/);
-  const banner = bannerHtml(['a.png', 'b.png', 'c.png']);
+  const banner = bannerHtml(['a.png', 'b.png', 'c.png'], ['Кой кой е', 'Ред 1', 'Ред 2']);
   assert.equal(banner.match(/<img /g).length, 3);
+  assert.match(banner, /<h1>Кой кой е<\/h1><p>Ред 1<br>Ред 2<\/p>/);
+  assert.match(bannerHtml(['a.png']), /<h1>Хто є хто<\/h1>/);
   assert.match(banner, /width: 1024px; height: 500px/);
 });
 
@@ -52,8 +94,7 @@ test('підпис «Понад N питань» — правда для зас�
   const dir = new URL('../src/data/packs/', import.meta.url);
   const inApp = readdirSync(dir).filter((f) => f.endsWith('.json') && !EXCLUDED_PACKS.includes(f.replace('.json', '')))
     .reduce((n, f) => n + JSON.parse(readFileSync(new URL(f, dir))).questions.length, 0);
-  const claims = SHOTS.map((s) => s.caption.match(/Понад (\d+) питань/)).filter(Boolean);
-  assert.equal(claims.length, 1);
-  assert.ok(+claims[0][1] <= inApp, `${claims[0][1]} > ${inApp}`);
-  assert.ok(+claims[0][1] > inApp - 100, 'число давно застаріло'); // 904 питання з 18+ дали б «понад 900»
+  for (const lang of Object.keys(STORE_TEXTS)) assert.match(STORE_TEXTS[lang].captions['2-categories'], /\{n\}/, `${lang}: число — з QUESTIONS_CLAIM`);
+  assert.ok(QUESTIONS_CLAIM <= inApp, `${QUESTIONS_CLAIM} > ${inApp}`);
+  assert.ok(QUESTIONS_CLAIM > inApp - 100, 'число давно застаріло'); // 904 питання з 18+ дали б «понад 900»
 });

@@ -43,6 +43,9 @@ test('гра з файлу: озвучка грає, екран не гасне,
   await expect(page.getByRole('dialog', { name: 'Картка 1' })).toBeVisible();
   await page.getByRole('button', { name: 'Вгадано', exact: true }).click();
   await page.getByRole('button', { name: 'Меню' }).click();
+  // застосунок уже на телефоні: інструкції «Як встановити» (є на сайті) у меню немає
+  await expect(page.getByRole('button', { name: /Історія ігор/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Як встановити/ })).toHaveCount(0);
   await page.getByRole('button', { name: /Завершити гру/ }).click();
   await expect.poll(async () => (await sent(page, 'confirm')).length).toBe(1);
   const [q] = await sent(page, 'confirm');

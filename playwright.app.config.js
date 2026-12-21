@@ -11,7 +11,7 @@ export default defineConfig({
   reporter: [['list']],
   use: { trace: 'retain-on-failure', contextOptions: { reducedMotion: 'reduce' } },
   projects: [
-    { name: 'android', use: { ...devices['Pixel 7'] } },
-    { name: 'iphone', use: { ...devices['iPhone 14'] } },
+    { name: 'android', use: { ...devices['Pixel 7'], locale: 'uk-UA' } },
+    { name: 'iphone', use: { ...devices['iPhone 14'], locale: 'uk-UA' } },
   ],
 });

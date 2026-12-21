@@ -22,6 +22,11 @@ for (const lang of LANGS) {
   });
 
   if (lang === 'uk') continue; // українська — основна мова застосунку, без окремого файлу
+  test(`${lang}: сторінка приватності для магазинів має розділ цією мовою й посилання на нього`, () => {
+    const page = readFileSync(at('public/privacy.html'), 'utf8');
+    assert.match(page, new RegExp(`<section lang="${lang}" id="${lang}">`));
+    assert.match(page, new RegExp(`<a href="#${lang}">`));
+  });
   test(`${lang}: застосунок знає мову — назва й запити дозволів у магазинах і на телефоні`, () => {
     assert.ok(appConfig.includes(`${lang}: './locales/${lang}.json'`), `app.config.ts: locales.${lang}`);
     assert.match(appConfig, new RegExp(`CFBundleLocalizations: \\[[^\\]]*'${lang}'`), 'CFBundleLocalizations');

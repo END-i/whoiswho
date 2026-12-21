@@ -3,6 +3,7 @@
 export default {
   // спільне
   'app.title': 'Кой кой е',
+  'app.description': 'Семейна игра за разговори: подавайте си телефона в кръг и се опознайте по-добре.',
   'common.of': '{a} от {b}',
   'common.back': 'Назад',
   'common.yes': 'Да',

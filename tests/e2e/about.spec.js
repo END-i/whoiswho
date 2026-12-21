@@ -44,5 +44,10 @@ test('сторінка приватності для магазинів заст
   await page.goto('/privacy.html');
   await expect(page.getByRole('heading', { name: 'Приватність гри «Хто є хто»' })).toBeVisible();
   await expect(page.getByText(/collect no data/)).toBeVisible();
+  // кожна мова магазинів — свій розділ, до нього веде посилання вгорі
+  for (const [link, heading] of [['Español', /Política de privacidad/], ['Български', /Поверителност/], ['Русский', /Конфиденциальность/]]) {
+    await page.getByRole('link', { name: link }).click();
+    await expect(page.getByRole('heading', { name: heading })).toBeInViewport();
+  }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

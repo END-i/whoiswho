@@ -4,16 +4,16 @@ appId: com.endi.whoiswho
 - launchApp:
     clearState: true
 - extendedWaitUntil:
-    visible: "Ім'я.*1"
+    visible: "(Ім'я.*1|Name 1|Player 1 name)"
     timeout: 120000
-- tapOn: "Фото: гравець 1"
+- tapOn: "(Фото: гравець 1|Photo: player 1)"
 - extendedWaitUntil:
-    visible: ".*Камера.*"
+    visible: ".*(Камера|Camera).*"
     timeout: 30000
 - waitForAnimationToEnd
 - takeScreenshot: 12-photo
-- tapOn: ".*Камера.*"
+- tapOn: ".*(Камера|Camera).*"
 - extendedWaitUntil:
-    notVisible: ".*Галерея.*"
+    notVisible: ".*(Галерея|Gallery).*"
     timeout: 30000
 - takeScreenshot: 13-camera

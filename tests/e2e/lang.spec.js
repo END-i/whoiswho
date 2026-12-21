@@ -187,3 +187,63 @@ test('гра болгарською: інтерфейс, правила, кат�
   const month = new Date().toLocaleDateString('bg-BG', { day: 'numeric', month: 'long' });
   await expect(page.locator('.date').first()).toContainText(month);
 });
+
+// Перший запуск — мова телефону (startLang). Решта тестів іде з українською мовою браузера (playwright.config.js).
+test.describe('мова телефону болгарська', () => {
+  test.use({ locale: 'bg-BG' });
+
+  test('перший запуск — гра одразу болгарською; вибрана потім мова не змінюється', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    await expect(page.getByRole('heading', { name: 'Кой кой е' })).toBeVisible();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'bg');
+    // заголовок вкладки й опис сторінки — теж болгарською
+    await expect(page).toHaveTitle('Кой кой е');
+    await expect(page.locator('meta[name=description]')).toHaveAttribute('content', /^Семейна игра за разговори/);
+    await openSettings(page);
+    await expect(lang(page, 'Български')).toHaveAttribute('aria-checked', 'true');
+    // вибір у налаштуваннях важить більше, ніж мова телефону
+    await lang(page, 'Українська').click();
+    await expect(page).toHaveTitle('Хто є хто');
+    await page.reload();
+    await expect(page.getByRole('heading', { name: 'Хто є хто' })).toBeVisible();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
+    await expect(page.locator('meta[name=description]')).toHaveAttribute('content', /^Сімейна гра-розмова/);
+  });
+
+  test('перший запуск болгарською — і питання болгарські, без українських між ними', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    const inputs = page.locator('.players input');
+    await inputs.nth(0).fill('Olya');
+    await inputs.nth(1).fill('Taras');
+    await page.getByRole('button', { name: /Започни играта/ }).click();
+    await expect(page.getByText('Подавайте си телефона поред и отговаряйте на картите.')).toBeVisible();
+    await page.getByRole('button', { name: /Да играем!/ }).click();
+    await page.locator('.cat', { hasText: 'Познай' }).first().click();
+    await page.getByRole('button', { name: `Карта ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+    await expect(page.getByRole('dialog').getByText('Какво обича да яде най-много този човек?')).toBeVisible();
+  });
+
+  test('хто вже грав (є збереження без мови) — лишається українська, а не раптом мова телефону', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => { localStorage.clear(); localStorage.setItem('whoiswho.v2', JSON.stringify({ names: {} })); });
+    await page.reload();
+    await expect(page.getByRole('heading', { name: 'Хто є хто' })).toBeVisible();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
+  });
+});
+
+test.describe('мова телефону, якої гра не знає', () => {
+  test.use({ locale: 'de-DE' });
+
+  test('перший запуск — українська', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    await expect(page.getByRole('heading', { name: 'Хто є хто' })).toBeVisible();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
+  });
+});

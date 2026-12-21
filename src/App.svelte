@@ -26,7 +26,7 @@
   import { createAudioLoader } from './lib/audioloader.js';
   import { playSfx } from './lib/sfx.js';
   import { t, setLang } from './lib/lang.svelte.js';
-  import { cleanLang, LANGS } from './lib/i18n.js';
+  import { startLang, LANGS } from './lib/i18n.js';
   import { cleanDesign } from './lib/designs.js';
   import { loadLangFiles } from './lang-packs.js';
   import { createShell, backAction } from './lib/shell.js';
@@ -50,7 +50,9 @@
   const packOf = (id) => (LOADED.uk.packs[id] ? id : 'family');
 
   // ---------- відновлення після перезавантаження ----------
-  const saved = loadAll() || {};
+  const stored = loadAll();
+  const saved = stored || {};
+  const firstLang = startLang(stored, navigator.languages || [navigator.language]); // перший запуск — мова телефону
   const cleanPlayers = (list) => {
     const ok = Array.isArray(list) ? list.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string') : [];
     return ok.length >= 2 ? assignColors(ok.map((p) => ({ id: p.id, name: p.name, color: p.color, photo: p.photo || null, template: migrateTemplate(p.template), tplPos: clampTpl(p.tplPos) }))) : null;
@@ -75,9 +77,9 @@
   })();
 
   let players = $state(init.players);
-  let settings = $state({ lang: cleanLang(saved.settings?.lang), pack: packOf(saved.settings?.pack), audience: saved.settings?.audience === 'kids' ? 'kids' : 'family', design: cleanDesign(saved.settings?.design), voice: !!saved.settings?.voice, sounds: saved.settings?.sounds ?? true, autoRead: saved.settings?.autoRead !== false, offline: saved.settings?.offline === true, mode: saved.settings?.mode === 'wheel' ? 'wheel' : 'tiles' });
+  let settings = $state({ lang: firstLang, pack: packOf(saved.settings?.pack), audience: saved.settings?.audience === 'kids' ? 'kids' : 'family', design: cleanDesign(saved.settings?.design), voice: !!saved.settings?.voice, sounds: saved.settings?.sounds ?? true, autoRead: saved.settings?.autoRead !== false, offline: saved.settings?.offline === true, mode: saved.settings?.mode === 'wheel' ? 'wheel' : 'tiles' });
   // набори, правила яких уже показували (раніше — просто true для сімейного)
-  setLang(cleanLang(saved.settings?.lang));
+  setLang(firstLang);
   $effect(() => setLang(settings.lang));
   // набори мовою інтерфейсу; id і порядок однакові для всіх мов
   // поки інша мова вантажиться (мить після перемикання) — українські

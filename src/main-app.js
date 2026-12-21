@@ -3,10 +3,11 @@
 import { mount } from 'svelte';
 import App from './App.svelte';
 import { loadLangFiles } from './lang-packs.js';
-import { cleanLang } from './lib/i18n.js';
+import { startLang } from './lib/i18n.js';
+import { loadAll } from './lib/storage.js';
 
 const start = (preloaded = null) => mount(App, { target: document.getElementById('app'), props: { preloaded } });
-let lang = 'uk';
-try { lang = cleanLang(JSON.parse(localStorage.getItem('whoiswho.v2'))?.settings?.lang); } catch { /* без збереження — українська */ }
+// перший запуск — мова телефону (у WebView navigator.languages — мови системи), далі — з налаштувань
+const lang = startLang(loadAll(), navigator.languages || [navigator.language]);
 if (lang !== 'uk') loadLangFiles(lang).then((files) => start({ lang, files }), () => start());
 else start();

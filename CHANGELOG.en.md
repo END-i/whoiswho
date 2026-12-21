@@ -1,5 +1,11 @@
 # What's new
 
+## 1.16.0 — 21.12.2026
+
+- The first launch uses your phone's language if the game knows it (English, Spanish, Bulgarian, Russian), otherwise Ukrainian. If you have played before, your language stays the same; change it in “⚙️ Settings”.
+- The browser tab title is in the game's language too.
+- The privacy page is now also in Spanish, Bulgarian and Russian.
+
 ## 1.15.0 — 18.12.2026
 
 - The game in Bulgarian: the interface, every question, the rules and the voice. Pick the language in “⚙️ Settings”.

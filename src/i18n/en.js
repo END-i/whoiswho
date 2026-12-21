@@ -2,6 +2,7 @@
 export default {
   // спільне
   'app.title': "Who's Who",
+  'app.description': 'A family conversation game: pass the phone around and get to know each other better.',
   'common.of': '{a} of {b}',
   'common.back': 'Back',
   'common.yes': 'Yes',

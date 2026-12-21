@@ -16,8 +16,9 @@ export default defineConfig({
   // Зібрана гра, як на хостингу (dev-сервер іноді сам перезавантажує сторінку, коли оптимізує залежності).
   // E2E_BASE_URL=https://… — перевірити опубліковану гру замість локальної збірки
   webServer: process.env.E2E_BASE_URL ? undefined : { command: 'E2E_AUDIO_IDS=gs-01,am-02,cg-01 E2E_AUDIO_IDS_RU=gs-01 E2E_AUDIO_IDS_EN=gs-01 E2E_AUDIO_IDS_ES=gs-01 E2E_AUDIO_IDS_BG=gs-01 npm run build && npx vite preview --port 5199 --strictPort', url: 'http://localhost:5199', reuseExistingServer: false },
+  // мова браузера — українська: на першому запуску гра бере мову телефону (lang.spec.js перевіряє інші)
   projects: [
-    { name: 'android', use: { ...devices['Pixel 7'] } },
-    { name: 'iphone', use: { ...devices['iPhone 14'] } },
+    { name: 'android', use: { ...devices['Pixel 7'], locale: 'uk-UA' } },
+    { name: 'iphone', use: { ...devices['iPhone 14'], locale: 'uk-UA' } },
   ],
 });

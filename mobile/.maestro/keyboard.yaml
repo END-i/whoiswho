@@ -5,21 +5,21 @@ appId: com.endi.whoiswho
     clearState: true
 # не назва гри: так підписана й іконка на робочому столі, тож застосунок, що впав, здавався б відкритим
 - extendedWaitUntil:
-    visible: "Ім'я.*1"
+    visible: "(Ім'я.*1|Name 1|Player 1 name)"
     timeout: 120000
 # нове поле одразу у фокусі, тож клавіатура відкрита весь час
 # не рівно чотири дотики: графічний процес симулятора iPhone часом зависає на хвилину, і дотики до ще не намальованої гри губляться
 - repeat:
     while:
-      notVisible: "Ім'я.*6"
+      notVisible: "(Ім'я.*6|Name 6|Player 6 name)"
     times: 40
     commands:
       - scrollUntilVisible:
-          element: ".*Додати гравця.*"
+          element: ".*(Додати гравця|Add a player).*"
           direction: DOWN
           timeout: 60000 # симулятор на GitHub буває дуже повільним
-      - tapOn: ".*Додати гравця.*"
-- tapOn: "Ім'я.*6"
+      - tapOn: ".*(Додати гравця|Add a player).*"
+- tapOn: "(Ім'я.*6|Name 6|Player 6 name)"
 - inputText: "Ira"
 - takeScreenshot: 11-keyboard
 - assertVisible: "Ira"
