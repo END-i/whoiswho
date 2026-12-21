@@ -62,6 +62,8 @@ test('словники й правила наборів: без роду й ві
     es: { prep: null, past: null, pron: /(?<!\p{L})(él|ella)(?!\p{L})/iu },
     // німецька: імена не відмінюємо (без родового «Annas»), минулий час роду не має — лишаються займенники
     de: { prep: null, past: null, pron: /(?<!\p{L})(er|ihn|ihm|sein|seine|seinen|seinem|seiner)(?!\p{L})/iu },
+    // французька: імена не відмінюються; рід мають займенники, а прикметники й дієприкметники — у GENDERED
+    fr: { prep: null, past: null, pron: /(?<!\p{L})(il|elle|lui)(?!\p{L})/iu },
     // болгарська без відмінків, але минулий час і займенники мають рід
     bg: { prep: null, past: /(?<!\p{L})(позна|отговори|направи)(л|ла)(?!\p{L})/iu, pron: /(?<!\p{L})(той|тя|него|нея|му|ѝ|негов|нейн)(?!\p{L})/iu },
   };
@@ -83,6 +85,7 @@ const GENDERED = {
   ru: /(^|[^а-яё])(сам|вышел из|вышла из|настоящий|настоящая|сосед|соседка)([^а-яё]|$)/i,
   en: /\b(he|she|him|her|his|hers|himself|herself)\b/i,
   de: /(?<!\p{L})(Spielerin|der Spieler|die Spielerin|Gewinnerin|Partnerin|der Partner)(?!\p{L})/iu,
+  fr: /(?<!\p{L})(prêt|prête|seul|seule|content|contente|fier|fière|heureux|heureuse|amoureux|amoureuse|le joueur|la joueuse|gagnant|gagnante)(?!\p{L})/iu,
   bg: /(?<!\p{L})(сам|сама|готов|готова|излезе от играта като|съсед|съседка|истинския теб|истинската теб)(?!\p{L})/iu,
   es: /(?<!\p{L})(orgullos[oa]s?|cansad[oa]s?|nosotr[oa]s|ganadora?|el jugador|la jugadora)(?!\p{L})/iu,
 };
@@ -93,6 +96,7 @@ const PLAYER = {
   ru: /(^|[^а-яё])(он|игрок|игрока|о друге|о другом,)([^а-яё]|$)/i,
   en: /\b(he|she|him|his|player|friend)\b/i,
   de: /(?<!\p{L})(er|sie|ihn|ihm|Spieler|Spielerin|Freund|Freundin)(?!\p{L})/iu,
+  fr: /(?<!\p{L})(il|elle|lui|joueur|joueuse|ami|amie)(?!\p{L})/iu,
   bg: /(?<!\p{L})(той|тя|него|нея|играч|играча|приятел|приятелка)(?!\p{L})/iu,
   es: /(?<!\p{L})(él|ella|jugador|jugadora|amigo|amiga)(?!\p{L})/iu,
 };

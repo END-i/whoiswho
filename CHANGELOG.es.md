@@ -1,5 +1,9 @@
 # Novedades
 
+## 1.18.0 — 21.12.2026
+
+- El juego en francés: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en francés.
+
 ## 1.17.0 — 21.12.2026
 
 - El juego en alemán: la interfaz, todas las preguntas y las reglas. Todavía no hay voz en alemán.

@@ -213,6 +213,25 @@ test('гра німецькою без озвучки: інтерфейс і п�
   expect(hits).toEqual([]);
 });
 
+test('гра французькою без озвучки: інтерфейс і питання французькою, кнопки 🔊 немає', async ({ page }) => {
+  await fresh(page);
+  await openSettings(page);
+  await lang(page, 'Français').click();
+  await expect(page.getByRole('heading', { name: 'Qui est qui' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
+  await expect(page.getByRole('switch', { name: 'Lire les questions à voix haute' })).toHaveCount(0);
+  await setPlayers(page, ['Olya', 'Taras']);
+  await page.getByRole('button', { name: /Lancer la partie/ }).click();
+  await expect(page.getByText('Passez-vous le téléphone à tour de rôle et répondez aux cartes.')).toBeVisible();
+  await page.getByRole('button', { name: /On joue/ }).click();
+  await page.locator('.cat', { hasText: 'Devine' }).first().click();
+  await page.getByRole('button', { name: `Carte ${await numberOf(page, 'guess', 'gs-01')}`, exact: true }).click();
+  const card = page.getByRole('dialog');
+  // перед «?» — вузький нерозривний пробіл: знак не переноситься сам на новий рядок
+  await expect(card.getByText('Qu\'est-ce que cette personne adore manger par-dessus tout ?')).toBeVisible();
+  await expect(card.getByRole('button', { name: /Écouter la question|Arrêter la voix/ })).toHaveCount(0);
+});
+
 // Перший запуск — мова телефону (startLang). Решта тестів іде з українською мовою браузера (playwright.config.js).
 test.describe('мова телефону болгарська', () => {
   test.use({ locale: 'bg-BG' });

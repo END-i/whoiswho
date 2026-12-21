@@ -14,7 +14,7 @@ const config: ExpoConfig = {
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',
   backgroundColor: LIGHT,
-  locales: { ru: './locales/ru.json', en: './locales/en.json', es: './locales/es.json', bg: './locales/bg.json', de: './locales/de.json' }, // назва й запити дозволів мовою телефона
+  locales: { ru: './locales/ru.json', en: './locales/en.json', es: './locales/es.json', bg: './locales/bg.json', de: './locales/de.json', fr: './locales/fr.json' }, // назва й запити дозволів мовою телефона
   ios: {
     bundleIdentifier: APP_ID,
     buildNumber: String(buildNumber(version)),
@@ -22,7 +22,7 @@ const config: ExpoConfig = {
     supportsTablet: false,
     infoPlist: {
       CFBundleDevelopmentRegion: 'uk',
-      CFBundleLocalizations: ['uk', 'ru', 'en', 'es', 'bg', 'de'],
+      CFBundleLocalizations: ['uk', 'ru', 'en', 'es', 'bg', 'de', 'fr'],
       ITSAppUsesNonExemptEncryption: false,
       // уся гра всередині — незахищені з'єднання потрібні лише серверу розробки в локальній мережі
       NSAppTransportSecurity: { NSAllowsArbitraryLoads: false, NSAllowsLocalNetworking: true },

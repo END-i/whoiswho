@@ -641,6 +641,7 @@ test('--lang: українська за замовчуванням, російс
   assert.ok(!/[іїєґ]/.test(GEMINI_STYLES.ru), 'стиль для російської — російською');
   assert.ok(!/[а-яіїєґ]/i.test(GEMINI_STYLES.en), 'стиль для англійської — англійською');
   assert.match(GEMINI_STYLES.es, /alegre/, 'стиль для іспанської — іспанською');
+  assert.match(GEMINI_STYLES.fr, /joyeux/, 'стиль для французької — французькою');
   assert.match(GEMINI_STYLES.de, /fröhlich/, 'стиль для німецької — німецькою');
   assert.ok(/весело/.test(GEMINI_STYLES.bg) && !/[ыэёіїєґ]/.test(GEMINI_STYLES.bg), 'стиль для болгарської — болгарською');
 });
