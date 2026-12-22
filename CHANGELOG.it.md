@@ -1,5 +1,9 @@
 # Novità
 
+## 1.22.1 — 22.12.2026
+
+- Le lettere polacche (ą, ę, ł, ż…) usano lo stesso carattere del resto del testo.
+
 ## 1.22.0 — 21.12.2026
 
 - Nuovi pacchetti: «Feste» e «In viaggio». Per ora senza voce.

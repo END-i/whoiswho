@@ -1,5 +1,9 @@
 # Was ist neu
 
+## 1.22.1 — 22.12.2026
+
+- Polnische Buchstaben (ą, ę, ł, ż …) erscheinen in derselben Schrift wie der übrige Text.
+
 ## 1.22.0 — 21.12.2026
 
 - Neue Fragenpakete: „Feste“ und „Unterwegs“. Eine Sprachausgabe gibt es dafür noch nicht.

@@ -275,6 +275,11 @@ test('гра польською без озвучки: інтерфейс і п�
   await expect(page.getByRole('heading', { name: 'Kto jest kim' })).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
   await expect(page.getByRole('switch', { name: 'Czytaj pytania na głos' })).toHaveCount(0);
+  // «ę», «ł» — у Nunito, а не системним шрифтом посеред слова: файл latin-ext справді завантажився
+  await expect.poll(() => page.evaluate(async () => {
+    await document.fonts.ready;
+    return [...document.fonts].some((f) => f.family.replace(/['"]/g, '') === 'Nunito' && f.unicodeRange.toUpperCase().includes('U+100-2BA') && f.status === 'loaded');
+  })).toBe(true);
   await setPlayers(page, ['Olya', 'Taras']);
   await page.getByRole('button', { name: /Zacznij grę/ }).click();
   await expect(page.getByText('Podawajcie sobie telefon po kolei i odpowiadajcie na karty.')).toBeVisible();

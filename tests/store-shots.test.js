@@ -1,10 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
-import { TARGETS, BANNER, SHOTS, STORE_TEXTS, QUESTIONS_CLAIM, caption, labels, pickLangs, frameHtml, bannerHtml } from '../scripts/store-shots.mjs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { TARGETS, BANNER, SHOTS, STORE_TEXTS, FONT_FACES, QUESTIONS_CLAIM, caption, labels, pickLangs, frameHtml, bannerHtml } from '../scripts/store-shots.mjs';
 import { LANGS } from '../src/lib/i18n.js';
 import { DICTS } from './dicts.js';
 import { EXCLUDED_PACKS } from '../scripts/app-build.mjs';
+import { fontFaces, uncovered } from './fonts.js';
 
 test('скриншоти магазинів: iPhone 6,9″ — рівно 1320 × 2868, як просить App Store', () => {
   const iphone = TARGETS.find((t) => t.id === 'iphone');
@@ -50,10 +51,19 @@ test('підписи: від 2 до 8 скриншотів, кожною мов�
 });
 
 test('мови магазинів: усі, що мають опис у docs/stores.md (крім російської — її в магазинах немає)', () => {
-  assert.deepEqual(Object.keys(STORE_TEXTS).sort(), ['bg', 'en', 'es', 'uk']);
+  assert.deepEqual(Object.keys(STORE_TEXTS).sort(), ['bg', 'de', 'en', 'es', 'fr', 'it', 'pl', 'pt', 'uk']);
   assert.deepEqual(pickLangs([]), Object.keys(STORE_TEXTS));
   assert.deepEqual(pickLangs(['en', 'bg']), ['en', 'bg']);
   assert.throws(() => pickLangs(['ja']), /мовою: ja/);
+});
+
+test('підписи й банер — шрифтом гри: кожна літера кожною мовою є в Nunito', () => {
+  const faces = fontFaces(FONT_FACES);
+  assert.equal(faces.length, 3);
+  for (const { file } of faces) assert.ok(existsSync(new URL(file)), file);
+  for (const [lang, texts] of Object.entries(STORE_TEXTS)) {
+    assert.deepEqual(uncovered([...Object.values(texts.captions), ...texts.players, ...texts.banner].join(' '), faces), [], lang);
+  }
 });
 
 test('написи кнопок — зі словника гри: з емодзі й без, саме тією мовою', () => {
@@ -75,6 +85,12 @@ test('написи кнопок — зі словника гри: з емодз�
     assert.match(DICTS[lang]['card.missed'], L.wrong, lang);
     assert.match(DICTS[lang]['app.undo'], L.undo, lang);
     assert.match(DICTS[lang]['grid.card'].replace('{n}', '7'), L.card, lang);
+    // Playwright бачить у назвах кнопок звичайні пробіли замість французького U+202F
+    const seen = (key, name = 'X') => DICTS[lang][key].replace('{name}', name).replace(/\s/g, ' ');
+    assert.match(seen('setup.photoFor'), L.photo, lang);
+    assert.match(seen('setup.start'), L.start, lang);
+    assert.match(seen('rules.play'), L.play, lang);
+    assert.match(seen('menu.end'), L.end, lang);
   }
 });
 

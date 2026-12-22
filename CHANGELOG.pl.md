@@ -1,5 +1,9 @@
 # Co nowego
 
+## 1.22.1 — 22.12.2026
+
+- Polskie litery (ą, ę, ł, ż…) są tą samą czcionką co reszta tekstu.
+
 ## 1.22.0 — 21.12.2026
 
 - Nowe pakiety: „Święta” i „W drodze”. Na razie bez lektora.

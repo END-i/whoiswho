@@ -1,5 +1,9 @@
 # What's new
 
+## 1.22.1 — 22.12.2026
+
+- Polish letters (ą, ę, ł, ż…) now use the same font as the rest of the text.
+
 ## 1.22.0 — 21.12.2026
 
 - New packs: “Holidays” and “On the road”. They have no voice yet.

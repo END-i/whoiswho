@@ -60,12 +60,38 @@ export const STORE_TEXTS = {
     players: ['Мария', 'Иван', 'Мама', 'Тати'],
     banner: ['Кой кой е', 'Въпроси за семейство и приятели.', 'Един телефон за всички.'],
   },
+  de: {
+    captions: { '1-start': 'Ein Spiel, um sich\nbesser kennenzulernen', '2-categories': 'Über {n} Fragen für\nFamilie und Freunde', '3-card': 'Karte ziehen und\nHandy weitergeben', '4-photo': 'Fotos mit Krone\noder Schnurrbart', '5-summary': 'Punkte und Podest\nnach jedem Spiel' },
+    players: ['Mia', 'Paul', 'Mama', 'Papa'],
+    banner: ['Wer ist wer', 'Fragen für Familie und Freunde.', 'Ein Handy für alle.'],
+  },
+  fr: {
+    captions: { '1-start': 'Un jeu pour mieux\nse connaître', '2-categories': 'Plus de {n} questions\nen famille et entre amis', '3-card': 'Tirez une carte\net passez le téléphone', '4-photo': 'Des photos avec\ncouronne ou moustache', '5-summary': 'Points et podium\naprès chaque partie' },
+    players: ['Léa', 'Hugo', 'Maman', 'Papa'],
+    banner: ['Qui est qui', 'Le jeu de questions entre proches.', 'Un téléphone pour tous.'],
+  },
+  pt: {
+    captions: { '1-start': 'Um jogo para se\nconhecer melhor', '2-categories': 'Mais de {n} perguntas\npara família e amigos', '3-card': 'Tire uma carta\ne passe o celular', '4-photo': 'Fotos com coroa\nou bigode', '5-summary': 'Pontos e pódio\napós cada partida' },
+    players: ['Ana', 'Pedro', 'Mãe', 'Pai'],
+    banner: ['Quem é quem', 'Perguntas para família e amigos.', 'Um celular para todos.'],
+  },
+  pl: {
+    captions: { '1-start': 'Gra, w której lepiej\nsię poznacie', '2-categories': 'Ponad {n} pytań\ndla rodziny i przyjaciół', '3-card': 'Wyciągnij kartę\ni podaj telefon', '4-photo': 'Zdjęcia z koroną\nalbo wąsami', '5-summary': 'Punkty i podium\npo każdej grze' },
+    players: ['Zosia', 'Kuba', 'Mama', 'Tata'],
+    banner: ['Kto jest kim', 'Pytania dla rodziny i przyjaciół.', 'Jeden telefon dla wszystkich.'],
+  },
+  it: {
+    captions: { '1-start': 'Un gioco per\nconoscersi meglio', '2-categories': 'Oltre {n} domande\nper famiglia e amici', '3-card': 'Pesca una carta\ne passa il telefono', '4-photo': 'Foto con corona\no baffi', '5-summary': 'Punti e podio\ndopo ogni partita' },
+    players: ['Giulia', 'Luca', 'Mamma', 'Papà'],
+    banner: ['Chi è chi', 'Domande per famiglia e amici.', 'Un telefono per tutti.'],
+  },
 };
 
 /** Підпис скриншота мовою lang. */
 export const caption = (lang, id) => STORE_TEXTS[lang].captions[id].replace('{n}', QUESTIONS_CLAIM);
 
-const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// будь-який пробіл — \s: Playwright зводить у назвах кнопок і французький вузький нерозривний (U+202F) до звичайного
+const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s/g, '\\s');
 
 /** Написи, за якими скрипт натискає кнопки: зі словника гри й назви категорії «Вгадай» з набору. */
 export function labels(dict, guessTitle) {
@@ -97,14 +123,20 @@ async function langLabels(lang) {
   return labels(dict, family.categories.find((c) => c.id === 'guess').title);
 }
 
+/** Nunito для підписів і банера: кирилиця, латиниця й польські ą ę ł ś ż (latin-ext). */
+export const FONT_FACES = [
+  ['cyrillic', 'U+0400-045F, U+0490-0491, U+2116'],
+  ['latin', 'U+0000-00FF, U+2000-206F'],
+  ['latin-ext', 'U+0100-024F'],
+].map(([file, range]) => `@font-face { font-family: Nunito; src: url('${FONTS}nunito-${file}.woff2'); font-weight: 200 1000; unicode-range: ${range}; }`).join('\n');
+
 /** Рамка: фон у кольорах гри, підпис згори, екран гри знизу з закругленими кутами. */
 export function frameHtml({ caption, image, size }) {
   const pad = Math.round(size.width * 0.07);
   const font = Math.round(size.width * 0.068);
   const lines = caption.split('\n').map((l) => `<span>${l}</span>`).join('');
   return `<!doctype html><meta charset="utf-8"><style>
-@font-face { font-family: Nunito; src: url('${FONTS}nunito-cyrillic.woff2'); font-weight: 200 1000; unicode-range: U+0400-045F, U+0490-0491, U+2116; }
-@font-face { font-family: Nunito; src: url('${FONTS}nunito-latin.woff2'); font-weight: 200 1000; unicode-range: U+0000-00FF, U+2000-206F; }
+${FONT_FACES}
 html, body { margin: 0; width: ${size.width}px; height: ${size.height}px; overflow: hidden; }
 body { display: flex; flex-direction: column; align-items: center; background: linear-gradient(160deg, #FF8A2B, #E8467A 55%, #6A47F0); font-family: Nunito, sans-serif; }
 h1 { margin: ${pad}px ${pad}px ${Math.round(pad * 0.8)}px; color: #fff; font-size: ${font}px; font-weight: 1000; line-height: 1.12; text-align: center; letter-spacing: -.01em; text-shadow: 0 4px 18px rgba(40, 10, 60, .3); }
@@ -118,8 +150,7 @@ h1 span { display: block; }
 export function bannerHtml(images, [title, line1, line2] = STORE_TEXTS.uk.banner) {
   const cards = images.map((src, k) => `<img src="${src}" style="transform: translateY(${[40, 0, 40][k]}px) rotate(${[-8, 0, 8][k]}deg)">`).join('');
   return `<!doctype html><meta charset="utf-8"><style>
-@font-face { font-family: Nunito; src: url('${FONTS}nunito-cyrillic.woff2'); font-weight: 200 1000; unicode-range: U+0400-045F, U+0490-0491, U+2116; }
-@font-face { font-family: Nunito; src: url('${FONTS}nunito-latin.woff2'); font-weight: 200 1000; unicode-range: U+0000-00FF, U+2000-206F; }
+${FONT_FACES}
 html, body { margin: 0; width: ${BANNER.width}px; height: ${BANNER.height}px; overflow: hidden; }
 body { display: flex; align-items: center; gap: 24px; padding: 0 0 0 56px; box-sizing: border-box; background: linear-gradient(120deg, #FF8A2B, #E8467A 55%, #6A47F0); font-family: Nunito, sans-serif; color: #fff; }
 .txt { flex: 1; }

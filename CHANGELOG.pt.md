@@ -1,5 +1,9 @@
 # Novidades
 
+## 1.22.1 — 22.12.2026
+
+- As letras polonesas (ą, ę, ł, ż…) aparecem na mesma fonte que o resto do texto.
+
 ## 1.22.0 — 21.12.2026
 
 - Novos pacotes: «Festas» e «Na estrada». Ainda não têm voz.

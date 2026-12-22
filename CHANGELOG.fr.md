@@ -1,5 +1,9 @@
 # Quoi de neuf
 
+## 1.22.1 — 22.12.2026
+
+- Les lettres polonaises (ą, ę, ł, ż…) s’affichent dans la même police que le reste du texte.
+
 ## 1.22.0 — 21.12.2026
 
 - Nouveaux paquets : « Fêtes » et « En route ». Ils n’ont pas encore de voix.
