@@ -1,6 +1,5 @@
 {
   "name": "whoiswho-mobile",
-  "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
     "expo": "~58.1.3",
